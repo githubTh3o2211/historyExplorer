@@ -24,14 +24,14 @@
   regionen: [vorderasien]
   themen: [politik, wirtschaft]
   kurz: Dareios ordnete das Perserreich neu, baute Straßen und ließ Persepolis errichten.
-  biografie: Er kam 522 v. Chr. nach dem Tod des Kambyses an die Macht und schlug zahlreiche Aufstände nieder. Seine Version der Ereignisse ließ er in drei Sprachen in den Felsen von Behistun meißeln.
+  biografie: Sein Geburtsjahr ist unsicher, genannt werden Jahre um 558 und um 550 v. Chr. Er kam 522 v. Chr. nach dem Tod des Kambyses an die Macht und schlug zahlreiche Aufstände nieder. Seine Version der Ereignisse ließ er in drei Sprachen in den Felsen von Behistun meißeln.
   entscheidungen:
     - Einteilung in Provinzen mit festen Abgaben
     - Ausbau der Königsstraße und Einführung einer Goldmünze
     - Feldzug gegen Athen, der 490 v. Chr. bei Marathon scheiterte
   bedeutung: Seine Verwaltung wurde Vorbild für spätere Großreiche.
   kontrovers: Er behauptete, einen Betrüger gestürzt zu haben, der sich als Königssohn ausgab. Viele Historiker halten es für möglich, dass er den echten Thronfolger beseitigte.
-  quellen: [livius-dareios, livius-behistun, briant-persien]
+  quellen: [gale-dareios, livius-dareios, livius-behistun, briant-persien]
 - id: konfuzius
   name: Konfuzius
   auch: [Kong Qiu, Kongzi]

@@ -7,7 +7,7 @@ Letzter vollständiger Lauf: 27.12.2026, Windows 11, Node.js 26, installiertes C
 | `npm test` | 132 Tests | alle bestanden |
 | `npm run test:e2e` | 131 Tests, gut 2 Minuten | alle bestanden |
 | `npm run check:inhalte` | alle Einträge und Verweise | ohne Fehler |
-| `npm run check:quellen` | 437 Quellen | 392 erreichbar, 45 ohne Serverantwort |
+| `npm run check:quellen` | 469 Quellen | 420 erreichbar, 49 ohne Serverantwort |
 | `npm run check:speicherort` | Projektordner | ohne Befund |
 
 ## Unit- und Integrationstests (`tests/unit`)

@@ -146,7 +146,7 @@
     - { name: 'Karl I. (Kaiser Karl V.)', zeit: 1516–1556 }
     - { name: Philipp II., zeit: 1556–1598 }
     - { name: Karl III., zeit: 1759–1788 }
-  quellen: [os2-6-1, os2-8-2, os2-8-3, restall-mythen]
+  quellen: [us-spanien-1898, os2-6-1, os2-8-2, os2-8-3, restall-mythen]
 - id: mogul
   name: Mogulreich
   zeit: 1526 – 1858
@@ -293,7 +293,7 @@
   nachwirkung: Code civil, metrisches System und moderne Verwaltung.
   herrscher:
     - { name: Napoleon I., zeit: 1799–1815, person: napoleon }
-  quellen: [os2-7-3, os2-7-4]
+  quellen: [gale-franz-revolution, os2-7-3, os2-7-4]
 - id: oesterreich-ungarn
   name: Österreich-Ungarn
   zeit: 1867 – 1918
@@ -339,7 +339,7 @@
     - { name: Friedrich III., zeit: 3.1888 – 6.1888 }
     - { name: Wilhelm II., zeit: 1888–1918 }
     - { name: 'Otto von Bismarck (Kanzler)', zeit: 1871–1890, person: bismarck }
-  quellen: [lemo-reichsgruendung, lemo-bismarck, lemo-herero, winkler-westen]
+  quellen: [lemo-abdankung, lemo-reichsgruendung, lemo-bismarck, lemo-herero, winkler-westen]
 - id: usa
   name: Vereinigte Staaten von Amerika
   zeit: seit 4.7.1776

@@ -44,10 +44,10 @@
   feld: mathematik
   regionen: [suedasien, vorderasien, europa]
   kurz: 'Neun Ziffern und eine Null genügen, um jede Zahl zu schreiben.'
-  entwicklung: 'Indische Gelehrte rechneten mit Stellenwerten, Brahmagupta beschrieb 628 Regeln für die Null. Al-Chwarizmi machte das System um 820 bekannt. In Europa setzte es sich erst nach 1200 langsam durch.'
+  entwicklung: 'Der Inder Aryabhata nutzte um 500 Stellenwerte, noch ohne Null. Brahmagupta beschrieb 628 Regeln für die Null. Al-Chwarizmi machte das System um 820 bekannt. In Europa setzte es sich erst nach 1200 langsam durch.'
   wirkung: 'Rechnen wurde schneller. Ohne die Null gäbe es weder moderne Mathematik noch Computer.'
   schatten: 'Einige Städte verboten Kaufleuten die neuen Ziffern, weil sie Fälschungen fürchteten.'
-  quellen: [os1-12-1, os1-11-3]
+  quellen: [mactutor-null, os1-12-1, os1-11-3]
 - id: kompass
   titel: 'Kompass'
   zeit: 'um 1100'
@@ -57,7 +57,7 @@
   entwicklung: 'In China beschrieb Shen Kuo 1088 die Magnetnadel, kurz darauf wurde sie auf Schiffen genutzt. In Europa ist sie um 1190 erwähnt.'
   wirkung: 'Seefahrer konnten offenes Meer sicherer überqueren.'
   schatten: 'Die besseren Seewege dienten auch Eroberung und Sklavenhandel.'
-  quellen: [os1-14-1, kuhn-song]
+  quellen: [gale-kompass, os1-14-1, kuhn-song]
 - id: schiesspulver
   titel: 'Schießpulver'
   zeit: 'um 850'
@@ -128,7 +128,7 @@
   entwicklung: '1837 entstanden in Großbritannien und den USA elektrische Telegrafen. Seit 1866 verband ein dauerhaftes Kabel Europa und Amerika.'
   wirkung: 'Börsen, Zeitungen und Regierungen handelten in Stunden statt Wochen.'
   schatten: 'Weltreiche konnten ihre Kolonien straffer kontrollieren.'
-  quellen: [os2-9-1, osterhammel-verwandlung]
+  quellen: [gale-telegraf, os2-9-1, osterhammel-verwandlung]
 - id: keime
   titel: 'Keimtheorie und Hygiene'
   zeit: '1857–1882'
@@ -179,7 +179,7 @@
   entwicklung: 'Otto Lilienthal hatte ab 1891 Gleitflüge erforscht. Der erste Flug der Brüder Wright dauerte zwölf Sekunden. 1927 überquerte Charles Lindbergh allein den Atlantik.'
   wirkung: 'Heute reisen jedes Jahr Milliarden Menschen mit dem Flugzeug.'
   schatten: 'Schon 1911 fielen Bomben aus Flugzeugen. Der Luftkrieg traf im 20. Jahrhundert Millionen Zivilisten.'
-  quellen: [os2-9-1, os2-11-3]
+  quellen: [nps-erstflug, os2-9-1, os2-11-3]
 - id: penicillin
   titel: 'Penicillin'
   zeit: '1928'

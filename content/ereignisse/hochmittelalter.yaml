@@ -209,7 +209,7 @@
     - { art: umstritten, text: 'Einzelne Forscher bezweifelten, dass Polo China erreichte. Die meisten halten den Kern des Berichts wegen genauer Angaben zu Geld und Salz für echt.' }
   personen: [marco-polo]
   reiche: [mongolen]
-  quellen: [os1-14-3, os1-16-1]
+  quellen: [ebsco-marco-polo-reise, os1-14-3, os1-16-1]
 - id: osmanen-anfang
   titel: Osman begründet eine Dynastie in Anatolien
   zeit: um 1299

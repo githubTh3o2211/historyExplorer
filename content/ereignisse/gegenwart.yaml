@@ -56,7 +56,7 @@
     - Neue Unternehmen und Formen des Handels
     - Schneller Zugang zu Wissen
   langfristig: Smartphones und soziale Netzwerke verändern Öffentlichkeit, Politik und Alltag, auch durch Überwachung und Falschinformationen.
-  quellen: [w3c-vorschlag, chm-1969, os2-15-3]
+  quellen: [cern-web, w3c-vorschlag, chm-1969, os2-15-3]
 - id: oslo-abkommen
   titel: Oslo-Abkommen
   zeit: 13.9.1993
@@ -279,7 +279,7 @@
   folgen:
     - Neue Handelshürden
     - Sonderregeln für Nordirland
-  quellen: [eu-geschichte]
+  quellen: [ep-vereinigtes-koenigreich, eu-geschichte]
 - id: covid-19
   titel: COVID-19-Pandemie
   zeit: 12.2019 – 5.2023
@@ -365,7 +365,7 @@
     - 2024 beschließt die EU ein Gesetz zu künstlicher Intelligenz
   einordnung:
     - { art: umstritten, text: 'Die langfristigen Folgen sind offen. Historische Urteile wären verfrüht.' }
-  quellen: [sep-ki, os2-15-3]
+  quellen: [ebsco-chatgpt, sep-ki, os2-15-3]
 - id: sudankrieg
   titel: Krieg im Sudan
   zeit: seit 15.4.2023

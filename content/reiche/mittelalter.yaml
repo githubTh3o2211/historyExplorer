@@ -243,13 +243,13 @@
   religion: Der Islam am Hof und in Städten, auf dem Land ältere Glaubensformen.
   militaer: Bogenschützen und Reiterei.
   kultur: Lehmmoscheen und Handschriften in Timbuktu. Griots bewahren das Epos von Sundiata bis heute.
-  niedergang: Thronkämpfe und der Aufstieg Songhais ab dem 15. Jahrhundert.
+  niedergang: Thronkämpfe und der Aufstieg Songhais ab dem 15. Jahrhundert. Nach der Niederlage bei Djenné 1599 zerfiel das Reich, das Kerngebiet blieb wohl bis um 1670 selbstständig.
   nachwirkung: Der heutige Staat Mali trägt seit 1960 den Namen.
   herrscher:
     - { name: Sundiata Keita, zeit: um 1235 – um 1255 }
     - { name: Mansa Musa, zeit: um 1312 – um 1337, person: mansa-musa }
     - { name: Mansa Sulayman, zeit: um 1341 – um 1360 }
-  quellen: [os1-15-3, gomez-westafrika, os1-15-2]
+  quellen: [lumen-mali, ebsco-sundiata, os1-15-3, gomez-westafrika, os1-15-2]
 - id: japan
   name: Japan
   zeit: um 300 – 1947

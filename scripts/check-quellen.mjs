@@ -21,9 +21,13 @@ async function hole(q, versuch = 0) {
     if ((r.status === 429 || r.status >= 500) && versuch < 2) { await warte(1500 * 2 ** versuch); return hole(q, versuch + 1); }
     const html = await r.text();
     const titel = (/<title[^>]*>([^<]*)/i.exec(html)?.[1] ?? '').replace(/&#?\w+;/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 140);
+    // Eine Browserprüfung statt der Seite zählt als „keine Antwort“ und wird nicht gespeichert, der nächste Lauf fragt wieder.
+    if (/^(checking your browser|just a moment|browser check)/i.test(titel)) return { status: 0, titel, zahlen: [] };
     // Nur der Hauptinhalt zählt. Menüs und Zeitstrahlen nennen oft alle Jahre und würden alles „bestätigen“.
     const rumpf = html.replace(/<(script|style|nav|header|footer|aside|select|noscript)\b[\s\S]*?<\/\1>/gi, ' '), haupt = /<main\b[\s\S]*<\/main>/i.exec(rumpf)?.[0];
-    const text = (haupt && haupt.length > 1500 ? haupt : rumpf).replace(/<[^>]+>/g, ' ');
+    const text = (haupt && haupt.length > 1500 ? haupt : rumpf).replace(/<[^>]+>/g, ' ')
+      // Reine Jahreslisten und die Zeitleiste im Kopf der LeMO-Seiten sind Menüs, stehen aber im Hauptinhalt.
+      .replace(/(?:\b\d{4}\b\s*){6,}/g, ' ').replace(/Vormärz \+ Revolution\s+1815[\s\S]{0,1500}?Globalisierung\s+2001/g, ' ');
     return { status: r.status, titel, zahlen: [...new Set(text.match(/\b\d{1,4}\b/g) ?? [])].map(Number) };
   } catch (e) {
     

@@ -270,7 +270,7 @@
   langfristig: Die Methode des gewaltlosen Widerstands beeinflusst Martin Luther King und viele andere.
   personen: [gandhi]
   reiche: [britisches-empire]
-  quellen: [os2-12-5, nobel-gandhi]
+  quellen: [ebsco-salzmarsch, os2-12-5, nobel-gandhi]
 - id: holodomor
   titel: Hungersnot in der Sowjetukraine
   zeit: 1932–1933
@@ -295,7 +295,7 @@
     - { art: umstritten, text: 'Viele Staaten, darunter 2022 der Deutsche Bundestag, stufen sie als Völkermord ein. Ein Teil der Forschung sieht die nötige Vernichtungsabsicht nicht als erwiesen an.' }
   personen: [stalin]
   reiche: [sowjetunion]
-  quellen: [os2-12-2, snyder-bloodlands]
+  quellen: [ebsco-holodomor, os2-12-2, snyder-bloodlands]
 - id: machtuebertragung
   titel: Hitler wird Reichskanzler
   zeit: 30.1.1933
@@ -358,9 +358,9 @@
   langfristig: Das Gedenken belastet bis heute die Beziehungen zwischen China und Japan.
   einordnung:
     - { art: gesichert, text: 'Das Massaker ist durch Fotos, Tagebücher, Berichte und Gerichtsurteile belegt.' }
-    - { art: umstritten, text: 'Die Zahl der Toten wird verschieden angegeben. China nennt 300.000, viele Historiker gehen von 100.000 bis 200.000 aus.' }
+    - { art: umstritten, text: 'Die Zahl der Toten wird verschieden angegeben. China nennt 300.000, viele Historiker gehen von 100.000 bis 200.000 aus. Manche Darstellungen rechnen die Verbrechen bis Februar 1938.' }
   reiche: [japan]
-  quellen: [os2-13-1, os2-13-2, us-pearl-harbor]
+  quellen: [ebsco-nanjing, os2-13-1, os2-13-2, us-pearl-harbor]
 - id: novemberpogrome
   titel: Novemberpogrome
   zeit: 9.11.1938 – 10.11.1938
@@ -519,7 +519,7 @@
     - { art: umstritten, text: 'Wie groß die Verantwortung der Regierung Churchill ist, die Lieferungen verzögerte, wird heftig diskutiert.' }
   personen: [churchill]
   reiche: [britisches-empire]
-  quellen: [os2-13-3]
+  quellen: [mallik-bengalen, ebsco-bengalen, os2-13-3]
 - id: attentat-20-juli
   titel: Attentat vom 20. Juli 1944
   zeit: 20.7.1944

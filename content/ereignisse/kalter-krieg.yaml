@@ -203,7 +203,7 @@
     - In der DDR kontrollieren Partei und Staatssicherheit das öffentliche Leben
   langfristig: Die Teilung dauert bis 1990. Das Grundgesetz war als vorläufig gedacht und gilt bis heute.
   personen: [adenauer]
-  quellen: [grundgesetz, os2-14-1, winkler-westen]
+  quellen: [lemo-ddr-gruendung, grundgesetz, os2-14-1, winkler-westen]
 - id: volksrepublik-china
   titel: Gründung der Volksrepublik China
   zeit: 1.10.1949
@@ -295,7 +295,7 @@
     - Etwa 2500 Ungarn sterben, rund 200.000 fliehen
     - Hinrichtung des Ministerpräsidenten Imre Nagy 1958
   reiche: [sowjetunion]
-  quellen: [os2-14-2, westad-kalter-krieg]
+  quellen: [ebsco-ungarn, os2-14-2, westad-kalter-krieg]
 - id: suezkrise
   titel: Suezkrise
   zeit: 26.7.1956 – 11.1956
@@ -350,7 +350,7 @@
     - 1973 treten Großbritannien, Irland und Dänemark bei
   langfristig: 1993 entsteht die Europäische Union mit Binnenmarkt und später gemeinsamer Währung.
   personen: [adenauer]
-  quellen: [eu-geschichte, os2-14-1]
+  quellen: [eu-1945-1959, eu-geschichte, os2-14-1]
 - id: sputnik
   titel: Start von Sputnik 1
   zeit: 4.10.1957
@@ -478,7 +478,7 @@
   langfristig: Rechtliche Gleichheit ist erreicht, wirtschaftliche und gesellschaftliche Ungleichheit bleibt.
   personen: [martin-luther-king]
   reiche: [usa]
-  quellen: [na-buergerrechte, nobel-king, os2-14-4]
+  quellen: [nps-marsch-washington, na-buergerrechte, nobel-king, os2-14-4]
 - id: vietnamkrieg
   titel: Vietnamkrieg
   zeit: 1955–1975
@@ -501,8 +501,9 @@
   langfristig: Folgen des Gifts Agent Orange belasten Menschen und Umwelt bis heute.
   einordnung:
     - { art: gesichert, text: 'Ein angeblicher zweiter Angriff im Golf von Tonkin 1964, der den Kriegseintritt begründete, fand sehr wahrscheinlich nicht statt.' }
+    - { art: umstritten, text: 'Der Beginn wird verschieden angesetzt. 1955 entstand die US-Militärmission für Südvietnam, manche Darstellungen zählen erst ab 1959.' }
   reiche: [usa]
-  quellen: [us-vietnam, us-tonkin, os2-14-2]
+  quellen: [na-vietnam, us-vietnam, us-tonkin, os2-14-2]
 - id: kulturrevolution
   titel: Kulturrevolution in China
   zeit: 1966–1976
@@ -555,7 +556,7 @@
     - Zehntausende fliehen in den Westen
   langfristig: 1968 ist weltweit ein Jahr der Proteste, von Paris über Mexiko-Stadt bis Berkeley.
   reiche: [sowjetunion]
-  quellen: [os2-14-2, westad-kalter-krieg]
+  quellen: [us-prag, os2-14-2, westad-kalter-krieg]
 - id: mondlandung
   titel: Erste Mondlandung
   zeit: 20.7.1969
@@ -664,7 +665,7 @@
     - Neue Verschärfung des Kalten Krieges
   langfristig: Bürgerkrieg und Aufstieg der Taliban folgen. Die Kosten schwächen auch die Sowjetunion.
   reiche: [sowjetunion]
-  quellen: [us-afghanistan, os2-14-2, os2-14-5]
+  quellen: [ebsco-afghanistan, us-afghanistan, os2-14-2, os2-14-5]
 - id: solidarnosc
   titel: Gründung der Solidarność
   zeit: 31.8.1980

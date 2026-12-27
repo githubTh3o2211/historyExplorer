@@ -20,6 +20,5 @@
 ## Nächste sinnvolle Schritte
 
 1. Fachliche Durchsicht, zuerst die umstrittenen Themen und die eigenen Übersetzungen.
-2. Bei den Einträgen ohne nachgetragene Quelle prüfen, ob die gefundenen Jahre im passenden Zusammenhang stehen.
-3. Mehr Einträge zu Ozeanien, zum südlichen Afrika und zu Südamerika vor 1400.
-4. Kartenstände nach 2012.
+2. Mehr Einträge zu Ozeanien, zum südlichen Afrika und zu Südamerika vor 1400.
+3. Kartenstände nach 2012.

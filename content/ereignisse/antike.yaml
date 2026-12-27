@@ -260,7 +260,7 @@
     - { art: umstritten, text: 'Ob aus Reue oder auch aus politischer Klugheit, bleibt offen. Kalinga gab Ashoka nicht zurück.' }
   personen: [ashoka]
   reiche: [maurya]
-  quellen: [ashoka-edikte, os1-5-4, thapar-indien]
+  quellen: [gale-ashoka, ashoka-edikte, os1-5-4, thapar-indien]
 - id: einigung-chinas
   titel: Einigung Chinas unter dem Ersten Kaiser
   zeit: 221 v. Chr.
@@ -420,7 +420,7 @@
     - { art: gesichert, text: 'Dass Jesus lebte und unter Pilatus gekreuzigt wurde, gilt in der Geschichtswissenschaft weithin als gesichert. Auch der Römer Tacitus erwähnt die Hinrichtung.' }
     - { art: umstritten, text: 'Das genaue Jahr ist unbekannt, genannt werden meist 30 oder 33. Die Auferstehung ist Gegenstand des Glaubens, nicht der historischen Prüfung.' }
   reiche: [rom-kaiserzeit]
-  quellen: [os1-7-4, livius-pilatus]
+  quellen: [ebsco-kreuzigung, os1-7-4, livius-pilatus]
 - id: zerstoerung-tempel-70
   titel: Zerstörung des Zweiten Tempels
   zeit: '70'
