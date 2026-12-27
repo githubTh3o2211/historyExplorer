@@ -1,0 +1,500 @@
+- id: hastings
+  titel: Schlacht bei Hastings
+  zeit: 14.10.1066
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [europa]
+  orte: [hastings, london]
+  gewicht: 2
+  kurz: Wilhelm, Herzog der Normandie, besiegt König Harald und wird König von England.
+  ursachen:
+    - Streit um die Nachfolge des kinderlosen Königs Eduard
+    - Machtstreben der Normandie
+  folgen:
+    - Austausch des angelsächsischen Adels durch normannische Herren
+    - Erfassung von Besitz und Abgaben im Domesday Book 1086
+  langfristig: Das Englische nimmt Tausende französische Wörter auf. England und Frankreich bleiben über Jahrhunderte verflochten und oft verfeindet.
+  einordnung:
+    - { art: gesichert, text: 'Der Teppich von Bayeux erzählt die Eroberung in Bildern. Er entstand wenige Jahre später und zeigt die Sicht der Sieger.' }
+  quellen: [os1-13-3, os1-13-1, avalon-chronik-11]
+- id: canossa
+  titel: Gang nach Canossa
+  zeit: 1.1077
+  typ: wandel
+  themen: [politik, religion]
+  regionen: [europa]
+  orte: [canossa]
+  gewicht: 2
+  kurz: König Heinrich IV. bittet Papst Gregor VII. um die Lösung vom Kirchenbann. Der Streit um die Einsetzung von Bischöfen geht trotzdem weiter.
+  vorgeschichte: Bischöfe sind im Reich zugleich geistliche Hirten und mächtige Fürsten. Könige setzen sie bisher selbst ein.
+  ursachen:
+    - Kirchenreformer lehnen die Einsetzung durch Laien ab
+    - Beide Seiten beanspruchen die oberste Gewalt
+    - Fürsten nutzen den Bann, um Heinrich zu schwächen
+  verlauf: Heinrich hat den Papst für abgesetzt erklärt, dieser bannt ihn. Damit sind seine Untertanen vom Treueid gelöst. Im Winter zieht Heinrich über die Alpen und erreicht nach Tagen der Buße die Aufhebung des Banns.
+  folgen:
+    - Ein Gegenkönig wird gewählt, es folgt Bürgerkrieg
+    - 1122 trennt das Wormser Konkordat geistliche und weltliche Einsetzung
+  langfristig: Die Unterscheidung von kirchlicher und weltlicher Macht wird zu einem Merkmal westeuropäischer Geschichte.
+  einordnung:
+    - { art: deutung, text: 'Lange galt Canossa als Demütigung des Königs. Politisch war die Buße ein Erfolg, weil sie seinen Gegnern das Argument nahm.' }
+  reiche: [heiliges-roemisches-reich]
+  quellen: [weinfurter-canossa, fordham-dictatus, os1-13-3, wilson-hrr]
+- id: aufruf-kreuzzug
+  titel: Aufruf zum Ersten Kreuzzug
+  zeit: 27.11.1095
+  typ: krieg
+  themen: [religion, krieg]
+  regionen: [europa, vorderasien]
+  orte: [clermont, konstantinopel, jerusalem]
+  gewicht: 1
+  kurz: Papst Urban II. ruft in Clermont zur Hilfe für die Christen im Osten auf. Zehntausende brechen auf, 1099 erobern sie Jerusalem.
+  vorgeschichte: Seldschuken haben Byzanz 1071 bei Mantzikert geschlagen. Kaiser Alexios bittet den Westen um Söldner.
+  ursachen:
+    - Hilferuf aus Byzanz
+    - Frömmigkeit und Versprechen eines Ablasses
+    - Suche nach Ansehen und Land
+    - Wunsch des Papsttums nach Führung
+  verlauf: Schon auf dem Weg ermorden Kreuzfahrer Tausende Juden in Städten am Rhein. 1099 nehmen sie Jerusalem ein und töten viele muslimische und jüdische Bewohner.
+  folgen:
+    - Gründung christlicher Kreuzfahrerstaaten an der Mittelmeerküste
+    - Muslimische Herrscher schließen sich allmählich gegen sie zusammen
+  langfristig: Bis 1291 folgen weitere Kreuzzüge. 1204 plündern Kreuzfahrer sogar das christliche Konstantinopel und schwächen Byzanz dauerhaft.
+  global: Für die Machtkämpfe zwischen Kairo, Damaskus und Bagdad waren die Kreuzfahrer zunächst nur eine Partei unter mehreren.
+  einordnung:
+    - { art: gesichert, text: 'Der Wortlaut der Rede ist nicht überliefert. Es gibt fünf Fassungen, alle wurden erst nach der Eroberung Jerusalems aufgeschrieben.' }
+    - { art: umstritten, text: 'Ob Glaube, Gewinn oder Abenteuerlust überwog, lässt sich nur für Einzelne beantworten. Viele Teilnehmer ruinierten sich finanziell.' }
+  reiche: [byzanz, seldschuken]
+  quellen: [fordham-urban, os1-13-3, os1-13-4, asbridge-kreuzzuege]
+- id: hattin
+  titel: Saladin erobert Jerusalem
+  zeit: 7.1187 – 10.1187
+  typ: krieg
+  themen: [krieg, religion]
+  regionen: [vorderasien]
+  orte: [hattin, jerusalem]
+  gewicht: 2
+  kurz: Nach dem Sieg bei Hattin im Juli nimmt Sultan Saladin im Oktober Jerusalem ein.
+  ursachen:
+    - Saladin hat Ägypten und Syrien vereint
+    - Ein Kreuzfahrerfürst überfällt trotz Waffenstillstand Karawanen
+  folgen:
+    - Die Bewohner dürfen gegen Lösegeld abziehen, wer nicht zahlen kann, gerät teils in Sklaverei
+    - Der Dritte Kreuzzug erobert Küstenstädte, aber nicht Jerusalem
+  einordnung:
+    - { art: deutung, text: 'Saladin wurde in Europa zum Bild des edlen Ritters. Zeitgenossen kannten ihn auch als harten Machtpolitiker gegen muslimische Rivalen.' }
+  personen: [saladin]
+  quellen: [os1-13-4, asbridge-kreuzzuege]
+- id: kamakura-shogunat
+  titel: Erster Shogun in Kamakura
+  zeit: '1192'
+  datierung: Minamoto no Yoritomo kontrolliert das Land schon seit 1185. Den Titel Shogun erhält er 1192.
+  typ: wandel
+  themen: [politik, gesellschaft]
+  regionen: [ostasien]
+  orte: [kamakura, kyoto]
+  gewicht: 2
+  kurz: Der Heerführer Minamoto no Yoritomo wird Shogun. Neben den Kaiserhof tritt eine Regierung der Kriegerelite.
+  ursachen:
+    - Schwächung des Kaiserhofs
+    - Sieg der Minamoto über die Taira im Genpei-Krieg
+  folgen:
+    - Samurai verwalten Land und Abgaben
+    - Der Kaiser bleibt im Amt, verliert aber die politische Führung
+  langfristig: Fast 700 Jahre lang regieren Krieger in Japan, mit Unterbrechungen bis 1868.
+  einordnung:
+    - { art: umstritten, text: 'Der Vergleich mit dem europäischen Lehnswesen liegt nahe, verdeckt aber Unterschiede, etwa bei Landrechten und der Rolle des Kaisers.' }
+  reiche: [japan]
+  quellen: [ebsco-yoritomo, os1-14-4, jansen-japan]
+- id: dschingis-khan-1206
+  titel: Temüdschin wird Dschingis Khan
+  zeit: '1206'
+  typ: gruendung
+  themen: [politik, krieg]
+  regionen: [ostasien, zentralasien]
+  orte: [karakorum]
+  gewicht: 1
+  kurz: Eine Versammlung der Steppenvölker erhebt Temüdschin zum obersten Herrscher. Von der Mongolei aus entsteht das größte zusammenhängende Landreich der Geschichte.
+  vorgeschichte: Mongolische und türkische Gruppen bekämpfen sich in wechselnden Bündnissen. Temüdschin setzt sich nach harter Jugend als Anführer durch.
+  ursachen:
+    - Aufbau eines Heeres nach Leistung statt nach Herkunft
+    - Große Beweglichkeit der Reiter
+    - Uneinigkeit der Nachbarn
+  verlauf: Bis 1227 erobern die Mongolen Nordchina und Zentralasien. Städte, die sich widersetzen, wie Merw und Samarkand, werden zerstört, viele Bewohner getötet.
+  folgen:
+    - Seine Nachkommen dringen bis Polen, Ungarn und Bagdad vor
+    - Teilung in vier große Herrschaftsgebiete
+  langfristig: Gesicherte Wege erlauben Händlern, Gesandten und Missionaren Reisen durch ganz Eurasien. Mit ihnen verbreiten sich Techniken und vermutlich auch die Pest.
+  global: Im selben Jahr entsteht das Sultanat von Delhi. In Peru beginnt vermutlich der Aufstieg der Inka in Cusco.
+  einordnung:
+    - { art: umstritten, text: 'Die Zahl der Opfer ist unbekannt. Chronisten nennen Millionen Tote in einzelnen Städten, was deren Einwohnerzahl weit übersteigt.' }
+    - { art: deutung, text: 'In der Mongolei gilt Dschingis Khan als Staatsgründer, in Iran oder Russland als Zerstörer. Beides hat Gründe.' }
+  personen: [dschingis-khan]
+  reiche: [mongolen]
+  quellen: [os1-14-2, morgan-mongolen]
+- id: sultanat-delhi
+  titel: Gründung des Sultanats von Delhi
+  zeit: '1206'
+  typ: gruendung
+  themen: [politik, religion]
+  regionen: [suedasien]
+  orte: [delhi]
+  gewicht: 2
+  kurz: Der ehemalige Militärsklave Qutb ud-Din Aibak macht sich in Nordindien selbstständig. Muslimische Dynastien regieren Delhi bis 1526.
+  ursachen:
+    - Feldzüge der Ghuriden aus dem heutigen Afghanistan
+    - Uneinigkeit der nordindischen Fürsten
+  folgen:
+    - Persisch wird Hof- und Verwaltungssprache
+    - Neue Bauformen verbinden indische und persische Traditionen
+  langfristig: 1236 bis 1240 regiert mit Raziya eine Sultanin. Die Mehrheit der Bevölkerung bleibt hinduistisch.
+  reiche: [delhi]
+  quellen: [os1-14-4, thapar-indien]
+- id: magna-carta
+  titel: Magna Carta
+  zeit: 15.6.1215
+  typ: vertrag
+  themen: [politik]
+  regionen: [europa]
+  orte: [runnymede]
+  gewicht: 2
+  kurz: Aufständische Barone zwingen König Johann von England, Grenzen seiner Macht schriftlich anzuerkennen.
+  ursachen:
+    - Hohe Abgaben für verlorene Kriege in Frankreich
+    - Willkürliche Strafen und Enteignungen
+  folgen:
+    - Der Papst erklärt die Urkunde nach wenigen Wochen für ungültig, es folgt Bürgerkrieg
+    - Spätere Könige bestätigen überarbeitete Fassungen
+  langfristig: Seit dem 17. Jahrhundert wird die Magna Carta als Grundlage von Freiheitsrechten gelesen, auch in den nordamerikanischen Kolonien.
+  einordnung:
+    - { art: gesichert, text: 'Geschützt wurden vor allem Barone, Kirche und freie Männer. Die Mehrheit der Bauern war unfrei und kaum gemeint.' }
+  quellen: [na-uk-magna, fordham-magna]
+- id: fall-bagdads
+  titel: Mongolen erobern Bagdad
+  zeit: 2.1258
+  typ: krieg
+  themen: [krieg, religion, kultur]
+  regionen: [vorderasien]
+  orte: [bagdad, ain-dschalut]
+  gewicht: 2
+  kurz: Hülegü, ein Enkel Dschingis Khans, nimmt Bagdad ein und lässt den Kalifen töten. Das Kalifat der Abbasiden endet dort.
+  ursachen:
+    - Westfeldzug zur Unterwerfung Vorderasiens
+    - Der Kalif weigert sich, sich zu unterwerfen
+  folgen:
+    - Massaker und Zerstörung in der Stadt
+    - 1260 stoppen die Mamluken aus Ägypten bei ʿAin Dschālūt den Vormarsch
+    - Entstehung des Ilchanats in Iran
+  einordnung:
+    - { art: umstritten, text: 'Der Fall Bagdads galt lange als Ende einer Blütezeit. Neuere Arbeiten zeigen, dass Wissenschaft in Iran, Ägypten und Syrien weiterging, etwa in der Sternwarte von Maragha.' }
+  reiche: [mongolen, kalifat]
+  quellen: [os1-14-3, morgan-mongolen, os1-14-2]
+- id: marco-polo-reise
+  titel: Reise Marco Polos
+  zeit: 1271–1295
+  typ: entdeckung
+  themen: [wirtschaft, kultur]
+  regionen: [europa, zentralasien, ostasien, vorderasien]
+  orte: [venedig, kaschgar, peking, hormus]
+  gewicht: 2
+  kurz: Der venezianische Kaufmannssohn reist durch das Mongolenreich nach China und lebt dort nach eigenen Angaben 17 Jahre im Dienst Kublai Khans.
+  ursachen:
+    - Handelsinteressen Venedigs
+    - Sichere Wege unter mongolischer Herrschaft
+  folgen:
+    - Sein Reisebericht wird in viele Sprachen übersetzt
+    - Europäische Vorstellungen vom Reichtum Asiens wachsen
+  langfristig: Kolumbus besaß ein Exemplar und versah es mit Anmerkungen.
+  einordnung:
+    - { art: umstritten, text: 'Einzelne Forscher bezweifelten, dass Polo China erreichte. Die meisten halten den Kern des Berichts wegen genauer Angaben zu Geld und Salz für echt.' }
+  personen: [marco-polo]
+  reiche: [mongolen]
+  quellen: [os1-14-3, os1-16-1]
+- id: osmanen-anfang
+  titel: Osman begründet eine Dynastie in Anatolien
+  zeit: um 1299
+  datierung: Das Jahr 1299 ist Überlieferung. Gesicherte Nachrichten über Osman gibt es erst für 1302.
+  typ: gruendung
+  themen: [politik]
+  regionen: [vorderasien]
+  gewicht: 3
+  kurz: Im Nordwesten Anatoliens macht sich der türkische Anführer Osman selbstständig. Aus seinem kleinen Fürstentum wird ein Weltreich.
+  ursachen:
+    - Zerfall des Rum-Seldschuken-Reiches nach dem Mongolensturm
+    - Schwäche von Byzanz an der Grenze
+  folgen:
+    - Ausdehnung auf den Balkan ab Mitte des 14. Jahrhunderts
+    - Bündnisse und Heiraten mit christlichen Herrschern
+  reiche: [osmanen]
+  quellen: [ebsco-osman, os1-17-1, finkel-osmanen]
+- id: mansa-musa
+  titel: Pilgerfahrt des Mansa Musa
+  zeit: '1324'
+  typ: entdeckung
+  themen: [religion, wirtschaft]
+  regionen: [subsahara, nordafrika, vorderasien]
+  orte: [timbuktu, kairo, mekka]
+  gewicht: 1
+  kurz: Der Herrscher von Mali reist mit großem Gefolge und viel Gold über Kairo nach Mekka. Danach kennt die ganze Mittelmeerwelt sein Reich.
+  vorgeschichte: Mali kontrolliert die Goldgebiete Westafrikas und den Handel durch die Sahara, vor allem mit Salz.
+  ursachen:
+    - Religiöse Pflicht zur Pilgerfahrt
+    - Darstellung von Macht und Reichtum
+    - Knüpfen von Kontakten zu Gelehrten und Händlern
+  verlauf: In Kairo verteilt und tauscht Musa so viel Gold, dass dessen Wert laut dem Gelehrten al-Umari noch Jahre später gedrückt war.
+  folgen:
+    - Gelehrte und Baumeister kommen nach Mali
+    - In Timbuktu wachsen Moscheen und Schulen
+  langfristig: Auf dem Katalanischen Weltatlas von 1375 ist Musa mit einem Goldstück abgebildet. Timbuktu bleibt bis ins 16. Jahrhundert ein Zentrum der Gelehrsamkeit.
+  global: In derselben Zeit gründen die Mexica auf einer Insel im Texcoco-See die Stadt Tenochtitlan.
+  einordnung:
+    - { art: umstritten, text: 'Angaben wie „reichster Mensch aller Zeiten“ lassen sich nicht seriös berechnen.' }
+    - { art: gesichert, text: 'Zum Gefolge gehörten nach den arabischen Berichten auch sehr viele versklavte Menschen.' }
+  personen: [mansa-musa]
+  reiche: [mali]
+  quellen: [os1-15-3, gomez-westafrika, os1-15-2]
+- id: tenochtitlan-gruendung
+  titel: Gründung von Tenochtitlan
+  zeit: um 1325
+  typ: gruendung
+  themen: [politik, religion]
+  regionen: [mittelamerika]
+  orte: [tenochtitlan]
+  gewicht: 2
+  kurz: Die Mexica lassen sich auf einer Insel im Texcoco-See nieder. Aus dem Dorf wird die Hauptstadt des Aztekenreiches.
+  ursachen:
+    - Die besten Böden am Seeufer sind bereits vergeben
+    - Der Gott Huitzilopochtli soll den Ort durch einen Adler auf einem Kaktus angezeigt haben
+  folgen:
+    - Anlage künstlicher Felder im See, der Chinampas
+    - 1428 Dreibund mit Texcoco und Tlacopan
+  langfristig: Der Adler auf dem Kaktus ist heute Teil des mexikanischen Wappens. Mexiko-Stadt steht auf den Resten der Stadt.
+  reiche: [azteken]
+  quellen: [os1-8-3, berdan-azteken]
+- id: hundertjaehriger-krieg
+  titel: Hundertjähriger Krieg
+  zeit: 1337–1453
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [europa]
+  orte: [paris, london]
+  gewicht: 2
+  kurz: Englische und französische Könige kämpfen mit langen Pausen um die Krone Frankreichs und um Gebiete auf dem Festland.
+  ursachen:
+    - Anspruch Eduards III. auf den französischen Thron
+    - Streit um Gascogne und Flandern
+  folgen:
+    - Verwüstung weiter Teile Frankreichs durch Söldner
+    - England behält auf dem Festland nur Calais
+  langfristig: Beide Königreiche bauen festere Verwaltungen und Steuern auf. Jeanne d’Arc wird später zur französischen Symbolfigur.
+  einordnung:
+    - { art: deutung, text: 'Der Name entstand erst später. Es war eine Folge mehrerer Kriege mit langen Unterbrechungen.' }
+  quellen: [os1-16-4, os1-16-1]
+- id: schwarzer-tod
+  titel: Der Schwarze Tod
+  zeit: 1346–1353
+  typ: katastrophe
+  themen: [umwelt, gesellschaft, wirtschaft]
+  regionen: [europa, vorderasien, nordafrika]
+  orte: [genua, konstantinopel, kairo, florenz, paris, london, luebeck]
+  gewicht: 1
+  kurz: Eine Pestwelle erreicht über das Schwarze Meer den Mittelmeerraum und tötet in wenigen Jahren in Europa vermutlich ein Drittel bis die Hälfte der Menschen.
+  vorgeschichte: Kälteres Wetter und Missernten haben ab 1315 bereits Hungersnöte ausgelöst. Handelswege verbinden die Städte Eurasiens enger als zuvor.
+  ursachen:
+    - Das Bakterium Yersinia pestis, übertragen vor allem durch Flöhe
+    - Dichter Schiffs- und Karawanenverkehr
+    - Enge Städte und geschwächte Menschen
+  verlauf: 1347 legen Schiffe mit Kranken in Sizilien an. Bis 1351 erreicht die Seuche Skandinavien und Osteuropa. Auch Kairo und Damaskus verlieren große Teile ihrer Bevölkerung.
+  folgen:
+    - Arbeitskräfte werden knapp, in Westeuropa steigen vielerorts die Löhne
+    - Juden werden beschuldigt, Brunnen zu vergiften, und in vielen Städten ermordet
+    - Äcker und Dörfer werden aufgegeben
+  langfristig: Weitere Ausbrüche folgen bis ins 18. Jahrhundert. Städte entwickeln Quarantäne und Gesundheitsbehörden.
+  global: Der gelehrte Reisende Ibn Battuta beschreibt das Sterben in Damaskus. In China treffen Seuchen, Überschwemmungen und Aufstände die mongolische Herrschaft.
+  einordnung:
+    - { art: gesichert, text: 'Erbgut des Erregers wurde in Massengräbern des 14. Jahrhunderts nachgewiesen. Untersuchungen von Gräbern in Kirgisistan deuten auf einen Ursprung in Zentralasien.' }
+    - { art: umstritten, text: 'Schätzungen der Todesrate reichen von etwa 30 bis 60 Prozent. Die Quellen sind regional sehr ungleich.' }
+  quellen: [barbieri-pest, os1-16-3, os1-16-4, benedictow-pest]
+- id: ming-gruendung
+  titel: Beginn der Ming-Dynastie
+  zeit: '1368'
+  typ: gruendung
+  themen: [politik]
+  regionen: [ostasien]
+  orte: [nanjing, peking]
+  gewicht: 2
+  kurz: Der Bauernsohn und Rebellenführer Zhu Yuanzhang vertreibt die mongolische Yuan-Dynastie und wird als Kaiser Hongwu erster Herrscher der Ming.
+  ursachen:
+    - Überschwemmungen, Seuchen und Hunger
+    - Aufstände gegen die mongolische Herrschaft
+  folgen:
+    - Neuordnung von Dörfern, Steuern und Verwaltung
+    - Ausbau der Großen Mauer in den folgenden Jahrhunderten
+  langfristig: Unter Kaiser Yongle wird Peking Hauptstadt und die Verbotene Stadt errichtet.
+  reiche: [ming]
+  quellen: [os1-17-2, afe-china, brook-ming]
+- id: zheng-he
+  titel: Flottenreisen des Zheng He
+  zeit: 1405–1433
+  typ: entdeckung
+  themen: [politik, wirtschaft, wissenschaft]
+  regionen: [ostasien, suedostasien, suedasien, subsahara, vorderasien]
+  orte: [nanjing, malakka, kalikut, hormus]
+  gewicht: 1
+  kurz: Der muslimische Hofeunuch Zheng He führt sieben große Flotten im Auftrag des Ming-Kaisers bis nach Arabien und Ostafrika.
+  vorgeschichte: Kaiser Yongle hat seinen Neffen vom Thron gestürzt und sucht Anerkennung. Chinesische Schiffe befahren den Indischen Ozean seit Jahrhunderten.
+  ursachen:
+    - Demonstration kaiserlicher Macht
+    - Gesandtschaften und Tribut aus fernen Ländern
+    - Sicherung von Handelswegen
+  verlauf: Zur ersten Reise brechen über 27.000 Menschen auf. Die Flotten besuchen Java, Malakka, Sri Lanka, Kalikut und Hormus. Manchmal greifen sie militärisch ein.
+  folgen:
+    - Gesandte und Geschenke wie eine Giraffe kommen an den Hof
+    - Malakka steigt zum wichtigsten Handelshafen der Region auf
+  langfristig: Nach 1433 stellt der Hof die Reisen ein. Privater Handel in der Region geht weiter.
+  global: Wenige Jahrzehnte später tasten sich portugiesische Schiffe an der Westküste Afrikas nach Süden vor, mit weit kleineren Mannschaften.
+  einordnung:
+    - { art: umstritten, text: 'Angaben über Schiffe von 120 Metern Länge halten viele Schiffbauexperten für übertrieben.' }
+    - { art: gesichert, text: 'Für die Behauptung, Zheng He habe Amerika erreicht, gibt es keine belastbaren Belege.' }
+  personen: [zheng-he]
+  reiche: [ming]
+  quellen: [os1-17-2, brook-ming]
+- id: pachacuti
+  titel: Pachacuti formt das Inkareich
+  zeit: um 1438
+  datierung: Das Jahr beruht auf spanischen Aufzeichnungen des 16. Jahrhunderts. Radiokarbondaten sprechen für einen etwas früheren Beginn der Ausdehnung.
+  typ: gruendung
+  themen: [politik, krieg]
+  regionen: [suedamerika]
+  orte: [cusco]
+  gewicht: 1
+  kurz: Unter Pachacuti Inka Yupanqui wird aus dem Königreich von Cusco das größte Reich des alten Amerika, Tawantinsuyu.
+  vorgeschichte: Reiche wie Wari und Tiwanaku haben in den Anden Straßen, Terrassen und Speicher hinterlassen, auf denen die Inka aufbauen.
+  ursachen:
+    - Sieg über die benachbarten Chanka
+    - Verbindung von Krieg, Bündnissen und Geschenken
+    - Straffe Organisation der Arbeitspflicht
+  verlauf: Pachacuti und seine Nachfolger dehnen das Reich von Ecuador bis Chile aus. Cusco wird ausgebaut, vermutlich entsteht in dieser Zeit auch Machu Picchu.
+  folgen:
+    - Straßennetz von Zehntausenden Kilometern Länge mit Läuferstafetten und Speichern
+    - Umsiedlung von Gruppen zur Sicherung der Herrschaft
+  langfristig: Um 1530 schwächen Seuchen und ein Bruderkrieg das Reich, kurz bevor Pizarro eintrifft.
+  global: Zur gleichen Zeit bauen auch die Azteken ihr Reich aus. Dass beide voneinander wussten, ist nicht belegt.
+  einordnung:
+    - { art: gesichert, text: 'Die Inka hatten keine Schrift im üblichen Sinn. Knotenschnüre, die Quipus, hielten Zahlen und vermutlich weitere Informationen fest.' }
+  personen: [pachacuti]
+  reiche: [inka]
+  quellen: [nova-inka, gale-inka, os1-8-3, altroy-inka]
+- id: fall-konstantinopels
+  titel: Eroberung Konstantinopels
+  zeit: 29.5.1453
+  typ: krieg
+  themen: [krieg, politik, religion]
+  regionen: [europa, vorderasien]
+  orte: [konstantinopel]
+  gewicht: 1
+  kurz: Sultan Mehmed II. nimmt Konstantinopel ein. Das Byzantinische Reich endet, die Stadt wird Hauptstadt der Osmanen.
+  vorgeschichte: Byzanz besteht seit der Plünderung durch Kreuzfahrer 1204 nur noch aus Resten. Die Osmanen beherrschen bereits große Teile des Balkans.
+  ursachen:
+    - Lage der Stadt zwischen den osmanischen Gebieten in Europa und Asien
+    - Ehrgeiz des jungen Sultans
+    - Überlegenheit an Menschen und Kanonen
+  verlauf: Rund 50 Tage belagert ein großes Heer die Mauern. Schwere Kanonen schlagen Breschen, Schiffe werden über Land ins Goldene Horn gezogen. Kaiser Konstantin XI. fällt.
+  folgen:
+    - Mehmed siedelt Muslime, Christen und Juden in der entvölkerten Stadt an
+    - Die Hagia Sophia wird Moschee
+  langfristig: Istanbul wird eine der größten Städte der Welt. Moskau beansprucht später die Nachfolge als Zentrum der Orthodoxie.
+  einordnung:
+    - { art: umstritten, text: 'Dass der Fall der Stadt Europas Suche nach dem Seeweg nach Indien auslöste, gilt als zu einfach. Portugal erkundete Afrika schon Jahrzehnte vorher.' }
+  personen: [mehmed-ii]
+  reiche: [byzanz, osmanen]
+  quellen: [os1-17-1, finkel-osmanen]
+- id: buchdruck-gutenberg
+  titel: Gutenberg druckt mit beweglichen Lettern
+  zeit: um 1450
+  typ: erfindung
+  themen: [wissenschaft, kultur, religion]
+  regionen: [europa]
+  orte: [mainz]
+  gewicht: 1
+  kurz: Johannes Gutenberg entwickelt in Mainz ein Verfahren, Bücher mit gegossenen Metalllettern und einer Presse zu vervielfältigen.
+  vorgeschichte: In China wird seit dem 11. Jahrhundert mit beweglichen Lettern experimentiert, in Korea werden 1377 mit Metalllettern Bücher gedruckt.
+  ursachen:
+    - Steigende Nachfrage nach Büchern durch Universitäten, Kirche und Städte
+    - Papier ist billiger als Pergament
+    - Erfahrung mit Metallguss und Pressen
+  verlauf: Um 1455 ist die Bibel mit 42 Zeilen fertig. Bis 1500 gibt es in mehr als 200 europäischen Orten Druckereien.
+  folgen:
+    - Bücher werden billiger und zahlreicher
+    - Flugblätter, Kalender und Ablassbriefe verbreiten sich schnell
+  langfristig: Reformation, Wissenschaft und Verwaltung stützen sich auf gedruckte Texte. Auch Propaganda und Hetzschriften erreichen mehr Menschen.
+  einordnung:
+    - { art: umstritten, text: 'Wie viel Gutenberg von ostasiatischen Verfahren wusste, ist nicht belegt.' }
+  quellen: [os2-5-1, eisenstein-druck, roeck-renaissance, db-gutenberg]
+- id: granada
+  titel: Fall von Granada und Vertreibung der Juden
+  zeit: '1492'
+  typ: wandel
+  themen: [krieg, religion, politik]
+  regionen: [europa]
+  orte: [granada]
+  gewicht: 2
+  kurz: Kastilien und Aragón erobern das letzte muslimische Reich auf der Iberischen Halbinsel. Im selben Jahr müssen Juden sich taufen lassen oder das Land verlassen.
+  ursachen:
+    - Vereinigung der Kronen durch die Heirat von Isabella und Ferdinand
+    - Streben nach religiöser Einheit
+  folgen:
+    - Viele vertriebene Juden finden Aufnahme im Osmanischen Reich
+    - Auch Muslime werden trotz zugesagter Rechte bald zur Taufe gezwungen
+  langfristig: Die sephardischen Juden bewahren ihre spanische Sprache teils bis heute.
+  einordnung:
+    - { art: umstritten, text: 'Das Zusammenleben im muslimischen Spanien wird oft als friedliche „Convivencia“ beschrieben. Es gab Austausch, aber auch Ungleichheit und Verfolgungen.' }
+  quellen: [os2-5-2, os1-16-4]
+- id: kolumbus-1492
+  titel: Kolumbus erreicht die Karibik
+  zeit: 12.10.1492
+  typ: entdeckung
+  themen: [wirtschaft, politik, gesellschaft]
+  regionen: [mittelamerika, europa]
+  orte: [guanahani, sevilla]
+  gewicht: 1
+  kurz: Auf der Suche nach einem Westweg nach Asien landet Christoph Kolumbus auf den Bahamas. Damit beginnen dauerhafte Verbindungen zwischen Amerika und der übrigen Welt.
+  vorgeschichte: Portugal tastet sich an Afrika entlang nach Süden. Kolumbus unterschätzt den Umfang der Erde und hält den Weg nach Westen für kürzer.
+  ursachen:
+    - Interesse an Gold, Gewürzen und direktem Handel mit Asien
+    - Unterstützung durch Isabella von Kastilien
+    - Fortschritte in Schiffbau und Navigation
+  verlauf: Nach gut zwei Monaten erreichen drei Schiffe eine Insel, die die Taíno Guanahani nennen. Kolumbus nimmt sie für Kastilien in Besitz und verschleppt Bewohner nach Spanien.
+  folgen:
+    - 1494 teilen Spanien und Portugal ihre Ansprüche im Vertrag von Tordesillas
+    - Auf Hispaniola führen Zwangsarbeit, Gewalt und Krankheiten zum Zusammenbruch der Taíno-Bevölkerung
+  langfristig: 'Pflanzen, Tiere, Krankheiten und Menschen wechseln die Kontinente. Kartoffel, Mais und Maniok verändern die Ernährung in Europa, Asien und Afrika.'
+  global: Für die Menschen Amerikas war der Kontinent nicht neu. Er war seit weit über 10.000 Jahren besiedelt.
+  einordnung:
+    - { art: gesichert, text: 'Dass Gelehrte die Erde damals für eine Scheibe hielten, ist eine Legende. Strittig war ihre Größe.' }
+    - { art: umstritten, text: 'Wie viele Menschen 1492 in Amerika lebten, wird sehr unterschiedlich geschätzt, meist zwischen 40 und 100 Millionen.' }
+  personen: [kolumbus]
+  quellen: [fordham-kolumbus, os2-5-2, crosby-austausch, restall-mythen]
+- id: aotearoa-besiedlung
+  titel: Polynesier besiedeln Aotearoa
+  zeit: um 1300
+  datierung: Radiokarbondaten sprechen für eine Besiedlung im späten 13. oder frühen 14. Jahrhundert.
+  typ: entdeckung
+  themen: [gesellschaft, umwelt, wissenschaft]
+  regionen: [ozeanien]
+  orte: [aotearoa, tonga, hawaii, rapa-nui]
+  gewicht: 1
+  kurz: Seefahrer aus Ostpolynesien erreichen Neuseeland. Damit ist die Besiedlung der großen Inselgruppen des Pazifiks abgeschlossen.
+  vorgeschichte: Seit etwa 3000 Jahren breiten sich Menschen mit austronesischen Sprachen über den Pazifik aus. Um 1200 sind Hawaiʻi und Rapa Nui besiedelt.
+  ursachen:
+    - Navigation nach Sternen, Dünung, Wolken und Vögeln
+    - Hochseetüchtige Doppelrumpfboote
+    - Suche nach neuem Land
+  verlauf: Innerhalb weniger Generationen gründen die Ankommenden Siedlungen auf Nord- und Südinsel. Sie passen den Anbau tropischer Pflanzen wie der Süßkartoffel an das kühlere Klima an.
+  folgen:
+    - Entstehung der Kultur der Māori
+    - Die großen flugunfähigen Moa-Vögel sterben durch Jagd innerhalb von etwa 150 Jahren aus
+  langfristig: Die Besiedlung des Pazifiks gehört zu den größten seefahrerischen Leistungen der Menschheit.
+  einordnung:
+    - { art: gesichert, text: 'Süßkartoffeln aus Südamerika wurden in Polynesien schon vor Kolumbus angebaut. Das spricht für Kontakte über den Pazifik.' }
+  quellen: [kinaston-wairau, os1-8-1]

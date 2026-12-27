@@ -1,0 +1,128 @@
+- id: ueberblick
+  titel: 'In zehn Schritten durch 3000 Jahre'
+  grad: 1
+  beschreibung: 'Ein erster Überblick mit einem Schlüsselereignis aus jeder Epoche.'
+  schritte:
+    - 'ereignis:kyros-erobert-babylon'
+    - 'ereignis:einigung-chinas'
+    - 'ereignis:augustus-prinzipat'
+    - 'ereignis:hidschra'
+    - 'ereignis:mansa-musa'
+    - 'ereignis:kolumbus-1492'
+    - 'ereignis:franzoesische-revolution'
+    - 'ereignis:industrialisierung'
+    - 'ereignis:kriegsende-europa'
+    - 'ereignis:mauerfall'
+    - 'quiz:alle'
+- id: antike-reiche
+  titel: 'Reiche der Antike'
+  grad: 1
+  beschreibung: 'Persien, Alexander, Rom und China im Vergleich.'
+  schritte:
+    - 'reich:achaemeniden'
+    - 'person:alexander'
+    - 'reich:rom-kaiserzeit'
+    - 'reich:qin-han'
+    - 'vergleich:rom-han'
+    - 'zusammenhang:ende-roms'
+    - 'quiz:antike'
+- id: mittelalter-global
+  titel: 'Mittelalter weltweit'
+  grad: 2
+  beschreibung: 'Das Mittelalter war mehr als Ritter und Burgen.'
+  schritte:
+    - 'person:karl-der-grosse'
+    - 'reich:kalifat'
+    - 'reich:tang'
+    - 'vergleich:europa-islam'
+    - 'reich:mali'
+    - 'konflikt:mongolische-eroberungen'
+    - 'ereignis:schwarzer-tod'
+    - 'dokument:ibn-battuta-mali'
+    - 'quiz:hochmittelalter'
+- id: neue-welten
+  titel: 'Begegnung und Eroberung'
+  grad: 2
+  beschreibung: 'Europa, Amerika und Afrika nach 1492.'
+  schritte:
+    - 'dokument:kolumbus-tagebuch'
+    - 'vergleich:azteken-inka'
+    - 'ereignis:fall-tenochtitlans'
+    - 'zusammenhang:kolumbischer-austausch'
+    - 'ereignis:sklavenhandel'
+    - 'person:toussaint'
+    - 'quiz:fruehe-neuzeit'
+- id: revolutionen
+  titel: 'Zeitalter der Revolutionen'
+  grad: 2
+  beschreibung: 'Von Philadelphia über Paris und Haiti bis Caracas.'
+  schritte:
+    - 'dokument:unabhaengigkeitserklaerung'
+    - 'dokument:menschenrechte-1789'
+    - 'konflikt:haiti-revolution'
+    - 'vergleich:revolution-usa-frankreich'
+    - 'person:bolivar'
+    - 'ereignis:revolution-1848'
+    - 'quiz:19-jahrhundert'
+- id: industrie
+  titel: 'Industrie und Gesellschaft'
+  grad: 2
+  beschreibung: 'Wie Maschinen Arbeit, Städte und Politik veränderten.'
+  schritte:
+    - 'zusammenhang:industrialisierung-folgen'
+    - 'technik:dampfmaschine'
+    - 'alltag:arbeit'
+    - 'alltag:kindheit'
+    - 'vergleich:industrie-gb-d'
+    - 'person:marx'
+    - 'quiz:19-jahrhundert'
+- id: diktatur-krieg
+  titel: 'Demokratie, Diktatur und Holocaust'
+  grad: 3
+  beschreibung: 'Wie eine Demokratie zerstört wurde und welche Verbrechen folgten.'
+  schritte:
+    - 'ereignis:weimarer-verfassung'
+    - 'zusammenhang:ns-herrschaft'
+    - 'ereignis:machtuebertragung'
+    - 'ereignis:ueberfall-polen'
+    - 'ereignis:holocaust'
+    - 'dokument:wannsee-protokoll'
+    - 'ereignis:nuernberger-prozess'
+    - 'dokument:grundgesetz-artikel-1'
+    - 'quiz:weltkriege'
+- id: kalter-krieg-pfad
+  titel: 'Geteilte Welt'
+  grad: 2
+  beschreibung: 'Vom Kriegsende bis zur Auflösung der Sowjetunion.'
+  schritte:
+    - 'konflikt:kalter-krieg-konflikt'
+    - 'ereignis:berliner-luftbruecke'
+    - 'ereignis:kubakrise'
+    - 'konflikt:vietnamkriege'
+    - 'zusammenhang:ende-kalter-krieg'
+    - 'person:gorbatschow'
+    - 'quiz:kalter-krieg'
+- id: kolonialismus
+  titel: 'Kolonialismus und Befreiung'
+  grad: 3
+  beschreibung: 'Eroberung, Widerstand und Unabhängigkeit in Afrika und Asien.'
+  schritte:
+    - 'ereignis:berliner-konferenz'
+    - 'ereignis:adua'
+    - 'ereignis:voelkermord-herero-nama'
+    - 'dokument:brief-lin-zexu'
+    - 'person:gandhi'
+    - 'ereignis:jahr-afrikas'
+    - 'person:mandela'
+    - 'quiz:kalter-krieg'
+- id: quellen-lesen
+  titel: 'Quellen lesen lernen'
+  grad: 1
+  beschreibung: 'An sechs Beispielen üben, was eine Quelle verrät und was nicht.'
+  schritte:
+    - 'dokument:res-gestae'
+    - 'dokument:urban-clermont'
+    - 'dokument:boccaccio-pest'
+    - 'dokument:kolumbus-tagebuch'
+    - 'dokument:emanzipationserklaerung'
+    - 'dokument:erklaerung-menschenrechte'

@@ -1,0 +1,585 @@
+- id: boxerkrieg
+  titel: Boxeraufstand und Intervention in China
+  zeit: 1899–1901
+  typ: revolution
+  themen: [krieg, politik, religion]
+  regionen: [ostasien]
+  orte: [peking]
+  gewicht: 2
+  kurz: Eine Bewegung aus Bauern und Kampfkunstgruppen wendet sich gegen Missionare und fremden Einfluss. Acht Staaten schicken Truppen und schlagen sie nieder.
+  ursachen:
+    - Dürre und Armut in Nordchina
+    - Vorrechte ausländischer Mächte und Missionen
+  folgen:
+    - Plünderung Pekings und Strafexpeditionen
+    - China muss eine riesige Entschädigung zahlen
+  langfristig: Die Qing-Regierung beginnt Reformen, verliert aber weiter an Ansehen.
+  einordnung:
+    - { art: gesichert, text: 'Beide Seiten verübten Gewalttaten. Kaiser Wilhelm II. forderte die deutschen Truppen auf, keine Gefangenen zu machen.' }
+  reiche: [qing]
+  quellen: [os2-9-4, rowe-qing]
+- id: voelkermord-herero-nama
+  titel: Völkermord an Herero und Nama
+  zeit: 1904–1908
+  typ: verbrechen
+  themen: [krieg, politik, gesellschaft]
+  regionen: [subsahara]
+  orte: [waterberg]
+  gewicht: 1
+  kurz: In Deutsch-Südwestafrika, dem heutigen Namibia, ermorden deutsche Kolonialtruppen einen großen Teil der Herero und Nama.
+  vorgeschichte: Siedler haben den Herero durch Betrug, Schulden und Gewalt Land und Vieh genommen. Im Januar 1904 erheben sie sich.
+  ursachen:
+    - Landraub und Rechtlosigkeit in der Kolonie
+    - Rassistische Kriegsführung unter General Lothar von Trotha
+  verlauf: Nach der Schlacht am Waterberg treibt das Militär die Herero in die Omaheke-Wüste und besetzt Wasserstellen. Im Oktober 1904 befiehlt Trotha, jeden Herero zu erschießen. Überlebende sterben in Konzentrationslagern an Hunger, Krankheit und Zwangsarbeit.
+  folgen:
+    - Schätzungen nennen bis zu 80 Prozent der Herero und die Hälfte der Nama als Opfer
+    - Verlust fast allen Landes
+  langfristig: 2021 erkannte die deutsche Regierung die Taten als Völkermord an. Über Entschädigung und Beteiligung der Nachkommen wird weiter gestritten.
+  einordnung:
+    - { art: gesichert, text: 'Der Vernichtungsbefehl ist erhalten. In der Forschung gelten die Taten weithin als erster Völkermord des 20. Jahrhunderts.' }
+    - { art: umstritten, text: 'Wie eng die Verbindung zu den NS-Verbrechen ist, wird kontrovers diskutiert.' }
+  reiche: [deutsches-kaiserreich]
+  quellen: [lemo-herero, os2-9-4, zimmerer-voelkermord]
+- id: russisch-japanischer-krieg
+  titel: Russisch-Japanischer Krieg
+  zeit: 1904–1905
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [ostasien]
+  orte: [port-arthur]
+  gewicht: 2
+  kurz: Japan besiegt das Russische Reich zu Land und zur See. Erstmals in der Moderne unterliegt eine europäische Großmacht einem asiatischen Staat.
+  ursachen:
+    - Konkurrenz um Korea und die Mandschurei
+  folgen:
+    - Revolution von 1905 in Russland
+    - Japan annektiert 1910 Korea
+  langfristig: Gegner der Kolonialherrschaft in Asien und Afrika schöpfen Hoffnung. Für Koreaner beginnt dagegen eine harte Fremdherrschaft.
+  reiche: [japan, russland]
+  quellen: [us-portsmouth, os2-11-1]
+- id: chinesische-revolution-1911
+  titel: Ende des chinesischen Kaiserreichs
+  zeit: 10.10.1911 – 12.2.1912
+  typ: revolution
+  themen: [politik]
+  regionen: [ostasien]
+  orte: [wuhan, nanjing, peking]
+  gewicht: 1
+  kurz: Ein Aufstand in Wuchang löst den Sturz der Qing aus. China wird Republik, der letzte Kaiser Puyi dankt ab.
+  vorgeschichte: Verlorene Kriege, Schulden und fremde Vorrechte haben die Dynastie geschwächt. Reformen kommen spät.
+  ursachen:
+    - Nationalismus gegen Mandschu-Herrschaft und ausländische Mächte
+    - Streit um Eisenbahnen
+    - Aktivität der Revolutionäre um Sun Yat-sen
+  verlauf: Provinzen sagen sich los. Sun Yat-sen wird vorläufiger Präsident und überlässt das Amt dem General Yuan Shikai, damit dieser den Kaiser zur Abdankung bringt.
+  folgen:
+    - Nach Yuans Tod 1916 kämpfen Militärherrscher um die Macht
+    - Entstehung von Nationaler und Kommunistischer Partei als Rivalen
+  langfristig: Mehr als 2000 Jahre Kaisertum gehen zu Ende.
+  reiche: [qing]
+  quellen: [us-china1911, rowe-qing]
+- id: attentat-sarajewo
+  titel: Attentat von Sarajevo
+  zeit: 28.6.1914
+  typ: wandel
+  themen: [politik, krieg]
+  regionen: [europa]
+  orte: [sarajewo]
+  gewicht: 1
+  kurz: Der bosnische Serbe Gavrilo Princip erschießt den österreichischen Thronfolger Franz Ferdinand und dessen Frau Sophie. Fünf Wochen später stehen die Großmächte im Krieg.
+  vorgeschichte: Österreich-Ungarn hat 1908 Bosnien annektiert. Zwei Balkankriege haben Serbien gestärkt. Europa ist in zwei Bündnisse geteilt.
+  ursachen:
+    - Ziel der Attentäter, die Südslawen zu befreien
+    - Unterstützung durch Kreise des serbischen Geheimdienstes
+  verlauf: Nach einem gescheiterten Bombenwurf biegt der Wagen falsch ab und hält vor Princip. Deutschland sichert Österreich-Ungarn volle Unterstützung zu. Auf ein hartes Ultimatum und die Kriegserklärung an Serbien folgen Mobilmachungen und weitere Kriegserklärungen.
+  folgen:
+    - Beginn des Ersten Weltkriegs Ende Juli und Anfang August 1914
+  langfristig: Die Julikrise ist bis heute ein Lehrstück darüber, wie Diplomatie scheitert.
+  einordnung:
+    - { art: umstritten, text: 'Fritz Fischer sah 1961 die Hauptverantwortung bei der deutschen Führung. Christopher Clark betonte 2012 die Mitverantwortung aller. Die Mehrheit schreibt Berlin und Wien weiterhin einen großen Anteil zu.' }
+  reiche: [oesterreich-ungarn, deutsches-kaiserreich]
+  quellen: [lemo-sarajewo, lemo-juli, clark-schlafwandler]
+- id: voelkermord-armenier
+  titel: Völkermord an den Armeniern
+  zeit: 1915–1916
+  typ: verbrechen
+  themen: [krieg, politik, gesellschaft]
+  regionen: [vorderasien]
+  orte: [konstantinopel, aleppo]
+  gewicht: 1
+  kurz: Die jungtürkische Regierung des Osmanischen Reiches lässt Armenier ermorden und auf Todesmärsche in die syrische Wüste schicken. Mindestens 664.000, möglicherweise bis zu 1,2 Millionen Menschen sterben.
+  vorgeschichte: Schon in den 1890er-Jahren gab es Massaker. Nach Gebietsverlusten auf dem Balkan sieht die Führung Minderheiten als Bedrohung.
+  ursachen:
+    - Radikaler Nationalismus der regierenden Jungtürken
+    - Kriegslage und Vorwurf der Zusammenarbeit mit Russland
+  verlauf: Am 24. April 1915 werden armenische Persönlichkeiten in Konstantinopel verhaftet. Männer werden erschossen, Frauen und Kinder nach Süden getrieben, viele verhungern oder werden überfallen.
+  folgen:
+    - Weitgehende Auslöschung armenischen Lebens in Anatolien
+    - Auch Assyrer und Griechen werden verfolgt und getötet
+  langfristig: Der Jurist Raphael Lemkin, der den Begriff Genozid prägte, bezog sich auch auf dieses Verbrechen.
+  einordnung:
+    - { art: gesichert, text: 'Die Geschichtswissenschaft bewertet die Ereignisse mit großer Mehrheit als Völkermord. Der türkische Staat lehnt diese Einstufung ab.' }
+    - { art: gesichert, text: 'Das verbündete Deutsche Reich wusste durch seine Diplomaten von den Morden und schritt nicht ein.' }
+  reiche: [osmanen]
+  quellen: [ushmm-armenien, os2-11-2]
+- id: oktoberrevolution
+  titel: Oktoberrevolution
+  zeit: 7.11.1917
+  datierung: In Russland galt noch der julianische Kalender, dort war es der 25. Oktober. Daher der Name.
+  typ: revolution
+  themen: [politik, gesellschaft]
+  regionen: [europa]
+  orte: [petersburg]
+  gewicht: 1
+  kurz: Die Bolschewiki unter Lenin stürzen die Provisorische Regierung in Petrograd. Es entsteht der erste Staat, der sich auf den Kommunismus beruft.
+  vorgeschichte: Im Februar 1917 hat eine Revolution den Zaren gestürzt. Die neue Regierung führt den Krieg weiter und verschiebt die Landreform.
+  ursachen:
+    - Kriegsmüdigkeit und Hunger
+    - Landhunger der Bauern
+    - Straffe Organisation der Bolschewiki und ihr Versprechen von Frieden, Land und Brot
+  verlauf: Rote Garden besetzen Bahnhöfe, Brücken und den Winterpalast. Als bei der Wahl zur Verfassungsversammlung die Bolschewiki keine Mehrheit erhalten, lösen sie das Parlament im Januar 1918 auf.
+  folgen:
+    - Friede von Brest-Litowsk mit Deutschland
+    - Bürgerkrieg mit Millionen Toten durch Kampf, Hunger und Seuchen
+    - 1922 Gründung der Sowjetunion
+  langfristig: Die Revolution inspiriert kommunistische Bewegungen weltweit und verstärkt die Angst vor ihnen.
+  einordnung:
+    - { art: umstritten, text: 'War es eine Massenrevolution oder der Staatsstreich einer kleinen Partei? Beide Sichtweisen finden Belege.' }
+  personen: [lenin, stalin]
+  reiche: [russland, sowjetunion]
+  quellen: [os2-12-2, os2-11-5, kotkin-stalin]
+- id: spanische-grippe
+  titel: Grippepandemie
+  zeit: 1918–1920
+  typ: katastrophe
+  themen: [umwelt, gesellschaft]
+  regionen: [nordamerika, europa, suedasien, subsahara, ozeanien, ostasien]
+  gewicht: 2
+  kurz: Eine Influenza-Pandemie erfasst rund ein Drittel der Menschheit. Schätzungen reichen von 20 bis über 50 Millionen Toten.
+  ursachen:
+    - Neues Grippevirus
+    - Truppentransporte und geschwächte Bevölkerungen am Kriegsende
+  folgen:
+    - Indien verliert vermutlich über zwölf Millionen Menschen
+    - Ausbau öffentlicher Gesundheitsdienste
+  einordnung:
+    - { art: gesichert, text: 'Der Name „Spanische Grippe“ kommt daher, dass Zeitungen im neutralen Spanien offen berichteten. Dort lag nicht der Ursprung.' }
+  quellen: [os2-11-5, os2-12-1]
+- id: frauenwahlrecht
+  titel: Frauenwahlrecht in Deutschland
+  zeit: 12.11.1918
+  typ: vertrag
+  themen: [politik, gesellschaft]
+  regionen: [europa]
+  orte: [berlin, weimar]
+  gewicht: 2
+  kurz: Der Rat der Volksbeauftragten verkündet das Wahlrecht für Frauen. Im Januar 1919 wählen und kandidieren sie erstmals zur Nationalversammlung.
+  ursachen:
+    - Jahrzehntelanger Kampf der Frauenbewegung
+    - Revolution und Ende der Monarchie
+  folgen:
+    - 37 Frauen ziehen in die Nationalversammlung ein, Marie Juchacz hält als erste eine Rede
+  langfristig: Neuseeland hatte Frauen schon 1893 das Wahlrecht gegeben, Finnland 1906, die Schweiz folgt auf Bundesebene erst 1971.
+  quellen: [lemo-frauenwahlrecht, lemo-revolution-1918]
+- id: versailler-vertrag
+  titel: Vertrag von Versailles
+  zeit: 28.6.1919
+  typ: vertrag
+  themen: [politik]
+  regionen: [europa]
+  orte: [versailles]
+  gewicht: 1
+  kurz: Der Vertrag beendet den Kriegszustand zwischen Deutschland und den Siegern. Deutschland verliert Gebiete und Kolonien und muss Reparationen zahlen.
+  vorgeschichte: Waffenstillstand am 11. November 1918. In Paris verhandeln vor allem die USA, Großbritannien und Frankreich. Die Verlierer sind ausgeschlossen.
+  ursachen:
+    - Sicherheitsbedürfnis Frankreichs
+    - Forderung nach Wiedergutmachung
+    - Wilsons Programm für Selbstbestimmung und einen Völkerbund
+  verlauf: Unter Androhung neuer Kämpfe unterzeichnet Deutschland in Versailles, genau fünf Jahre nach dem Attentat von Sarajevo.
+  folgen:
+    - Abrüstung und Verlust von etwa einem Siebtel des Gebiets
+    - Gründung des Völkerbunds
+    - Mandatsgebiete unter Kontrolle der Sieger statt Unabhängigkeit
+  langfristig: Fast alle deutschen Parteien lehnen den Vertrag ab. Die Rechte nutzt ihn für die Lüge vom Dolchstoß und gegen die Republik.
+  global: Delegierte aus Korea, Ägypten, Indien und Vietnam hoffen vergeblich auf Selbstbestimmung. In China führen Zugeständnisse an Japan zur Bewegung des Vierten Mai.
+  einordnung:
+    - { art: umstritten, text: 'Machte Versailles den Zweiten Weltkrieg unvermeidlich? Die meisten Historiker verneinen das und verweisen auf spätere Entscheidungen.' }
+  reiche: [deutsches-kaiserreich]
+  quellen: [lemo-versailles, avalon-versailles, os2-12-1]
+- id: weimarer-verfassung
+  titel: Weimarer Republik
+  zeit: 1919–1933
+  typ: gruendung
+  themen: [politik, kultur, gesellschaft]
+  regionen: [europa]
+  orte: [weimar, berlin]
+  gewicht: 1
+  kurz: Deutschland wird zur parlamentarischen Demokratie mit Grundrechten und gleichem Wahlrecht für Frauen und Männer. Nach 14 Jahren wird sie zerstört.
+  vorgeschichte: Matrosen, Arbeiter und Soldaten haben im November 1918 die Monarchie gestürzt.
+  ursachen:
+    - Kriegsniederlage und Revolution
+    - Zusammenarbeit von SPD, Zentrum und Linksliberalen
+  verlauf: Die junge Republik übersteht Putschversuche von rechts und Aufstände von links sowie die Hyperinflation 1923. Ab 1924 folgt eine Phase der Erholung mit kultureller Blüte. Die Weltwirtschaftskrise stärkt Nationalsozialisten und Kommunisten.
+  folgen:
+    - Ab 1930 regieren Kanzler mit Notverordnungen des Präsidenten
+    - Am 30. Januar 1933 ernennt Hindenburg Hitler zum Reichskanzler
+  langfristig: Die Erfahrungen prägen 1949 das Grundgesetz, etwa beim konstruktiven Misstrauensvotum und dem Schutz der Grundrechte.
+  einordnung:
+    - { art: deutung, text: 'Die Republik war nicht von Anfang an zum Scheitern verurteilt. Neuere Forschung betont Chancen und Verantwortung einzelner Akteure.' }
+  quellen: [lemo-weimar, lemo-inflation, winkler-westen]
+- id: weltwirtschaftskrise
+  titel: Börsenkrach und Weltwirtschaftskrise
+  zeit: 24.10.1929
+  typ: katastrophe
+  themen: [wirtschaft, politik, gesellschaft]
+  regionen: [nordamerika, europa, suedamerika]
+  orte: [new-york, berlin]
+  gewicht: 1
+  kurz: Kursstürze an der New Yorker Börse leiten die schwerste Wirtschaftskrise des 20. Jahrhunderts ein. Millionen Menschen werden arbeitslos.
+  vorgeschichte: In den USA haben viele mit geliehenem Geld Aktien gekauft. Landwirtschaft und Industrie erzeugen mehr, als verkauft werden kann.
+  ursachen:
+    - Spekulation auf Kredit
+    - Überproduktion
+    - Abhängigkeit Europas von amerikanischen Krediten
+    - Fehler von Banken und Notenbanken
+  verlauf: Auf den „Schwarzen Donnerstag“ folgen Bankenpleiten. Staaten erhöhen Zölle, der Welthandel schrumpft um etwa zwei Drittel seines Werts. In Deutschland sind Anfang 1932 über sechs Millionen Menschen arbeitslos.
+  folgen:
+    - Hunger und Verzweiflung
+    - In den USA greift der Staat unter Roosevelt mit dem New Deal ein
+    - In Deutschland wächst die Zustimmung zur NSDAP
+  langfristig: Regierungen übernehmen mehr Verantwortung für Wirtschaft und soziale Sicherung.
+  global: Rohstoffländer in Lateinamerika, Afrika und Asien trifft der Preisverfall besonders hart.
+  personen: [roosevelt]
+  quellen: [lemo-weltwirtschaftskrise, os2-12-3]
+- id: salzmarsch
+  titel: Gandhis Salzmarsch
+  zeit: 12.3.1930 – 6.4.1930
+  typ: revolution
+  themen: [politik, gesellschaft]
+  regionen: [suedasien]
+  orte: [dandi]
+  gewicht: 2
+  kurz: Mohandas Gandhi zieht zu Fuß ans Meer und hebt aus Protest gegen das britische Salzmonopol Salz auf. Millionen folgen dem gewaltlosen Gesetzesbruch.
+  ursachen:
+    - Steuer auf ein Grundnahrungsmittel
+    - Forderung des Nationalkongresses nach voller Unabhängigkeit
+  folgen:
+    - Zehntausende Verhaftungen
+    - Weltweite Berichte über die Gewalt der Polizei
+  langfristig: Die Methode des gewaltlosen Widerstands beeinflusst Martin Luther King und viele andere.
+  personen: [gandhi]
+  reiche: [britisches-empire]
+  quellen: [os2-12-5, nobel-gandhi]
+- id: holodomor
+  titel: Hungersnot in der Sowjetukraine
+  zeit: 1932–1933
+  typ: verbrechen
+  themen: [politik, gesellschaft, wirtschaft]
+  regionen: [europa, zentralasien]
+  orte: [kiew]
+  gewicht: 1
+  kurz: Die erzwungene Kollektivierung und die Beschlagnahme von Getreide führen in der Sowjetunion zu Millionen Hungertoten, die meisten in der Ukraine, gemessen an der Bevölkerung besonders viele in Kasachstan.
+  vorgeschichte: Stalin will die Industrie schnell aufbauen und zwingt Bauern in Kollektivbetriebe. Wohlhabendere Bauern werden als „Kulaken“ deportiert.
+  ursachen:
+    - Überhöhte Ablieferungspflichten
+    - Verbot, Hungergebiete zu verlassen
+    - Misstrauen der Führung gegen ukrainische Eigenständigkeit
+  verlauf: Brigaden durchsuchen Häuser und nehmen auch letzte Vorräte. Die Regierung exportiert weiter Getreide und lehnt Hilfe ab.
+  folgen:
+    - Allein in der Ukraine sterben nach vielen Schätzungen etwa 3,5 bis 4 Millionen Menschen
+    - Verfolgung ukrainischer Intellektueller
+  langfristig: Die Ukraine nennt die Hungersnot Holodomor, Tötung durch Hunger. Sowjetische Behörden leugneten sie bis in die 1980er-Jahre.
+  einordnung:
+    - { art: gesichert, text: 'Die Hungersnot wurde durch politische Entscheidungen verursacht und verschärft.' }
+    - { art: umstritten, text: 'Viele Staaten, darunter 2022 der Deutsche Bundestag, stufen sie als Völkermord ein. Ein Teil der Forschung sieht die nötige Vernichtungsabsicht nicht als erwiesen an.' }
+  personen: [stalin]
+  reiche: [sowjetunion]
+  quellen: [os2-12-2, snyder-bloodlands]
+- id: machtuebertragung
+  titel: Hitler wird Reichskanzler
+  zeit: 30.1.1933
+  typ: wandel
+  themen: [politik, gesellschaft]
+  regionen: [europa]
+  orte: [berlin]
+  gewicht: 1
+  kurz: Reichspräsident Hindenburg ernennt Adolf Hitler zum Kanzler. Innerhalb weniger Monate zerstören die Nationalsozialisten Demokratie und Rechtsstaat.
+  vorgeschichte: Die NSDAP ist 1932 stärkste Partei, verliert im November aber Stimmen. Konservative Politiker um Franz von Papen glauben, Hitler für sich nutzen zu können.
+  ursachen:
+    - Wirtschaftskrise und Massenarbeitslosigkeit
+    - Ablehnung der Republik in Eliten und Teilen der Bevölkerung
+    - Spaltung der Gegner
+    - Fehleinschätzung konservativer Politiker
+  verlauf: Nach dem Reichstagsbrand Ende Februar werden Grundrechte aufgehoben. Am 23. März stimmt der Reichstag dem Ermächtigungsgesetz zu, nur die SPD stimmt dagegen, die Kommunisten sind bereits verfolgt. Bis Juli sind alle anderen Parteien verboten oder aufgelöst.
+  folgen:
+    - Errichtung von Konzentrationslagern ab März 1933
+    - Boykott jüdischer Geschäfte und Entlassung jüdischer Beamter
+    - Gleichschaltung von Ländern, Gewerkschaften und Presse
+  langfristig: Der Weg führt in den Zweiten Weltkrieg und den Holocaust.
+  einordnung:
+    - { art: deutung, text: 'Das Wort „Machtergreifung“ stammt aus der Sprache der Nationalsozialisten. Viele Historiker sprechen von Machtübertragung, weil Hitler von anderen ins Amt gebracht wurde.' }
+  personen: [hitler]
+  quellen: [lemo-hitler, lemo-ermaechtigung, lemo-ns, kershaw-hitler]
+- id: nuernberger-gesetze
+  titel: Nürnberger Gesetze
+  zeit: 15.9.1935
+  typ: verbrechen
+  themen: [politik, gesellschaft]
+  regionen: [europa]
+  orte: [nuernberg]
+  gewicht: 2
+  kurz: Der Reichstag beschließt Gesetze, die Jüdinnen und Juden zu Menschen minderen Rechts machen. Ehen mit Nichtjuden werden verboten.
+  ursachen:
+    - Antisemitismus als Kern der NS-Ideologie
+    - Druck radikaler Parteigruppen
+  folgen:
+    - Entzug der politischen Rechte
+    - Später Ausweitung auf Sinti, Roma und Schwarze Menschen
+  langfristig: Die Gesetze sind ein Schritt auf dem Weg von Ausgrenzung über die Novemberpogrome 1938 bis zur Ermordung.
+  personen: [hitler]
+  quellen: [lemo-nuernberger-gesetze, ushmm-holocaust]
+- id: massaker-nanjing
+  titel: Massaker von Nanjing
+  zeit: 13.12.1937 – 1.1938
+  typ: verbrechen
+  themen: [krieg]
+  regionen: [ostasien]
+  orte: [nanjing]
+  gewicht: 1
+  kurz: Nach der Eroberung der chinesischen Hauptstadt ermorden japanische Soldaten über Wochen Gefangene und Zivilisten und vergewaltigen Zehntausende Frauen.
+  vorgeschichte: Japan hat 1931 die Mandschurei besetzt. Im Juli 1937 beginnt mit einem Zwischenfall bei Peking der offene Krieg.
+  ursachen:
+    - Entmenschlichung des Gegners in der japanischen Armee
+    - Duldung durch die militärische Führung
+  verlauf: Ausländer richten eine Sicherheitszone ein, unter ihnen der deutsche Kaufmann und Nationalsozialist John Rabe. Hunderttausende suchen dort Schutz.
+  folgen:
+    - Die chinesische Regierung zieht sich nach Chongqing zurück und kämpft weiter
+  langfristig: Das Gedenken belastet bis heute die Beziehungen zwischen China und Japan.
+  einordnung:
+    - { art: gesichert, text: 'Das Massaker ist durch Fotos, Tagebücher, Berichte und Gerichtsurteile belegt.' }
+    - { art: umstritten, text: 'Die Zahl der Toten wird verschieden angegeben. China nennt 300.000, viele Historiker gehen von 100.000 bis 200.000 aus.' }
+  reiche: [japan]
+  quellen: [os2-13-1, os2-13-2, us-pearl-harbor]
+- id: novemberpogrome
+  titel: Novemberpogrome
+  zeit: 9.11.1938 – 10.11.1938
+  typ: verbrechen
+  themen: [gesellschaft, politik, religion]
+  regionen: [europa]
+  orte: [berlin, wien]
+  gewicht: 1
+  kurz: SA, SS und Mitläufer zerstören im Deutschen Reich Hunderte Synagogen und Tausende Geschäfte, misshandeln und töten Juden.
+  vorgeschichte: Seit 1933 werden Juden Schritt für Schritt entrechtet. Das Attentat eines jungen Mannes in Paris dient als Vorwand.
+  ursachen:
+    - Von der Parteiführung um Goebbels ausgelöste Gewalt
+    - Verbreiteter Antisemitismus
+  verlauf: Polizei und Feuerwehr greifen meist nicht ein. Rund 30.000 jüdische Männer werden in Konzentrationslager verschleppt.
+  folgen:
+    - Juden müssen selbst für die Schäden zahlen
+    - Enteignung jüdischer Betriebe
+    - Zehntausende versuchen zu fliehen, viele Länder nehmen kaum jemanden auf
+  langfristig: Der 9. November ist in Deutschland ein Tag des Gedenkens.
+  einordnung:
+    - { art: gesichert, text: 'Offiziell war von 91 Toten die Rede. Mit den Opfern in Lagern und den Suiziden waren es weit mehr.' }
+  quellen: [ushmm-kristallnacht, ushmm-holocaust]
+- id: ueberfall-polen
+  titel: Überfall auf Polen
+  zeit: 1.9.1939
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [europa]
+  orte: [warschau]
+  gewicht: 1
+  kurz: Deutschland greift Polen ohne Kriegserklärung an. Großbritannien und Frankreich erklären Deutschland am 3. September den Krieg.
+  vorgeschichte: Hitler hat Österreich und die Tschechoslowakei an sich gerissen. Am 23. August schließen Deutschland und die Sowjetunion einen Nichtangriffspakt mit geheimem Zusatz zur Aufteilung Osteuropas.
+  ursachen:
+    - Hitlers Ziel, „Lebensraum“ im Osten zu erobern
+    - Der Pakt mit Stalin verhindert einen sofortigen Zweifrontenkrieg
+    - Scheitern der Beschwichtigungspolitik
+  verlauf: Panzer und Flugzeuge brechen den Widerstand in wenigen Wochen. Am 17. September marschiert die Sowjetunion von Osten ein.
+  folgen:
+    - Teilung Polens
+    - Ermordung polnischer Führungsschichten durch deutsche und sowjetische Einheiten
+    - Einrichtung von Ghettos für Juden
+  langfristig: In sechs Kriegsjahren verliert Polen etwa sechs Millionen Bürger, die Hälfte davon Juden.
+  personen: [hitler, stalin]
+  reiche: [sowjetunion]
+  quellen: [lemo-polen, lemo-hitler-stalin, snyder-bloodlands]
+- id: ueberfall-sowjetunion
+  titel: Überfall auf die Sowjetunion
+  zeit: 22.6.1941
+  typ: krieg
+  themen: [krieg]
+  regionen: [europa]
+  orte: [moskau, kiew]
+  gewicht: 1
+  kurz: Mit über drei Millionen Soldaten greift Deutschland die Sowjetunion an. Der Krieg ist von Anfang an als Vernichtungskrieg geplant.
+  vorgeschichte: Trotz des Nichtangriffspakts bereitet Hitler seit 1940 den Angriff vor. Stalin schenkt Warnungen keinen Glauben.
+  ursachen:
+    - Rassenideologie und Streben nach „Lebensraum“
+    - Zugriff auf Getreide und Öl
+    - Unterschätzung der Roten Armee
+  verlauf: Die Wehrmacht dringt bis vor Moskau vor und wird im Dezember 1941 zurückgeschlagen. Einsatzgruppen erschießen Juden, Kommunisten und Roma. Leningrad wird 872 Tage belagert, Hunderttausende verhungern.
+  folgen:
+    - Etwa drei Millionen sowjetische Kriegsgefangene sterben in deutscher Hand
+    - Beginn der systematischen Ermordung der Juden
+  langfristig: Die Sowjetunion verliert im Krieg rund 27 Millionen Menschen, mehr als jedes andere Land.
+  einordnung:
+    - { art: gesichert, text: 'Die Wehrmacht war an Verbrechen beteiligt. Das Bild einer „sauberen Wehrmacht“ ist widerlegt.' }
+  personen: [hitler, stalin]
+  reiche: [sowjetunion]
+  quellen: [lemo-sowjetunion, snyder-bloodlands, beevor-weltkrieg]
+- id: holocaust
+  titel: Holocaust (Schoah)
+  zeit: 1941–1945
+  datierung: Verfolgung und Entrechtung beginnen 1933. Die systematische Ermordung setzt mit dem Überfall auf die Sowjetunion im Juni 1941 ein.
+  typ: verbrechen
+  themen: [krieg, politik, gesellschaft, religion]
+  regionen: [europa]
+  orte: [auschwitz, warschau, berlin]
+  gewicht: 1
+  kurz: Das nationalsozialistische Deutschland und seine Helfer ermorden etwa sechs Millionen Jüdinnen und Juden, zwei Drittel der jüdischen Bevölkerung Europas.
+  vorgeschichte: Auf jahrhundertealte Judenfeindschaft baut der moderne Rassenantisemitismus auf. Ab 1933 entrechtet und beraubt der NS-Staat Juden, nach Kriegsbeginn sperrt er sie in Ghettos.
+  ursachen:
+    - Rassenantisemitismus als Kern der NS-Ideologie
+    - Krieg und Besatzung schaffen Zugriff und Deckung
+    - Beteiligung von Behörden, Militär, Bahn, Unternehmen und Helfern in besetzten Ländern
+  verlauf: Einsatzgruppen erschießen ab Sommer 1941 Hunderttausende, allein in Babyn Jar bei Kiew über 33.000 an zwei Tagen. Auf der Wannsee-Konferenz im Januar 1942 stimmen Behörden die Deportationen ab. In Vernichtungslagern wie Treblinka, Belzec, Sobibor und Auschwitz-Birkenau werden Menschen mit Gas ermordet.
+  folgen:
+    - Auslöschung jüdischen Lebens in weiten Teilen Europas
+    - Überlebende leiden ein Leben lang an den Folgen
+    - Prozesse gegen einen Teil der Täter
+  langfristig: Die Erinnerung an die Schoah prägt Menschenrechte, Völkerstrafrecht und politische Bildung. 1948 verabschieden die Vereinten Nationen die Konvention gegen Völkermord.
+  global: Auch Sinti und Roma werden Opfer eines Völkermords. Das Regime ermordet außerdem Menschen mit Behinderungen, sowjetische Kriegsgefangene, polnische Zivilisten, Homosexuelle, Zeugen Jehovas und politische Gegner.
+  einordnung:
+    - { art: gesichert, text: 'Der Holocaust gehört zu den am besten dokumentierten Verbrechen der Geschichte, durch Akten der Täter, Fotos, Funde, Geständnisse und Berichte Überlebender.' }
+    - { art: umstritten, text: 'Diskutiert wird, wann genau der Entschluss zur Ermordung aller europäischen Juden fiel und wie zentrale Befehle und Eigeninitiative zusammenwirkten.' }
+  personen: [hitler]
+  quellen: [ushmm-holocaust, lemo-voelkermord, lemo-wannsee, lemo-sinti-roma, hilberg-vernichtung, friedlaender-vernichtung]
+- id: pearl-harbor
+  titel: Angriff auf Pearl Harbor
+  zeit: 7.12.1941
+  typ: krieg
+  themen: [krieg]
+  regionen: [ozeanien, ostasien, nordamerika]
+  orte: [pearl-harbor]
+  gewicht: 1
+  kurz: Japanische Flugzeuge greifen die US-Flotte auf Hawaii an. Die USA treten in den Krieg ein, der nun die ganze Welt umfasst.
+  vorgeschichte: Wegen des Krieges in China und der Besetzung Indochinas sperren die USA Japan die Öllieferungen.
+  ursachen:
+    - Japans Streben nach Rohstoffen und Vorherrschaft in Asien
+    - Scheitern der Verhandlungen
+    - Hoffnung auf einen schnellen Schlag
+  verlauf: Rund 2400 Amerikaner sterben. Fast gleichzeitig überfällt Japan britische, niederländische und amerikanische Gebiete in Südostasien.
+  folgen:
+    - Kriegserklärung der USA an Japan, Deutschland erklärt den USA den Krieg
+    - Internierung von etwa 120.000 Menschen japanischer Herkunft in den USA
+  langfristig: Japans Siege zerstören den Glauben an die Unbesiegbarkeit der Kolonialmächte. Zugleich leiden Millionen unter japanischer Besatzung.
+  personen: [roosevelt]
+  reiche: [japan, usa]
+  quellen: [us-pearl-harbor, os2-13-2]
+- id: stalingrad
+  titel: Schlacht um Stalingrad
+  zeit: 8.1942 – 2.2.1943
+  typ: krieg
+  themen: [krieg]
+  regionen: [europa]
+  orte: [stalingrad]
+  gewicht: 2
+  kurz: Die Rote Armee kesselt die deutsche 6. Armee ein. Die Niederlage wird zum Symbol der Kriegswende in Europa.
+  ursachen:
+    - Deutscher Vorstoß zu den Ölfeldern des Kaukasus
+    - Hitlers Verbot des Rückzugs
+  folgen:
+    - Etwa 110.000 Soldaten geraten in Gefangenschaft, nur rund 6000 kehren zurück
+    - Auch weit mehr als eine Million sowjetische Soldaten sterben oder werden verwundet
+  einordnung:
+    - { art: deutung, text: 'Militärisch gilt oft schon das Scheitern vor Moskau 1941 als Wende. Stalingrad hatte vor allem eine große psychologische Wirkung.' }
+  personen: [hitler, stalin]
+  reiche: [sowjetunion]
+  quellen: [lemo-stalingrad, beevor-weltkrieg]
+- id: hungersnot-bengalen
+  titel: Hungersnot in Bengalen
+  zeit: '1943'
+  typ: katastrophe
+  themen: [wirtschaft, politik, gesellschaft]
+  regionen: [suedasien]
+  orte: [kalkutta]
+  gewicht: 2
+  kurz: In Britisch-Indien sterben bis zu drei Millionen Menschen an Hunger und Krankheiten.
+  ursachen:
+    - Ausfall der Reislieferungen aus dem japanisch besetzten Birma
+    - Inflation und Hamsterkäufe
+    - Vernichtung von Booten und Vorräten aus Angst vor einer Invasion
+    - Zu späte Hilfe
+  folgen:
+    - Weiterer Vertrauensverlust der britischen Herrschaft
+  einordnung:
+    - { art: umstritten, text: 'Wie groß die Verantwortung der Regierung Churchill ist, die Lieferungen verzögerte, wird heftig diskutiert.' }
+  personen: [churchill]
+  reiche: [britisches-empire]
+  quellen: [os2-13-3]
+- id: attentat-20-juli
+  titel: Attentat vom 20. Juli 1944
+  zeit: 20.7.1944
+  typ: revolution
+  themen: [politik, krieg]
+  regionen: [europa]
+  orte: [berlin]
+  gewicht: 3
+  kurz: Claus Schenk Graf von Stauffenberg zündet im Hauptquartier Hitlers eine Bombe. Hitler überlebt, der Umsturzversuch scheitert.
+  ursachen:
+    - Drohende Niederlage
+    - Entsetzen einiger Beteiligter über die Verbrechen
+  folgen:
+    - Hinrichtung von rund 200 Menschen, Tausende Verhaftungen
+  einordnung:
+    - { art: deutung, text: 'Unter den Verschwörern waren viele Konservative, die Hitler anfangs unterstützt hatten. Widerstand leisteten auch Arbeiter, Christen, Jugendliche, Partisanen und Häftlinge, etwa im Warschauer Ghetto.' }
+  personen: [hitler]
+  quellen: [lemo-20-juli]
+- id: kriegsende-europa
+  titel: Kriegsende in Europa
+  zeit: 8.5.1945
+  typ: wandel
+  themen: [krieg, politik]
+  regionen: [europa]
+  orte: [berlin]
+  gewicht: 1
+  kurz: Die Wehrmacht kapituliert bedingungslos. In Europa endet der Krieg, Konzentrationslager sind befreit, der Kontinent liegt in Trümmern.
+  vorgeschichte: Seit der Landung in der Normandie am 6. Juni 1944 kämpfen die Alliierten auch im Westen. Die Rote Armee erobert im Frühjahr 1945 Berlin.
+  ursachen:
+    - Überlegenheit der Alliierten an Menschen und Material
+    - Völlige Erschöpfung Deutschlands
+  verlauf: Hitler tötet sich am 30. April. Die Kapitulation wird am 7. Mai in Reims und in der Nacht zum 9. Mai in Berlin unterzeichnet.
+  folgen:
+    - Aufteilung Deutschlands in Besatzungszonen
+    - Flucht und Vertreibung von rund zwölf Millionen Deutschen
+    - Millionen Verschleppte und Überlebende suchen eine Heimat
+  langfristig: In Russland wird der 9. Mai gefeiert, für Polen und das Baltikum folgt auf die Befreiung sowjetische Herrschaft.
+  einordnung:
+    - { art: deutung, text: 'Bundespräsident Richard von Weizsäcker nannte den 8. Mai 1985 einen Tag der Befreiung. In der Bundesrepublik war diese Sicht lange umstritten.' }
+  personen: [hitler, churchill, roosevelt, stalin]
+  quellen: [lemo-kriegsende, os2-13-4, beevor-weltkrieg]
+- id: hiroshima
+  titel: Atombomben auf Hiroshima und Nagasaki
+  zeit: 6.8.1945 – 9.8.1945
+  typ: krieg
+  themen: [krieg, wissenschaft]
+  regionen: [ostasien]
+  orte: [hiroshima]
+  gewicht: 1
+  kurz: Die USA setzen die ersten Atomwaffen der Geschichte ein. Bis Ende 1945 sterben vermutlich mehr als 200.000 Menschen, die meisten Zivilisten.
+  vorgeschichte: Im geheimen Manhattan-Projekt haben die USA mit Großbritannien und Kanada die Bombe entwickelt. Schon vorher haben Brandbomben japanische Städte zerstört.
+  ursachen:
+    - Ziel, den Krieg ohne Invasion zu beenden
+    - Druck auf Japan und Signal an die Sowjetunion
+  verlauf: Am 6. August trifft eine Bombe Hiroshima, am 9. August eine zweite Nagasaki. Am 8. August erklärt die Sowjetunion Japan den Krieg. Am 15. August verkündet Kaiser Hirohito die Kapitulation.
+  folgen:
+    - Ende des Zweiten Weltkriegs am 2. September 1945
+    - Strahlenkrankheit und Spätfolgen für die Überlebenden, die Hibakusha
+  langfristig: Beginn des atomaren Wettrüstens und einer weltweiten Friedensbewegung.
+  einordnung:
+    - { art: umstritten, text: 'Ob die Bomben nötig waren, um den Krieg zu beenden, ist bis heute umstritten. Mitentscheidend war nach Ansicht vieler Fachleute auch der sowjetische Kriegseintritt.' }
+  reiche: [japan, usa]
+  quellen: [os2-13-4, os2-13-2]

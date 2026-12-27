@@ -1,0 +1,396 @@
+- id: osmanen
+  name: Osmanisches Reich
+  zeit: um 1299 – 1.11.1922
+  regionen: [vorderasien, europa, nordafrika]
+  hauptstadt: Bursa, Edirne, ab 1453 Konstantinopel
+  karte: [Osmanisches Reich]
+  karteJahr: 1650
+  kurz: Über 600 Jahre verband das Reich Balkan, Vorderasien und Nordafrika unter einer Dynastie.
+  entwicklung: Aus einem Fürstentum an der Grenze zu Byzanz wurde nach 1453 eine Weltmacht. 1517 kamen Syrien, Ägypten und Mekka hinzu.
+  herrschaft: Sultan, Großwesir und Statthalter. Im 19. Jahrhundert gab es Reformen und 1876 eine erste Verfassung.
+  ausdehnung: Im 17. Jahrhundert von Ungarn bis Jemen und von Algier bis zum Kaspischen Meer.
+  wirtschaft: Lage an den Wegen zwischen Asien und Europa. Im 19. Jahrhundert wuchsen die Schulden bei europäischen Banken.
+  gesellschaft: Viele Völker und Religionen. Nichtmuslime regelten eigene Angelegenheiten, waren aber lange nicht gleichgestellt.
+  religion: Sunnitischer Islam als Staatsreligion, der Sultan beanspruchte das Kalifat.
+  militaer: Die Janitscharen waren anfangs Christenkinder, die zwangsweise ausgehoben wurden. Frühe Nutzung schwerer Artillerie.
+  kultur: Moscheen des Baumeisters Sinan, Keramik aus Iznik und Kaffeehäuser.
+  niedergang: Nationale Bewegungen, Kriege gegen Russland und die Niederlage im Ersten Weltkrieg. 1922 schaffte Ankara das Sultanat ab.
+  nachwirkung: Die Türkei und zahlreiche Staaten des Nahen Ostens und des Balkans gingen daraus hervor.
+  herrscher:
+    - { name: Osman I., zeit: um 1299 – um 1324 }
+    - { name: Mehmed II., zeit: 1451–1481, person: mehmed-ii }
+    - { name: Selim I., zeit: 1512–1520 }
+    - { name: Süleyman I., zeit: 1520–1566 }
+    - { name: Mahmud II., zeit: 1808–1839 }
+    - { name: Abdülhamid II., zeit: 1876–1909 }
+  quellen: [gale-osmanen, finkel-osmanen, os2-4-2, os2-11-2]
+- id: azteken
+  name: Reich der Azteken
+  auch: [Dreibund, Mexica]
+  zeit: 1428 – 13.8.1521
+  regionen: [mittelamerika]
+  hauptstadt: Tenochtitlan
+  karte: [Aztekenreich]
+  karteJahr: 1500
+  kurz: Ein Bündnis dreier Städte, das Tribut aus weiten Teilen Zentralmexikos einzog.
+  entwicklung: Tenochtitlan, Texcoco und Tlacopan besiegten 1428 ihre Oberherren und dehnten ihre Macht rasch aus.
+  herrschaft: Ein vom Adel gewählter Herrscher. Unterworfene Städte behielten meist eigene Fürsten.
+  ausdehnung: Von der Golfküste bis zum Pazifik, mit unabhängigen Gebieten wie Tlaxcala dazwischen.
+  wirtschaft: Tribut, große Märkte, Kakaobohnen als Zahlungsmittel und Anbau auf künstlichen Seefeldern.
+  gesellschaft: Adel, Freie in Stadtvierteln, Händler und Sklaven. Schulbesuch war für Jungen und Mädchen vorgesehen.
+  religion: Menschenopfer sollten die Götter und die Sonne nähren. Spanische Zahlen dazu gelten als stark übertrieben.
+  militaer: Elitekrieger der Adler und Jaguare und Kriege, um Gefangene zu machen.
+  kultur: Bilderhandschriften, Dichtung auf Nahuatl und der große Tempel der Hauptstadt.
+  niedergang: Ein Bündnis aus Spaniern und Zehntausenden Kriegern verfeindeter Städte sowie die Pocken führten zum Fall.
+  nachwirkung: Mehr als eine Million Menschen spricht heute Nahuatl. Das Wappen Mexikos zeigt die Gründungslegende.
+  herrscher:
+    - { name: Itzcoatl, zeit: 1428–1440 }
+    - { name: Moctezuma I., zeit: 1440–1469 }
+    - { name: Ahuitzotl, zeit: 1486–1502 }
+    - { name: Moctezuma II., zeit: 1502–1520, person: moctezuma }
+    - { name: Cuauhtémoc, zeit: 1520–1521 }
+  quellen: [os1-8-3, berdan-azteken, restall-mythen, os2-5-2]
+- id: inka
+  name: Reich der Inka
+  auch: [Tawantinsuyu]
+  zeit: um 1438 – 1533
+  datierung: Ein Reststaat in Vilcabamba bestand bis 1572.
+  regionen: [suedamerika]
+  hauptstadt: Cusco
+  karte: [Inkareich]
+  karteJahr: 1500
+  kurz: Das größte Reich des alten Amerika kam ohne Schrift, Geld und Räder aus.
+  entwicklung: Unter Pachacuti und Topa Inka wuchs das Reich in wenigen Jahrzehnten entlang der Anden.
+  herrschaft: Der Sapa Inka galt als Sohn der Sonne. Beamte zählten Menschen und Güter mit Knotenschnüren.
+  ausdehnung: Über 4000 Kilometer vom Süden Kolumbiens bis Zentralchile.
+  wirtschaft: Arbeitspflicht statt Geld, Terrassen, Lamas und Speicher für Notzeiten.
+  gesellschaft: Dorfgemeinschaften bewirtschafteten Land gemeinsam. Der Staat siedelte Gruppen um.
+  religion: Sonnenkult, Ahnenmumien und örtliche Heiligtümer. In seltenen Fällen wurden Kinder geopfert.
+  militaer: Massenheere mit Schleudern und Keulen, versorgt über das Straßennetz.
+  kultur: Fugenlose Mauern, feine Webstoffe und Hängebrücken aus Gras.
+  niedergang: Pocken, ein Bürgerkrieg und die Gefangennahme Atahualpas 1532.
+  nachwirkung: Quechua wird von Millionen Menschen gesprochen.
+  herrscher:
+    - { name: Pachacuti, zeit: um 1438 – um 1471, person: pachacuti }
+    - { name: Topa Inka Yupanqui, zeit: um 1471 – um 1493 }
+    - { name: Huayna Capac, zeit: um 1493 – um 1527 }
+    - { name: Atahualpa, zeit: 1532–1533, person: atahualpa }
+  quellen: [gale-inka, os1-8-3, altroy-inka, restall-mythen]
+- id: ming
+  name: China unter den Ming
+  zeit: 1368 – 1644
+  regionen: [ostasien]
+  hauptstadt: Nanjing, ab 1421 Peking
+  karte: [Ming-China]
+  karteJahr: 1500
+  kurz: Nach der Mongolenherrschaft bauten die Ming die Verbotene Stadt und die heute sichtbare Große Mauer.
+  entwicklung: Der Bauernsohn Zhu Yuanzhang gründete die Dynastie. Yongle verlegte die Hauptstadt und schickte Flotten aus.
+  herrschaft: Sehr mächtige Kaiser, die auf Kanzler verzichteten. Eunuchen gewannen am Hof Einfluss.
+  ausdehnung: Das chinesische Kernland, zeitweise Nordvietnam.
+  wirtschaft: Silber aus Japan und Amerika floss gegen Seide und Porzellan ins Land.
+  gesellschaft: Die Bevölkerung wuchs bis 1600 auf vermutlich über 150 Millionen.
+  religion: Konfuzianismus als Staatslehre, daneben Buddhismus und Daoismus. Ab 1583 wirkten Jesuiten wie Matteo Ricci.
+  militaer: Erbliche Soldatenfamilien, Feuerwaffen und lange Grenzbefestigungen.
+  kultur: Blau-weißes Porzellan und Romane wie „Die Reise nach Westen“.
+  niedergang: Kälte, Hunger, leere Kassen und Aufstände. 1644 nahmen Rebellen Peking ein, dann kamen die Mandschu.
+  nachwirkung: Die Verbotene Stadt war bis 1912 Sitz der Kaiser.
+  herrscher:
+    - { name: Hongwu, zeit: 1368–1398 }
+    - { name: Yongle, zeit: 1402–1424 }
+    - { name: Wanli, zeit: 1572–1620 }
+    - { name: Chongzhen, zeit: 1627–1644 }
+  quellen: [brook-ming, os1-17-2, afe-china]
+- id: songhai
+  name: Reich von Songhai
+  zeit: um 1464 – 1591
+  regionen: [subsahara]
+  hauptstadt: Gao
+  karte: [Songhai-Reich]
+  karteJahr: 1500
+  kurz: Der größte Staat Westafrikas im 16. Jahrhundert, bekannt für die Gelehrten von Timbuktu.
+  entwicklung: Sunni Ali eroberte Timbuktu und Djenné. Askia Muhammad ordnete das Reich und pilgerte nach Mekka.
+  herrschaft: Provinzen, Ministerien und ein stehendes Heer.
+  ausdehnung: Entlang des Nigerbogens bis weit in die Sahara.
+  wirtschaft: Handel mit Salz, Gold, Kolanüssen und Versklavten.
+  gesellschaft: Muslimische Gelehrte und Kaufleute in den Städten, Bauern und Fischer am Fluss, viele Unfreie auf Gütern.
+  religion: Islam und ältere Glaubensformen nebeneinander.
+  militaer: Reiterei und eine Flotte auf dem Niger.
+  kultur: Bibliotheken und Lehrkreise mit Schülern aus ganz Nordafrika.
+  niedergang: Marokkanische Truppen mit Feuerwaffen siegten 1591 bei Tondibi.
+  nachwirkung: Handschriften aus Timbuktu werden bis heute erforscht und mussten 2012 vor Islamisten gerettet werden.
+  herrscher:
+    - { name: Sunni Ali, zeit: 1464–1492 }
+    - { name: Askia Muhammad, zeit: 1493–1528 }
+    - { name: Askia Daoud, zeit: 1549–1582 }
+  quellen: [ebsco-songhai, os2-3-2, gomez-westafrika]
+- id: spanien
+  name: Spanisches Weltreich
+  zeit: 1492 – 1898
+  regionen: [europa, mittelamerika, suedamerika, suedostasien]
+  hauptstadt: Toledo, ab 1561 Madrid
+  karte: [Spanien, Vizekönigreich Neuspanien]
+  karteJahr: 1650
+  kurz: Spanien schuf im 16. Jahrhundert das erste Reich auf mehreren Kontinenten.
+  entwicklung: Nach 1492 eroberten Privatleute im Namen der Krone große Teile Amerikas. Unter Philipp II. kamen die Philippinen hinzu.
+  herrschaft: Vizekönige und Gerichte regierten für den König, beraten vom Indienrat in Spanien.
+  ausdehnung: Von Kalifornien bis Feuerland, dazu Gebiete in Europa und die Philippinen.
+  wirtschaft: Silber aus Potosí und Mexiko, gefördert durch Zwangsarbeit, trieb den Welthandel an.
+  gesellschaft: Eine Rangordnung nach Herkunft mit Europäern an der Spitze, Indigenen und Versklavten unten.
+  religion: Mission und Inquisition sicherten den katholischen Glauben.
+  militaer: Gefürchtete Fußtruppen und bewachte Schatzflotten.
+  kultur: Miguel de Cervantes und Diego Velázquez stehen für das „Goldene Zeitalter“.
+  niedergang: Staatsbankrotte, Kriege und die Unabhängigkeit Lateinamerikas. 1898 gingen Kuba und die Philippinen verloren.
+  nachwirkung: Spanisch ist Muttersprache von fast 500 Millionen Menschen.
+  herrscher:
+    - { name: Isabella I. und Ferdinand II., zeit: 1479–1504 }
+    - { name: 'Karl I. (Kaiser Karl V.)', zeit: 1516–1556 }
+    - { name: Philipp II., zeit: 1556–1598 }
+    - { name: Karl III., zeit: 1759–1788 }
+  quellen: [os2-6-1, os2-8-2, os2-8-3, restall-mythen]
+- id: mogul
+  name: Mogulreich
+  zeit: 1526 – 1858
+  regionen: [suedasien]
+  hauptstadt: Agra, Fatehpur Sikri, Lahore und Delhi
+  karte: [Mogulreich]
+  karteJahr: 1700
+  kurz: Eines der reichsten Reiche seiner Zeit mit bis zu 150 Millionen Menschen und dem Taj Mahal als bekanntestem Bauwerk.
+  entwicklung: Babur siegte 1526 bei Panipat. Akbar festigte das Reich, unter Aurangzeb war es am größten.
+  herrschaft: Ein Kaiser und abgestufte Amtsadlige, die Truppen stellen mussten.
+  ausdehnung: Um 1700 fast der gesamte Subkontinent.
+  wirtschaft: Baumwollstoffe aus Bengalen und Gujarat waren weltweit begehrt.
+  gesellschaft: Persisch geprägter Hof, hinduistische Fürsten in hohen Ämtern und eine große bäuerliche Bevölkerung.
+  religion: Akbar suchte Ausgleich, Aurangzeb führte die Sondersteuer für Nichtmuslime wieder ein.
+  militaer: Reiterei, Artillerie und Kriegselefanten.
+  kultur: Miniaturmalerei, Gartenkunst und Architektur.
+  niedergang: Thronkriege, Marathen, regionale Fürsten und die Britische Ostindien-Kompanie. 1858 setzten die Briten den letzten Kaiser ab.
+  nachwirkung: Sprache, Küche und Baukunst prägen Nordindien und Pakistan.
+  herrscher:
+    - { name: Babur, zeit: 1526–1530 }
+    - { name: Akbar, zeit: 1556–1605, person: akbar }
+    - { name: Dschahangir, zeit: 1605–1627 }
+    - { name: Schah Dschahan, zeit: 1628–1658 }
+    - { name: Aurangzeb, zeit: 1658–1707 }
+    - { name: Bahadur Schah II., zeit: 1837–1857 }
+  quellen: [richards-mogul, os2-4-1, os2-2-1, afe-suedasien]
+- id: qing
+  name: China unter den Qing
+  zeit: 1644 – 12.2.1912
+  regionen: [ostasien, zentralasien]
+  hauptstadt: Peking
+  karte: [Qing-China]
+  karteJahr: 1800
+  kurz: Die letzte Kaiserdynastie wurde von Mandschu gegründet und herrschte über mehr Gebiet als jede frühere.
+  entwicklung: Nach der Eroberung sicherten Kangxi, Yongzheng und Qianlong lange Stabilität und dehnten das Reich aus.
+  herrschaft: Mandschu und Chinesen teilten sich hohe Ämter, Prüfungen bestanden bis 1905.
+  ausdehnung: Um 1760 einschließlich Mongolei, Tibet, Taiwan und Xinjiang.
+  wirtschaft: Ausfuhr von Tee, Seide und Porzellan. Im 19. Jahrhundert belasteten Kriegsentschädigungen den Staat.
+  gesellschaft: Bis 1850 wuchs die Bevölkerung auf über 400 Millionen.
+  religion: Konfuzianische Staatslehre, tibetischer Buddhismus am Hof.
+  militaer: Mandschurische „Banner“ und chinesische Truppen, technisch bald unterlegen.
+  kultur: Riesige Sammlungen alter Texte und der Roman „Der Traum der Roten Kammer“.
+  niedergang: Opiumkriege, Taiping-Aufstand, Niederlage gegen Japan 1895 und die Revolution von 1911.
+  nachwirkung: Die heutigen Grenzen Chinas gehen großenteils auf die Qing zurück.
+  herrscher:
+    - { name: Kangxi, zeit: 1661–1722 }
+    - { name: Yongzheng, zeit: 1722–1735 }
+    - { name: Qianlong, zeit: 1735–1796 }
+    - { name: 'Cixi (Regentin)', zeit: 1861–1908 }
+    - { name: Puyi, zeit: 1908–1912 }
+  quellen: [rowe-qing, os2-9-4, afe-china]
+- id: russland
+  name: Russisches Kaiserreich
+  zeit: 1721 – 15.3.1917
+  datierung: Das Zarentum Moskau bestand seit 1547. Peter I. nahm 1721 den Kaisertitel an.
+  regionen: [europa, zentralasien]
+  hauptstadt: Sankt Petersburg
+  karte: [Zarentum Russland, Russisches Kaiserreich]
+  karteJahr: 1914
+  kurz: Das größte Land der Erde wurde autoritär regiert und lebte lange von der Arbeit leibeigener Bauern.
+  entwicklung: Peter der Große orientierte Staat und Heer an Westeuropa. Katharina II. gewann die Küste des Schwarzen Meeres und Teile Polens.
+  herrschaft: Unumschränkte Macht des Zaren, erst ab 1906 ein Parlament mit geringen Rechten.
+  ausdehnung: Von Polen bis zum Pazifik, bis 1867 auch Alaska.
+  wirtschaft: Getreideausfuhr, ab 1890 schnelle Industrialisierung mit ausländischem Kapital.
+  gesellschaft: Bis 1861 waren Millionen Bauern leibeigen. Adel und Bevölkerung trennten Welten.
+  religion: Orthodoxe Staatskirche. Juden wurden benachteiligt und bei Pogromen ermordet.
+  militaer: Sieg über Napoleon 1812, Niederlagen im Krimkrieg und gegen Japan.
+  kultur: Puschkin, Tolstoi, Dostojewski und Tschaikowski.
+  niedergang: Hunger und Verluste im Ersten Weltkrieg führten 1917 zum Sturz Nikolaus’ II.
+  nachwirkung: Nach einem Bürgerkrieg entstand die Sowjetunion.
+  herrscher:
+    - { name: Peter I., zeit: 1682–1725 }
+    - { name: Katharina II., zeit: 1762–1796 }
+    - { name: Alexander I., zeit: 1801–1825 }
+    - { name: Alexander II., zeit: 1855–1881 }
+    - { name: Nikolaus II., zeit: 1894–1917 }
+  quellen: [gale-russisches-reich, os2-10-3, os2-11-1, darwin-tamerlan]
+- id: aethiopien
+  name: Kaiserreich Äthiopien
+  zeit: 1270 – 1974
+  regionen: [subsahara]
+  hauptstadt: Gondar, ab 1886 Addis Abeba
+  karte: [Äthiopien, Abessinien]
+  karteJahr: 1900
+  kurz: Das christliche Kaiserreich am Horn von Afrika behauptete sich gegen die europäische Kolonisierung.
+  entwicklung: Die salomonische Dynastie führte ihre Herkunft auf König Salomo zurück. Menelik II. schuf den modernen Staat.
+  herrschaft: Kaiser mit wechselnder Macht über regionale Fürsten.
+  ausdehnung: Zunächst das nördliche Hochland, unter Menelik auch große Gebiete im Süden.
+  wirtschaft: Pflugbau, Viehzucht und Kaffee.
+  gesellschaft: Adel, Kirche und abgabenpflichtige Bauern. Sklaverei wurde erst im 20. Jahrhundert abgeschafft.
+  religion: Äthiopisch-orthodoxes Christentum, dazu große muslimische Bevölkerungsgruppen.
+  militaer: Sieg über Italien bei Adua 1896.
+  kultur: Felsenkirchen von Lalibela und bebilderte Handschriften.
+  niedergang: Hungersnot und Unzufriedenheit, 1974 stürzten Offiziere Kaiser Haile Selassie.
+  nachwirkung: Äthiopien wurde Symbol für Freiheit und Sitz der Afrikanischen Union.
+  herrscher:
+    - { name: Tewodros II., zeit: 1855–1868 }
+    - { name: Menelik II., zeit: 1889–1913 }
+    - { name: Haile Selassie, zeit: 1930–1974 }
+  quellen: [ebsco-salomoniden, os2-9-4, os2-12-4]
+- id: britisches-empire
+  name: Britisches Weltreich
+  zeit: 1583 – 1997
+  datierung: Anfang und Ende sind fließend. 1583 beanspruchte England Neufundland, 1997 ging Hongkong an China zurück.
+  regionen: [europa, nordamerika, suedasien, subsahara, ozeanien, mittelamerika]
+  hauptstadt: London
+  karte: [Vereinigtes Königreich, Großbritannien und Irland, Britisch-Indien]
+  karteJahr: 1920
+  kurz: Um 1920 lebte etwa ein Viertel der Menschheit unter britischer Herrschaft.
+  entwicklung: Am Anfang standen Kolonien in Nordamerika und der Karibik. Nach dem Verlust der USA wurde Indien zum Mittelpunkt.
+  herrschaft: Siedlungskolonien erhielten Selbstregierung, andere Gebiete wurden durch Beamte und einheimische Fürsten regiert.
+  ausdehnung: Rund 35 Millionen Quadratkilometer auf allen Kontinenten.
+  wirtschaft: Plantagen mit Sklavenarbeit, später Industrie, Freihandel und Banken in London.
+  gesellschaft: Rassistische Rangordnungen bestimmten Rechte und Chancen.
+  religion: Anglikanische und andere Missionen gründeten Schulen und Kirchen.
+  militaer: Lange die stärkste Flotte der Welt, an Land viele indische Soldaten.
+  kultur: Englisch, Kricket, Eisenbahnen und Universitäten verbreiteten sich, zugleich wurden Kulturgüter geraubt.
+  niedergang: Unabhängigkeitsbewegungen und die Kosten zweier Weltkriege. Zwischen 1947 und 1968 wurden die meisten Kolonien frei.
+  nachwirkung: Im Commonwealth sind 56 Staaten verbunden. Über Entschädigung und Rückgabe von Kunst wird verhandelt.
+  herrscher:
+    - { name: Elisabeth I., zeit: 1558–1603, person: elisabeth-i }
+    - { name: Georg III., zeit: 1760–1820 }
+    - { name: Victoria, zeit: 1837–1901 }
+    - { name: Georg V., zeit: 1910–1936 }
+    - { name: Elisabeth II., zeit: 1952–2022 }
+  quellen: [gale-britisches-empire, os2-9-3, os2-9-4, os2-14-4, darwin-tamerlan]
+- id: frankreich-napoleon
+  name: Frankreich der Revolution und Napoleons
+  zeit: 1792 – 1815
+  regionen: [europa]
+  hauptstadt: Paris
+  karte: [Frankreich]
+  karteJahr: 1800
+  kurz: In gut zwanzig Jahren wurde Frankreich von der Republik zum Kaiserreich, das halb Europa beherrschte.
+  entwicklung: 1792 entstand die Republik, 1799 übernahm Napoleon die Macht, 1804 krönte er sich zum Kaiser.
+  herrschaft: Auf wechselnde Verfassungen folgte ein straff zentral geführter Staat mit Präfekten.
+  ausdehnung: 1812 von Hamburg bis Rom, dazu abhängige Staaten.
+  wirtschaft: Bank von Frankreich und Handelssperre gegen Großbritannien.
+  gesellschaft: Ende der Standesvorrechte, aber eingeschränkte Rechte für Frauen und Arbeiter.
+  religion: 1801 einigte sich Napoleon mit dem Papst.
+  militaer: Wehrpflichtige Massenheere, die sich aus dem Land versorgten.
+  kultur: Empire-Stil, Museen und Raubkunst aus eroberten Ländern.
+  niedergang: Krieg in Spanien, Katastrophe in Russland, Niederlagen bei Leipzig und Waterloo.
+  nachwirkung: Code civil, metrisches System und moderne Verwaltung.
+  herrscher:
+    - { name: Napoleon I., zeit: 1799–1815, person: napoleon }
+  quellen: [os2-7-3, os2-7-4]
+- id: oesterreich-ungarn
+  name: Österreich-Ungarn
+  zeit: 1867 – 1918
+  regionen: [europa]
+  hauptstadt: Wien und Budapest
+  karte: [Österreich-Ungarn]
+  karteJahr: 1914
+  kurz: Eine Doppelmonarchie mit mindestens elf Völkern und zwei Regierungen unter einem Herrscher.
+  entwicklung: Nach der Niederlage gegen Preußen einigte sich Kaiser Franz Joseph mit der ungarischen Führung.
+  herrschaft: Zwei Parlamente, gemeinsam blieben Außenpolitik, Heer und deren Finanzierung.
+  ausdehnung: Vom Bodensee bis in die heutige Ukraine und an die Adria.
+  wirtschaft: Industrie in Böhmen und Wien, Landwirtschaft in Ungarn, ein großer gemeinsamer Markt.
+  gesellschaft: Streit um Sprachen und Rechte, zugleich gemeinsames Leben in vielen Städten.
+  religion: Überwiegend katholisch, dazu orthodoxe, protestantische, jüdische und muslimische Gemeinden.
+  militaer: Ein Vielvölkerheer, das 1914 schlecht vorbereitet war.
+  kultur: Wien um 1900 mit Sigmund Freud, Gustav Klimt und Gustav Mahler.
+  niedergang: Im Oktober 1918 erklärten sich die Völker nacheinander unabhängig.
+  nachwirkung: Ganz oder teilweise gehören zwölf heutige Staaten zu seinem früheren Gebiet.
+  herrscher:
+    - { name: Franz Joseph I., zeit: 1867–1916 }
+    - { name: Karl I., zeit: 1916–1918 }
+  quellen: [gale-oesterreich-ungarn, os2-11-1, clark-schlafwandler, os2-11-5]
+- id: deutsches-kaiserreich
+  name: Deutsches Kaiserreich
+  zeit: 1.1.1871 – 9.11.1918
+  regionen: [europa]
+  hauptstadt: Berlin
+  karte: [Deutsches Kaiserreich, Norddeutscher Bund und süddeutsche Staaten]
+  karteJahr: 1900
+  kurz: Der erste deutsche Nationalstaat wurde zur größten Industriemacht Europas und endete im Ersten Weltkrieg.
+  entwicklung: Bismarck einte die deutschen Staaten unter preußischer Führung. Wilhelm II. strebte ab 1890 nach Weltgeltung.
+  herrschaft: Der Kaiser ernannte den Kanzler. Der Reichstag wurde von Männern gleich und geheim gewählt und bewilligte Gesetze und Haushalt.
+  ausdehnung: Von Elsass-Lothringen bis Ostpreußen, dazu Kolonien in Afrika, China und im Pazifik.
+  wirtschaft: Führend bei Chemie, Elektrotechnik und Stahl.
+  gesellschaft: Vorherrschaft von Adel und Militär, zugleich starke Arbeiterbewegung und Frauenbewegung.
+  religion: Bismarck bekämpfte im „Kulturkampf“ den Einfluss der katholischen Kirche. Antisemitismus breitete sich aus.
+  militaer: Großes Landheer und ab 1898 Wettrüsten zur See mit Großbritannien.
+  kultur: Weltweit führende Universitäten, Aufbruch in Kunst und Architektur neben Zensur.
+  niedergang: Kriegsniederlage, Hunger und Revolution zwangen Wilhelm II. zur Abdankung.
+  nachwirkung: Sozialversicherung und Bürgerliches Gesetzbuch bestehen fort. Der Völkermord in Namibia ist Teil des Erbes.
+  herrscher:
+    - { name: Wilhelm I., zeit: 1871–1888 }
+    - { name: Friedrich III., zeit: 3.1888 – 6.1888 }
+    - { name: Wilhelm II., zeit: 1888–1918 }
+    - { name: 'Otto von Bismarck (Kanzler)', zeit: 1871–1890, person: bismarck }
+  quellen: [lemo-reichsgruendung, lemo-bismarck, lemo-herero, winkler-westen]
+- id: usa
+  name: Vereinigte Staaten von Amerika
+  zeit: seit 4.7.1776
+  regionen: [nordamerika]
+  hauptstadt: Philadelphia, ab 1800 Washington
+  karte: [Vereinigte Staaten]
+  karteJahr: 1900
+  kurz: Aus 13 Kolonien wurde eine Weltmacht. Freiheitsversprechen und Ausgrenzung bestimmen ihre Geschichte.
+  entwicklung: Unabhängigkeit 1776, Verfassung 1787, Ausdehnung zum Pazifik, Bürgerkrieg und Aufstieg zur Weltmacht im 20. Jahrhundert.
+  herrschaft: Bundesstaat mit Gewaltenteilung zwischen Präsident, Kongress und Oberstem Gericht.
+  ausdehnung: 50 Staaten vom Atlantik bis Hawaii, dazu Außengebiete wie Puerto Rico.
+  wirtschaft: Von Landwirtschaft und Sklavenarbeit im Süden zur größten Industrie- und Technologiemacht.
+  gesellschaft: Einwanderungsland mit langer Geschichte von Rassismus und Kämpfen um Gleichberechtigung.
+  religion: Trennung von Staat und Kirche bei großer religiöser Vielfalt.
+  militaer: Seit 1945 weltweite Stützpunkte und Atomwaffen.
+  kultur: Jazz, Film, Popmusik und Forschung mit weltweiter Wirkung.
+  niedergang: Der Staat besteht. Über eine Abnahme seiner Vormachtstellung wird diskutiert.
+  nachwirkung: Die Verfassung von 1787 ist die älteste noch gültige geschriebene Verfassung eines Nationalstaats.
+  herrscher:
+    - { name: George Washington, zeit: 1789–1797 }
+    - { name: Abraham Lincoln, zeit: 1861–1865, person: lincoln }
+    - { name: Theodore Roosevelt, zeit: 1901–1909 }
+    - { name: Woodrow Wilson, zeit: 1913–1921 }
+    - { name: Franklin D. Roosevelt, zeit: 1933–1945, person: roosevelt }
+    - { name: John F. Kennedy, zeit: 1961–1963 }
+    - { name: Ronald Reagan, zeit: 1981–1989 }
+    - { name: Barack Obama, zeit: 2009–2017 }
+  quellen: [na-unabhaengigkeit, os2-7-3, whha-lincoln, os2-14-5]
+- id: sowjetunion
+  name: Sowjetunion
+  auch: [UdSSR]
+  zeit: 30.12.1922 – 26.12.1991
+  regionen: [europa, zentralasien]
+  hauptstadt: Moskau
+  karte: [Sowjetunion]
+  karteJahr: 1960
+  kurz: Der erste kommunistische Staat der Welt war Diktatur, Siegermacht des Zweiten Weltkriegs und Gegenspieler der USA.
+  entwicklung: Nach Revolution und Bürgerkrieg gegründet, unter Stalin mit Gewalt industrialisiert, ab 1985 von Gorbatschow reformiert.
+  herrschaft: Alle Macht lag bei der Kommunistischen Partei und ihrer Führung. Die Republiken waren nur formal selbstständig.
+  ausdehnung: 15 Republiken mit 22 Millionen Quadratkilometern, dazu abhängige Staaten in Osteuropa.
+  wirtschaft: Staatliche Planung brachte Schwerindustrie, aber dauernden Mangel an Alltagswaren.
+  gesellschaft: Breite Bildung und berufstätige Frauen, zugleich Überwachung, Lagerhaft und Privilegien der Funktionäre.
+  religion: Offizieller Atheismus, Verfolgung von Geistlichen und Gläubigen.
+  militaer: Hauptlast des Krieges gegen Deutschland, seit 1949 Atommacht.
+  kultur: Erfolge in Raumfahrt, Film und Musik, strenge Zensur in der Literatur.
+  niedergang: Wirtschaftskrise, Afghanistankrieg und Unabhängigkeitsbewegungen führten 1991 zur Auflösung.
+  nachwirkung: 15 unabhängige Staaten. Russland übernahm den Sitz im Sicherheitsrat und die Atomwaffen.
+  herrscher:
+    - { name: Wladimir Iljitsch Lenin, zeit: 1922–1924, person: lenin }
+    - { name: Josef Stalin, zeit: 1924–1953, person: stalin }
+    - { name: Nikita Chruschtschow, zeit: 1953–1964 }
+    - { name: Leonid Breschnew, zeit: 1964–1982 }
+    - { name: Michail Gorbatschow, zeit: 1985–1991, person: gorbatschow }
+  quellen: [os2-12-2, os2-14-2, us-sowjetunion, kotkin-stalin]

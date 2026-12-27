@@ -1,0 +1,179 @@
+- id: kolumbus
+  name: Christoph Kolumbus
+  auch: [Cristoforo Colombo, Cristóbal Colón]
+  leben: 1451 – 20.5.1506
+  herkunft: Genua
+  rolle: Seefahrer im Dienst Spaniens
+  regionen: [europa, mittelamerika]
+  themen: [politik, wirtschaft]
+  kurz: Kolumbus suchte einen Seeweg nach Asien und erreichte 1492 die Karibik.
+  biografie: Portugal lehnte seinen Plan ab, Spanien stimmte zu. Er unternahm vier Reisen und regierte Hispaniola so hart, dass ihn die Krone 1500 in Ketten zurückbringen ließ. Bis zuletzt glaubte er offenbar, Asien erreicht zu haben.
+  entscheidungen:
+    - Falsche Berechnung des Erdumfangs, die Asien zu nah erscheinen ließ
+    - Verschleppung und Versklavung von Taíno
+  bedeutung: Seine Fahrten begründeten die dauerhafte Verbindung zwischen Europa und Amerika.
+  kontrovers: Lange als Entdecker gefeiert, steht er heute auch für Gewalt und Kolonialherrschaft. Entdeckt war Amerika bereits, von seinen Bewohnern vor Jahrtausenden und von Wikingern um 1000.
+  reiche: [spanien]
+  quellen: [gale-kolumbus, fordham-kolumbus, os2-5-2, restall-mythen]
+- id: leonardo
+  name: Leonardo da Vinci
+  leben: 15.4.1452 – 2.5.1519
+  herkunft: Vinci bei Florenz
+  rolle: Maler, Ingenieur und Naturforscher
+  regionen: [europa]
+  themen: [kultur, wissenschaft]
+  kurz: Leonardo malte die „Mona Lisa“ und das „Abendmahl“ und untersuchte Natur, Technik und den menschlichen Körper.
+  biografie: Der uneheliche Sohn eines Notars lernte in der Werkstatt Verrocchios in Florenz. Er arbeitete in Mailand, Florenz und Rom und starb in Frankreich als Gast von König Franz I.
+  entscheidungen:
+    - Zerlegen von Leichen, um den Körper genau zu zeichnen
+    - Entwürfe von Waffen und Befestigungen für Fürsten
+  bedeutung: Er verkörpert das Ideal der Renaissance, Kunst und Beobachtung der Natur zu verbinden.
+  kontrovers: Viele seiner Maschinen blieben Skizzen und hätten so nicht funktioniert. Da er seine Notizen nicht veröffentlichte, beeinflusste er die Wissenschaft seiner Zeit kaum.
+  quellen: [ebsco-leonardo, roeck-renaissance, nationalgallery-leonardo]
+- id: moctezuma
+  name: Moctezuma II.
+  auch: [Motecuhzoma Xocoyotzin, Montezuma]
+  leben: um 1466 – 6.1520
+  herkunft: Tenochtitlan
+  rolle: Herrscher der Azteken
+  regionen: [mittelamerika]
+  themen: [politik, krieg]
+  kurz: Moctezuma herrschte auf dem Höhepunkt der aztekischen Macht, als die Spanier unter Cortés eintrafen.
+  biografie: Ab 1502 festigte er das Reich und stärkte den Hofadel. 1519 empfing er Cortés in der Hauptstadt und wurde bald dessen Gefangener. Er starb im Juni 1520 während eines Aufstands.
+  entscheidungen:
+    - Verzicht auf offenen Widerstand gegen die Ankommenden
+  bedeutung: Sein Schicksal steht für den Zusammenbruch der aztekischen Ordnung.
+  kontrovers: Spanier behaupteten, er sei von Steinen der eigenen Leute getroffen worden, aztekische Berichte beschuldigen die Spanier. Dass er Cortés für einen Gott hielt, gilt als spätere Erfindung.
+  reiche: [azteken]
+  quellen: [gale-moctezuma, os2-5-2, restall-mythen, berdan-azteken]
+- id: luther
+  name: Martin Luther
+  leben: 10.11.1483 – 18.2.1546
+  herkunft: Eisleben
+  rolle: Theologe und Reformator
+  regionen: [europa]
+  themen: [religion, kultur, politik]
+  kurz: Luthers Kritik am Ablasshandel löste die Reformation aus. Seine Bibelübersetzung prägte die deutsche Sprache.
+  biografie: Der Mönch und Professor in Wittenberg veröffentlichte 1517 seine 95 Thesen. 1521 weigerte er sich vor dem Reichstag in Worms, zu widerrufen, und wurde geächtet. Auf der Wartburg übersetzte er das Neue Testament. 1525 heiratete er die frühere Nonne Katharina von Bora.
+  entscheidungen:
+    - Weigerung, seine Lehre zu widerrufen
+    - Übersetzung der Bibel in verständliches Deutsch
+    - Aufruf an die Fürsten, die aufständischen Bauern niederzuschlagen
+  bedeutung: Die westliche Christenheit spaltete sich dauerhaft. Schulen und Lesefähigkeit wurden in evangelischen Gebieten gefördert.
+  kontrovers: Seine späten Schriften rufen zur Vertreibung der Juden und zum Niederbrennen von Synagogen auf. Die Nationalsozialisten benutzten sie für ihre Propaganda.
+  quellen: [sep-luther, fordham-luther, os2-5-1]
+- id: atahualpa
+  name: Atahualpa
+  leben: um 1500 – 26.7.1533
+  datierung: Das Geburtsjahr ist geschätzt, genannt werden auch 1498 und 1502. Für die Hinrichtung wird auch Ende August 1533 angegeben.
+  herkunft: Cusco oder Quito
+  rolle: Letzter unabhängiger Herrscher des Inkareichs
+  regionen: [suedamerika]
+  themen: [politik, krieg]
+  kurz: Atahualpa hatte gerade einen Bürgerkrieg gewonnen, als ihn die Spanier 1532 in Cajamarca gefangen nahmen.
+  biografie: Nach dem Tod seines Vaters Huayna Capac kämpfte er gegen seinen Halbbruder Huáscar. Für seine Freiheit ließ er einen Raum mit Gold und weitere mit Silber füllen. Pizarro ließ ihn trotzdem hinrichten.
+  entscheidungen:
+    - Treffen mit den Spaniern ohne Waffen
+    - Befehl zur Tötung Huáscars aus der Gefangenschaft heraus
+  bedeutung: Mit seinem Tod verlor das Reich seine Führung, der Widerstand dauerte aber bis 1572.
+  kontrovers: Spanische Berichte, er habe die Bibel weggeworfen, dienten der Rechtfertigung des Angriffs.
+  reiche: [inka]
+  quellen: [universalis-atahualpa, gale-atahualpa, os2-5-2, restall-mythen, altroy-inka]
+- id: elisabeth-i
+  name: Elisabeth I.
+  auch: [Elizabeth I]
+  leben: 7.9.1533 – 24.3.1603
+  datierung: Nach dem damals in England gültigen julianischen Kalender.
+  herkunft: Greenwich bei London
+  rolle: Königin von England und Irland
+  regionen: [europa]
+  themen: [politik, religion, kultur]
+  kurz: Elisabeth regierte 45 Jahre, festigte die anglikanische Kirche und wehrte 1588 die spanische Armada ab.
+  biografie: Sie war die Tochter Heinrichs VIII. und Anne Boleyns, die hingerichtet wurde. 1558 folgte sie ihrer katholischen Schwester Maria. Sie heiratete nie und nutzte das als Mittel der Politik.
+  entscheidungen:
+    - Ausgleich in Religionsfragen mit der Königin an der Spitze der Kirche
+    - Hinrichtung Maria Stuarts 1587
+    - Unterstützung von Kaperfahrten gegen Spanien
+  bedeutung: Ihre Zeit gilt mit Shakespeare und Marlowe als Blüte der Literatur und als Anfang englischer Seemacht.
+  kontrovers: Das „Goldene Zeitalter“ war auch von Armut, Verfolgung von Katholiken und einem brutalen Krieg in Irland geprägt. John Hawkins verkaufte mit ihrer Unterstützung versklavte Afrikaner.
+  quellen: [os2-5-1, os2-5-3, roeck-renaissance, royal-elisabeth]
+- id: akbar
+  name: Akbar
+  auch: [Akbar der Große, Dschalal ad-Din Muhammad]
+  leben: 15.10.1542 – 27.10.1605
+  herkunft: Umarkot im heutigen Pakistan
+  rolle: Mogulherrscher
+  regionen: [suedasien]
+  themen: [politik, religion, kultur]
+  kurz: Akbar dehnte das Mogulreich über Nordindien aus und band Hindus in die Herrschaft ein.
+  biografie: Mit 13 Jahren kam er auf den Thron. Obwohl er vermutlich kaum lesen konnte, sammelte er eine große Bibliothek und lud Muslime, Hindus, Jains, Parsen und Jesuiten zu Gesprächen ein.
+  entscheidungen:
+    - Abschaffung der Sondersteuer für Nichtmuslime
+    - Heiraten mit Rajputen-Familien
+    - Neue Ordnung von Steuern und Ämtern
+  bedeutung: Unter ihm wurde aus einem Eroberungsstaat ein geordnetes Großreich.
+  kontrovers: Seine Toleranz wird bis heute gelobt. Bei der Eroberung von Chittor 1568 ließ er Tausende Zivilisten töten.
+  reiche: [mogul]
+  quellen: [ebsco-akbar, os2-4-1, richards-mogul]
+- id: galilei
+  name: Galileo Galilei
+  leben: 15.2.1564 – 8.1.1642
+  herkunft: Pisa
+  rolle: Physiker und Astronom
+  regionen: [europa]
+  themen: [wissenschaft, religion]
+  kurz: Galilei richtete das Fernrohr auf den Himmel und verteidigte das Weltbild des Kopernikus. Die Kirche verurteilte ihn.
+  biografie: 1610 beschrieb er vier Monde des Jupiter und Berge auf dem Mond. 1633 zwang ihn die Inquisition, der Lehre von der bewegten Erde abzuschwören. Bis zu seinem Tod lebte er unter Hausarrest.
+  entscheidungen:
+    - Veröffentlichung auf Italienisch statt nur auf Latein
+    - Experimente und Mathematik als Grundlage der Physik
+  bedeutung: Er gilt als einer der Begründer der modernen Naturwissenschaft.
+  kontrovers: Der Satz „Und sie bewegt sich doch“ ist vermutlich erfunden. Der Konflikt war auch einer um Personen und Auslegung, nicht nur Glaube gegen Wissenschaft.
+  quellen: [sep-galilei]
+- id: newton
+  name: Isaac Newton
+  leben: 4.1.1643 – 31.3.1727
+  datierung: In England galt noch der julianische Kalender, dort sind es der 25. Dezember 1642 und der 20. März 1726/27.
+  herkunft: Woolsthorpe in England
+  rolle: Mathematiker und Physiker
+  regionen: [europa]
+  themen: [wissenschaft]
+  kurz: Newton zeigte, dass dieselben Gesetze den Fall eines Apfels und die Bahn des Mondes erklären.
+  biografie: Er lehrte in Cambridge und leitete später die Münze in London. 1687 erschien sein Hauptwerk, die „Principia“.
+  entscheidungen:
+    - Beschreibung der Schwerkraft durch ein mathematisches Gesetz
+    - Verfolgung von Falschmünzern als Leiter der Münze
+  bedeutung: Seine Mechanik blieb über 200 Jahre die Grundlage der Physik und reicht für die meisten Zwecke bis heute.
+  kontrovers: Mit Leibniz stritt er erbittert, wer die Infinitesimalrechnung zuerst erfand. Heute gilt, dass beide unabhängig darauf kamen.
+  quellen: [sep-newton, mactutor-newton]
+- id: toussaint
+  name: Toussaint Louverture
+  auch: [François-Dominique Toussaint]
+  leben: um 1743 – 7.4.1803
+  herkunft: Saint-Domingue, heute Haiti
+  rolle: Anführer der Haitianischen Revolution
+  regionen: [mittelamerika]
+  themen: [politik, krieg, gesellschaft]
+  kurz: Der frühere Sklave wurde General und führte den einzigen Sklavenaufstand, aus dem ein Staat hervorging.
+  biografie: Er war in Sklaverei geboren und schon vor der Revolution frei. Ab 1791 stieg er im Aufstand auf, kämpfte erst für Spanien, dann für das republikanische Frankreich. 1801 gab er der Kolonie eine Verfassung. Napoleons Truppen nahmen ihn 1802 gefangen, er starb in Haft in Frankreich.
+  entscheidungen:
+    - Wechsel zu Frankreich nach der Abschaffung der Sklaverei
+    - Arbeitszwang auf den Plantagen, um die Wirtschaft zu retten
+  bedeutung: Er wurde zum Symbol für Freiheit in der ganzen atlantischen Welt.
+  kontrovers: Ob sein hartes Arbeitsregime unvermeidlich war oder die Freiheit verriet, war schon damals umstritten.
+  quellen: [gale-toussaint, dubois-haiti, us-haiti, os2-7-3]
+- id: wollstonecraft
+  name: Mary Wollstonecraft
+  leben: 27.4.1759 – 10.9.1797
+  herkunft: London
+  rolle: Schriftstellerin und Philosophin
+  regionen: [europa]
+  themen: [gesellschaft, kultur]
+  kurz: Wollstonecraft forderte gleiche Bildung für Mädchen und Jungen und begründete, dass die Vernunft kein Geschlecht hat.
+  biografie: Sie arbeitete als Lehrerin und Übersetzerin und erlebte die Revolution in Paris. Kurz nach der Geburt ihrer Tochter Mary, der späteren Autorin von „Frankenstein“, starb sie.
+  entscheidungen:
+    - Veröffentlichung der „Verteidigung der Rechte der Frau“ 1792
+  bedeutung: Sie gilt als eine Wegbereiterin der Frauenbewegung.
+  kontrovers: Ihr unabhängiges Leben mit einem unehelichen Kind wurde nach ihrem Tod benutzt, um ihre Ideen abzuwerten.
+  ereignisse: [franzoesische-revolution]
+  quellen: [sep-wollstonecraft, os2-7-1]

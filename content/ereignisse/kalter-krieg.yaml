@@ -1,0 +1,790 @@
+- id: gruendung-uno
+  titel: Gründung der Vereinten Nationen
+  zeit: 24.10.1945
+  datierung: Die Charta wurde am 26. Juni 1945 in San Francisco unterzeichnet und trat am 24. Oktober in Kraft.
+  typ: gruendung
+  themen: [politik]
+  regionen: [nordamerika, europa]
+  orte: [san-francisco, new-york]
+  gewicht: 1
+  kurz: 51 Staaten gründen eine Organisation, die Frieden sichern und Zusammenarbeit fördern soll. Fünf Mächte erhalten im Sicherheitsrat ein Vetorecht.
+  vorgeschichte: Der Völkerbund konnte den Zweiten Weltkrieg nicht verhindern. Schon während des Krieges planen die Alliierten eine Nachfolgeorganisation.
+  ursachen:
+    - Erfahrung zweier Weltkriege
+    - Wunsch der Siegermächte nach einer von ihnen gestützten Ordnung
+  verlauf: Von April bis Juni 1945 beraten Delegierte aus 50 Ländern in San Francisco. Polen unterzeichnet wenig später als 51. Gründungsmitglied.
+  folgen:
+    - Entstehung von Sonderorganisationen, etwa für Gesundheit und Kultur
+    - Seit 1948 Friedensmissionen
+  langfristig: Mit der Unabhängigkeit der Kolonien wächst die Zahl der Mitglieder auf 193. Vetos lähmen den Sicherheitsrat häufig.
+  personen: [roosevelt]
+  quellen: [un-geschichte, us-uno]
+- id: nuernberger-prozess
+  titel: Nürnberger Hauptkriegsverbrecherprozess
+  zeit: 20.11.1945 – 1.10.1946
+  typ: vertrag
+  themen: [politik, gesellschaft]
+  regionen: [europa]
+  orte: [nuernberg]
+  gewicht: 1
+  kurz: Vier Siegermächte stellen führende Nationalsozialisten vor Gericht. Zwölf Angeklagte werden zum Tod verurteilt, drei freigesprochen.
+  vorgeschichte: Die Alliierten haben 1943 angekündigt, Verbrechen zu bestrafen. Churchill hatte zeitweise Hinrichtungen ohne Prozess erwogen.
+  ursachen:
+    - Beispielloses Ausmaß der Verbrechen
+    - Ziel, Verantwortung einzelner Personen festzustellen
+  verlauf: Die Anklage stützt sich vor allem auf deutsche Dokumente. Verhandelt werden Verbrechen gegen den Frieden, Kriegsverbrechen und Verbrechen gegen die Menschlichkeit.
+  folgen:
+    - Zwölf Nachfolgeprozesse gegen Ärzte, Juristen, Industrielle und Militärs
+    - Ein ähnliches Tribunal in Tokio
+  langfristig: Die Grundsätze wirken in den Gerichten für Jugoslawien und Ruanda und im Internationalen Strafgerichtshof fort.
+  einordnung:
+    - { art: umstritten, text: 'Kritiker sprachen von Siegerjustiz, weil Verbrechen der Alliierten nicht verhandelt wurden und Angriffskrieg vorher nicht eindeutig strafbar war.' }
+  quellen: [us-nuernberg, ushmm-holocaust]
+- id: unabhaengigkeit-indien
+  titel: Unabhängigkeit und Teilung Indiens
+  zeit: 15.8.1947
+  datierung: Pakistan feiert die Unabhängigkeit am 14. August.
+  typ: gruendung
+  themen: [politik, religion, gesellschaft]
+  regionen: [suedasien]
+  orte: [delhi, kalkutta]
+  gewicht: 1
+  kurz: Großbritannien entlässt Indien in die Unabhängigkeit und teilt es in das mehrheitlich hinduistische Indien und das muslimische Pakistan. Bis zu 15 Millionen Menschen fliehen oder werden vertrieben.
+  vorgeschichte: Jahrzehnte des Widerstands haben die Kolonialherrschaft geschwächt, der Krieg hat Großbritannien erschöpft.
+  ursachen:
+    - Massenbewegung des Nationalkongresses
+    - Forderung der Muslimliga nach einem eigenen Staat
+    - Eile der britischen Regierung beim Rückzug
+  verlauf: Der Jurist Cyril Radcliffe zieht die Grenzen in etwa fünf Wochen. Sie werden erst nach der Unabhängigkeit bekannt gegeben. Im Punjab und in Bengalen kommt es zu Massakern.
+  folgen:
+    - Schätzungen der Toten reichen von mehreren Hunderttausend bis zu zwei Millionen
+    - Erster Krieg um Kaschmir
+    - Ermordung Gandhis am 30. Januar 1948
+  langfristig: Aus Ostpakistan wird 1971 Bangladesch. Indien und Pakistan besitzen heute Atomwaffen, Kaschmir bleibt umstritten.
+  global: Das Ende der größten Kolonie der Welt ermutigt Unabhängigkeitsbewegungen in Asien und Afrika.
+  personen: [gandhi, churchill]
+  reiche: [britisches-empire]
+  quellen: [os2-14-4, us-dekolonisierung, nobel-gandhi]
+- id: marshallplan
+  titel: Marshallplan
+  zeit: 3.4.1948
+  datierung: Außenminister Marshall schlug das Programm am 5. Juni 1947 vor, am 3. April 1948 trat das Gesetz in Kraft.
+  typ: vertrag
+  themen: [wirtschaft, politik]
+  regionen: [europa, nordamerika]
+  orte: [washington]
+  gewicht: 2
+  kurz: Die USA unterstützen den Wiederaufbau Westeuropas mit rund 13 Milliarden Dollar. Die Sowjetunion verbietet ihren Verbündeten die Teilnahme.
+  ursachen:
+    - Not und zerstörte Industrie
+    - Sorge der USA vor kommunistischen Erfolgen
+    - Interesse an Absatzmärkten
+  folgen:
+    - Schnellere Erholung und engere Zusammenarbeit in Westeuropa
+    - Vertiefung der Teilung des Kontinents
+  einordnung:
+    - { art: umstritten, text: 'Wie groß der wirtschaftliche Anteil am Aufschwung war, ist strittig. Politisch und psychologisch gilt die Wirkung als erheblich.' }
+  quellen: [na-marshall, os2-14-1]
+- id: gruendung-israel
+  titel: Gründung Israels und erster Nahostkrieg
+  zeit: 14.5.1948 – 1949
+  typ: gruendung
+  themen: [politik, krieg, religion]
+  regionen: [vorderasien]
+  orte: [jerusalem, gaza]
+  gewicht: 1
+  kurz: David Ben-Gurion ruft den Staat Israel aus. Arabische Nachbarstaaten greifen an, Israel siegt. Etwa 700.000 Palästinenser fliehen oder werden vertrieben.
+  vorgeschichte: Großbritannien hat 1917 eine jüdische „nationale Heimstätte“ in Palästina versprochen. Einwanderung, Verfolgung in Europa und arabischer Widerstand verschärfen den Konflikt. 1947 empfehlen die Vereinten Nationen die Teilung.
+  ursachen:
+    - Zionistische Bewegung und Suche nach Schutz nach dem Holocaust
+    - Anspruch der arabischen Bevölkerung auf Selbstbestimmung im selben Land
+    - Abzug der britischen Verwaltung
+  verlauf: Schon nach dem Teilungsbeschluss kämpfen jüdische und arabische Milizen. Nach der Staatsgründung folgen Armeen aus Ägypten, Transjordanien, Syrien, Libanon und dem Irak. 1949 enden die Kämpfe mit Waffenstillständen.
+  folgen:
+    - Israel kontrolliert mehr Gebiet, als der Teilungsplan vorsah
+    - Jordanien verwaltet das Westjordanland, Ägypten den Gazastreifen
+    - Hunderttausende Juden verlassen arabische Länder, oft unter Zwang
+  langfristig: Weitere Kriege folgen 1956, 1967 und 1973. Die Frage eines palästinensischen Staates ist ungelöst.
+  einordnung:
+    - { art: gesichert, text: 'Für viele Israelis ist 1948 der Unabhängigkeitskrieg, für Palästinenser die Nakba, die Katastrophe.' }
+    - { art: umstritten, text: 'In welchem Umfang Vertreibungen geplant waren, ist Gegenstand intensiver Forschung.' }
+  quellen: [us-israel, avalon-balfour, os2-14-4]
+- id: apartheid
+  titel: Beginn der Apartheid in Südafrika
+  zeit: '1948'
+  typ: verbrechen
+  themen: [politik, gesellschaft]
+  regionen: [subsahara]
+  orte: [pretoria]
+  gewicht: 2
+  kurz: Die Nationale Partei gewinnt eine Wahl, an der fast nur Weiße teilnehmen dürfen. Sie macht die Trennung nach „Rassen“ zum Gesetz.
+  ursachen:
+    - Lange bestehende Diskriminierung
+    - Nationalismus der Afrikaaner
+    - Interesse an billigen Arbeitskräften
+  folgen:
+    - Menschen werden eingestuft, umgesiedelt und zum Tragen von Pässen gezwungen
+    - Der ANC organisiert den Widerstand
+  langfristig: Internationale Sanktionen und Proteste im Land führen ab 1990 zum Ende des Systems.
+  personen: [mandela]
+  quellen: [us-apartheid, nobel-mandela, os2-14-4]
+- id: berliner-luftbruecke
+  titel: Berlin-Blockade und Luftbrücke
+  zeit: 24.6.1948 – 12.5.1949
+  typ: wandel
+  themen: [politik]
+  regionen: [europa]
+  orte: [berlin]
+  gewicht: 2
+  kurz: Die Sowjetunion sperrt die Landwege nach West-Berlin. Die Westmächte versorgen über zwei Millionen Menschen aus der Luft.
+  ursachen:
+    - Währungsreform in den Westzonen
+    - Streit um die Zukunft Deutschlands
+  folgen:
+    - Stalin gibt die Blockade nach fast elf Monaten auf
+    - Aus Besatzern werden im Westen Beschützer
+  langfristig: Die Teilung Berlins und Deutschlands verfestigt sich.
+  personen: [stalin]
+  reiche: [sowjetunion]
+  quellen: [us-luftbruecke, os2-14-1]
+- id: menschenrechte
+  titel: Allgemeine Erklärung der Menschenrechte
+  zeit: 10.12.1948
+  typ: vertrag
+  themen: [politik, gesellschaft]
+  regionen: [europa, nordamerika]
+  orte: [paris]
+  gewicht: 1
+  kurz: Die Vereinten Nationen verkünden erstmals Rechte, die allen Menschen überall zustehen sollen.
+  vorgeschichte: Unter dem Eindruck von Krieg und Völkermord arbeitet eine Kommission unter Eleanor Roosevelt den Text aus.
+  ursachen:
+    - Verbrechen der Weltkriegszeit
+    - Druck kleiner Staaten und gesellschaftlicher Gruppen
+  verlauf: An der Erarbeitung wirken Menschen aus verschiedenen Kulturen mit, darunter der Chinese P. C. Chang und der Libanese Charles Malik. Kein Staat stimmt dagegen, acht enthalten sich, darunter die Sowjetunion, Saudi-Arabien und Südafrika.
+  folgen:
+    - Grundlage späterer verbindlicher Verträge
+    - Bezugspunkt für Bürgerrechts- und Unabhängigkeitsbewegungen
+  langfristig: Der Text gehört zu den am häufigsten übersetzten Dokumenten der Welt.
+  einordnung:
+    - { art: umstritten, text: 'Ob die Rechte universal oder westlich geprägt sind, wird diskutiert. Die vielfältige Entstehung spricht gegen eine rein westliche Herkunft.' }
+  quellen: [un-menschenrechte]
+- id: gruendung-nato
+  titel: Gründung der NATO
+  zeit: 4.4.1949
+  typ: vertrag
+  themen: [politik, krieg]
+  regionen: [nordamerika, europa]
+  orte: [washington]
+  gewicht: 2
+  kurz: Zwölf Staaten versprechen einander Beistand bei einem Angriff.
+  ursachen:
+    - Furcht vor sowjetischer Ausdehnung
+    - Bindung der USA an Europa
+  folgen:
+    - 1955 tritt die Bundesrepublik bei, wenige Tage später gründet die Sowjetunion mit ihren Verbündeten den Warschauer Pakt
+  langfristig: Nach 1999 treten viele Staaten Mittel- und Osteuropas bei, 2023 Finnland und 2024 Schweden.
+  quellen: [us-nato, us-warschau]
+- id: zwei-deutsche-staaten
+  titel: Gründung von Bundesrepublik und DDR
+  zeit: 23.5.1949 – 7.10.1949
+  typ: gruendung
+  themen: [politik]
+  regionen: [europa]
+  orte: [bonn, berlin]
+  gewicht: 1
+  kurz: Aus den Westzonen entsteht eine parlamentarische Demokratie, aus der sowjetischen Zone ein Staat unter Führung der SED.
+  vorgeschichte: Die Siegermächte verfolgen in ihren Zonen gegensätzliche Ziele. Die Luftbrücke hat die Fronten verhärtet.
+  ursachen:
+    - Kalter Krieg
+    - Unvereinbare Vorstellungen von Wirtschaft und Politik
+  verlauf: Der Parlamentarische Rat, dem 61 Männer und vier Frauen als stimmberechtigte Mitglieder angehören, erarbeitet das Grundgesetz. Es wird am 23. Mai verkündet. Am 7. Oktober folgt die Gründung der DDR.
+  folgen:
+    - Konrad Adenauer wird erster Bundeskanzler und bindet das Land an den Westen
+    - In der DDR kontrollieren Partei und Staatssicherheit das öffentliche Leben
+  langfristig: Die Teilung dauert bis 1990. Das Grundgesetz war als vorläufig gedacht und gilt bis heute.
+  personen: [adenauer]
+  quellen: [grundgesetz, os2-14-1, winkler-westen]
+- id: volksrepublik-china
+  titel: Gründung der Volksrepublik China
+  zeit: 1.10.1949
+  typ: gruendung
+  themen: [politik, gesellschaft]
+  regionen: [ostasien]
+  orte: [peking]
+  gewicht: 1
+  kurz: Mao Zedong ruft nach dem Sieg im Bürgerkrieg die Volksrepublik aus. Die Regierung der Republik China zieht sich nach Taiwan zurück.
+  vorgeschichte: Kommunisten und Nationalpartei kämpfen seit 1927 gegeneinander, unterbrochen durch den Krieg gegen Japan.
+  ursachen:
+    - Korruption und Inflation unter der Regierung Chiang Kai-sheks
+    - Unterstützung vieler Bauern durch Landverteilung
+    - Militärische Stärke der Kommunisten nach 1945
+  verlauf: 1948 und 1949 verlieren die Nationalisten ihre wichtigsten Heere. In Peking verkündet Mao den neuen Staat.
+  folgen:
+    - Enteignung und Tötung vieler Grundbesitzer
+    - Bündnis mit der Sowjetunion bis zum Bruch um 1960
+    - Neues Eherecht stärkt Frauen
+  langfristig: Seit den Reformen ab 1978 ist China zu einer führenden Wirtschaftsmacht geworden, politisch bleibt die Partei allein an der Macht.
+  personen: [mao]
+  quellen: [us-china1949, afe-china, os2-14-2]
+- id: koreakrieg
+  titel: Koreakrieg
+  zeit: 25.6.1950 – 27.7.1953
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [ostasien, nordamerika]
+  orte: [seoul]
+  gewicht: 1
+  kurz: Nordkorea überfällt den Süden. Truppen der Vereinten Nationen unter Führung der USA und chinesische Verbände greifen ein. Der Krieg endet fast an der Ausgangslinie.
+  vorgeschichte: Nach der japanischen Herrschaft wurde Korea 1945 am 38. Breitengrad in zwei Besatzungszonen geteilt.
+  ursachen:
+    - Anspruch beider Regierungen auf das ganze Land
+    - Zustimmung Stalins und Maos zum Angriff
+  verlauf: Der Norden erobert fast das ganze Land, dann drängt ihn die UN-Truppe bis nahe an China zurück. Chinesische Truppen greifen ein, Seoul wechselt mehrfach den Besitzer.
+  folgen:
+    - Vermutlich über zwei Millionen Tote, viele davon Zivilisten
+    - Waffenstillstand statt Friedensvertrag
+  langfristig: Die Grenze gehört bis heute zu den am stärksten bewachten der Welt.
+  personen: [stalin, mao]
+  quellen: [us-korea, os2-14-2]
+- id: algerienkrieg
+  titel: Algerienkrieg
+  zeit: 1954–1962
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [nordafrika, europa]
+  orte: [algier]
+  gewicht: 2
+  kurz: Die Nationale Befreiungsfront erkämpft die Unabhängigkeit von Frankreich.
+  ursachen:
+    - Rechtlosigkeit der muslimischen Mehrheit
+    - Frankreich betrachtet Algerien als Teil des eigenen Landes
+  folgen:
+    - Hunderttausende Tote
+    - Flucht von etwa einer Million europäischer Siedler
+    - Sturz der Vierten Republik in Frankreich
+  langfristig: Folter durch die französische Armee und Gewalt der Befreiungsfront werden erst spät offen diskutiert.
+  quellen: [os2-14-4, us-dekolonisierung]
+- id: bandung
+  titel: Konferenz von Bandung
+  zeit: 18.4.1955 – 24.4.1955
+  typ: vertrag
+  themen: [politik]
+  regionen: [suedostasien, suedasien, subsahara]
+  orte: [bandung]
+  gewicht: 2
+  kurz: 29 Staaten Asiens und Afrikas beraten ohne die Großmächte über Unabhängigkeit und Zusammenarbeit.
+  ursachen:
+    - Ablehnung des Kolonialismus
+    - Wunsch, nicht Partei im Kalten Krieg zu werden
+  folgen:
+    - 1961 Gründung der Bewegung der Blockfreien in Belgrad
+  quellen: [us-bandung, os2-14-3]
+- id: ungarn-1956
+  titel: Ungarischer Volksaufstand
+  zeit: 23.10.1956 – 11.1956
+  typ: revolution
+  themen: [politik]
+  regionen: [europa]
+  orte: [budapest]
+  gewicht: 2
+  kurz: Ungarn fordern Freiheit und den Abzug der sowjetischen Truppen. Diese schlagen den Aufstand nieder.
+  ursachen:
+    - Terror und Mangel unter kommunistischer Herrschaft
+    - Hoffnung nach Chruschtschows Kritik an Stalin
+  folgen:
+    - Etwa 2500 Ungarn sterben, rund 200.000 fliehen
+    - Hinrichtung des Ministerpräsidenten Imre Nagy 1958
+  reiche: [sowjetunion]
+  quellen: [os2-14-2, westad-kalter-krieg]
+- id: suezkrise
+  titel: Suezkrise
+  zeit: 26.7.1956 – 11.1956
+  typ: krieg
+  themen: [politik, krieg, wirtschaft]
+  regionen: [nordafrika, vorderasien, europa]
+  orte: [suez]
+  gewicht: 2
+  kurz: Ägypten verstaatlicht den Suezkanal. Israel, Großbritannien und Frankreich greifen an und müssen auf Druck der USA und der Sowjetunion abziehen.
+  ursachen:
+    - Nassers Suche nach Geld für den Assuan-Staudamm
+    - Festhalten der alten Kolonialmächte an ihrem Einfluss
+  folgen:
+    - Erste bewaffnete Friedenstruppe der Vereinten Nationen
+    - Ansehen Nassers steigt
+  langfristig: Die Krise zeigt, dass Großbritannien und Frankreich keine Weltmächte mehr sind.
+  reiche: [britisches-empire]
+  quellen: [us-suez, os2-14-3]
+- id: unabhaengigkeit-ghana
+  titel: Ghana wird unabhängig
+  zeit: 6.3.1957
+  typ: gruendung
+  themen: [politik]
+  regionen: [subsahara]
+  orte: [accra]
+  gewicht: 2
+  kurz: Unter Kwame Nkrumah wird die britische Goldküste zu einem der ersten unabhängigen Staaten südlich der Sahara nach dem Krieg.
+  ursachen:
+    - Streiks und Wahlerfolge der Unabhängigkeitsbewegung
+  folgen:
+    - Vorbild für andere Kolonien
+    - 1960 werden 17 afrikanische Staaten unabhängig
+  personen: [nkrumah]
+  reiche: [britisches-empire]
+  quellen: [us-dekolonisierung, os2-14-4]
+- id: roemische-vertraege
+  titel: Römische Verträge
+  zeit: 25.3.1957
+  typ: vertrag
+  themen: [politik, wirtschaft]
+  regionen: [europa]
+  orte: [rom]
+  gewicht: 1
+  kurz: Belgien, Frankreich, Italien, Luxemburg, die Niederlande und die Bundesrepublik gründen die Europäische Wirtschaftsgemeinschaft.
+  vorgeschichte: Schon seit 1952 verwalten die sechs Staaten Kohle und Stahl gemeinsam. Der Plan stammt von Robert Schuman und Jean Monnet.
+  ursachen:
+    - Wille, Kriege zwischen Frankreich und Deutschland unmöglich zu machen
+    - Interesse an einem größeren Markt
+  verlauf: Die Staaten vereinbaren den Abbau von Zöllen und eine gemeinsame Politik für Handel und Landwirtschaft.
+  folgen:
+    - Starkes Wachstum des Handels
+    - 1973 treten Großbritannien, Irland und Dänemark bei
+  langfristig: 1993 entsteht die Europäische Union mit Binnenmarkt und später gemeinsamer Währung.
+  personen: [adenauer]
+  quellen: [eu-geschichte, os2-14-1]
+- id: sputnik
+  titel: Start von Sputnik 1
+  zeit: 4.10.1957
+  typ: erfindung
+  themen: [wissenschaft, politik]
+  regionen: [zentralasien, europa]
+  orte: [moskau]
+  gewicht: 1
+  kurz: Die Sowjetunion bringt den ersten künstlichen Satelliten in eine Umlaufbahn. Das Wettrennen im All beginnt.
+  vorgeschichte: Beide Supermächte nutzen nach 1945 das Wissen deutscher Raketentechniker. Raketen sollen vor allem Atomwaffen tragen.
+  ursachen:
+    - Militärische Entwicklung von Langstreckenraketen
+    - Internationales Geophysikalisches Jahr
+  verlauf: Die 83 Kilogramm schwere Kugel startet in Kasachstan und sendet drei Wochen lang Funksignale.
+  folgen:
+    - Schock in den USA, Ausbau von Bildung und Forschung
+    - 1958 Gründung der NASA
+    - 1961 fliegt Juri Gagarin als erster Mensch ins All
+  langfristig: Satelliten sind heute unverzichtbar für Wetter, Navigation und Kommunikation.
+  reiche: [sowjetunion]
+  quellen: [us-sputnik, os2-14-2]
+- id: grosser-sprung
+  titel: Großer Sprung nach vorn und Hungersnot
+  zeit: 1958–1962
+  typ: verbrechen
+  themen: [politik, wirtschaft, gesellschaft]
+  regionen: [ostasien]
+  orte: [peking]
+  gewicht: 1
+  kurz: Mao will China in wenigen Jahren zur Industriemacht machen. Die erzwungenen Volkskommunen führen zur opferreichsten Hungersnot des 20. Jahrhunderts.
+  vorgeschichte: Nach der Landreform wurden Bauern schrittweise in Kollektive gezwungen.
+  ursachen:
+    - Unrealistische Ziele
+    - Falsche Erfolgsmeldungen und überhöhte Abgaben
+    - Einsatz von Bauern in Stahlöfen statt auf Feldern
+    - Unterdrückung von Kritik
+  verlauf: Der Staat nimmt den Dörfern Getreide auf Grundlage erfundener Rekordernten ab und exportiert weiter. Dürren und Überschwemmungen verschärfen die Lage.
+  folgen:
+    - Schätzungen reichen von etwa 15 bis über 45 Millionen Toten
+    - Mao verliert vorübergehend an Einfluss
+  langfristig: Der Machtkampf mündet 1966 in die Kulturrevolution.
+  einordnung:
+    - { art: umstritten, text: 'Die Zahl der Opfer hängt von den verwendeten Bevölkerungsdaten ab. Die niedrigeren Werte stammen aus offiziellen Statistiken, die hohen aus Archivstudien.' }
+  personen: [mao]
+  quellen: [ebsco-hungersnot-china, os2-14-2, dikoetter-hunger, afe-china]
+- id: jahr-afrikas
+  titel: Afrikanisches Jahr
+  zeit: '1960'
+  typ: gruendung
+  themen: [politik]
+  regionen: [subsahara]
+  orte: [leopoldville, sharpeville]
+  gewicht: 1
+  kurz: 17 afrikanische Staaten werden unabhängig, darunter Nigeria, Senegal und der Kongo.
+  vorgeschichte: Gewerkschaften, Parteien und ehemalige Soldaten fordern seit dem Zweiten Weltkrieg Selbstbestimmung.
+  ursachen:
+    - Druck der Unabhängigkeitsbewegungen
+    - Hohe Kosten und schwindende Rechtfertigung der Kolonialherrschaft
+  verlauf: Die meisten französischen Kolonien werden ohne Krieg unabhängig. Im Kongo folgt eine schwere Krise, Ministerpräsident Patrice Lumumba wird 1961 mit belgischer Beteiligung ermordet.
+  folgen:
+    - Neue Mehrheiten in den Vereinten Nationen
+    - Einmischung der Supermächte und früheren Kolonialherren
+  langfristig: Viele Staaten übernehmen koloniale Grenzen und eine auf Rohstoffe ausgerichtete Wirtschaft.
+  global: Im selben Jahr erschießt die Polizei im südafrikanischen Sharpeville 69 Menschen bei einem Protest gegen Passgesetze.
+  quellen: [us-dekolonisierung, us-kongo, vanreybrouck-kongo, sah-sharpeville]
+- id: mauerbau
+  titel: Bau der Berliner Mauer
+  zeit: 13.8.1961
+  typ: wandel
+  themen: [politik, gesellschaft]
+  regionen: [europa]
+  orte: [berlin]
+  gewicht: 1
+  kurz: Die DDR riegelt die Grenze nach West-Berlin ab, um die Flucht der eigenen Bevölkerung zu stoppen.
+  vorgeschichte: Seit 1949 haben etwa 2,7 Millionen Menschen die DDR verlassen, viele davon jung und gut ausgebildet.
+  ursachen:
+    - Wirtschaftliche und politische Unzufriedenheit in der DDR
+    - Offene Grenze in Berlin
+  verlauf: In der Nacht auf Sonntag ziehen Einheiten Stacheldraht durch die Stadt, bald folgt eine Mauer. Die Westmächte protestieren, greifen aber nicht ein.
+  folgen:
+    - Trennung von Familien und Freunden
+    - Mindestens 140 Menschen sterben bis 1989 an der Berliner Mauer oder im Zusammenhang mit dem Grenzregime
+  langfristig: Die Mauer wird zum Symbol der Teilung Europas.
+  quellen: [us-berlin, os2-14-2]
+- id: kubakrise
+  titel: Kubakrise
+  zeit: 16.10.1962 – 28.10.1962
+  typ: wandel
+  themen: [politik, krieg]
+  regionen: [mittelamerika, nordamerika, europa]
+  orte: [havanna, washington, moskau]
+  gewicht: 1
+  kurz: Die Sowjetunion stationiert Atomraketen auf Kuba. Dreizehn Tage lang steht die Welt am Rand eines Atomkriegs.
+  vorgeschichte: 1959 siegte Fidel Castro in der kubanischen Revolution. 1961 scheiterte eine von den USA unterstützte Invasion in der Schweinebucht.
+  ursachen:
+    - Schutz Kubas vor einem Angriff
+    - Ausgleich für US-Raketen in der Türkei
+  verlauf: Präsident Kennedy verhängt eine Seeblockade. Chruschtschow lenkt ein und zieht die Raketen ab. Die USA versprechen, Kuba nicht anzugreifen, und sagen geheim den Abzug ihrer Raketen aus der Türkei zu.
+  folgen:
+    - Direkte Verbindung zwischen Washington und Moskau
+    - 1963 Vertrag über das Verbot von Atomtests in der Atmosphäre
+  langfristig: 1968 folgt der Atomwaffensperrvertrag.
+  einordnung:
+    - { art: gesichert, text: 'Der geheime Teil der Abmachung wurde erst Jahre später bekannt. Lange galt die Krise deshalb als einseitiger Sieg Kennedys.' }
+  reiche: [sowjetunion]
+  quellen: [us-kuba, os2-14-2]
+- id: marsch-washington
+  titel: Marsch auf Washington und Bürgerrechtsgesetz
+  zeit: 28.8.1963 – 2.7.1964
+  typ: revolution
+  themen: [politik, gesellschaft]
+  regionen: [nordamerika]
+  orte: [washington]
+  gewicht: 1
+  kurz: Etwa 250.000 Menschen fordern Gleichberechtigung für Schwarze. Martin Luther King hält seine berühmte Rede. Ein Jahr später verbietet ein Gesetz die Rassentrennung in öffentlichen Einrichtungen.
+  vorgeschichte: 1955 weigert sich Rosa Parks in Montgomery, einem Weißen Platz zu machen. Der folgende Busboykott macht King bekannt.
+  ursachen:
+    - Rassentrennung und Gewalt in den Südstaaten
+    - Organisation durch Kirchen, Studierende und Gewerkschaften
+  verlauf: Bayard Rustin und A. Philip Randolph organisieren den Marsch. Bilder von Polizeigewalt in Birmingham verändern die öffentliche Meinung.
+  folgen:
+    - Civil Rights Act von 1964
+    - Wahlrechtsgesetz von 1965
+    - Ermordung Kings am 4. April 1968
+  langfristig: Rechtliche Gleichheit ist erreicht, wirtschaftliche und gesellschaftliche Ungleichheit bleibt.
+  personen: [martin-luther-king]
+  reiche: [usa]
+  quellen: [na-buergerrechte, nobel-king, os2-14-4]
+- id: vietnamkrieg
+  titel: Vietnamkrieg
+  zeit: 1955–1975
+  datierung: Der Beginn wird unterschiedlich angesetzt. 1964 ermächtigte der US-Kongress den Präsidenten zum Militäreinsatz, 1965 landeten die ersten Kampftruppen.
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [suedostasien, nordamerika]
+  orte: [hanoi, saigon]
+  gewicht: 1
+  kurz: Das kommunistische Nordvietnam und die Vietcong kämpfen gegen Südvietnam und die USA. 1975 fällt Saigon, das Land wird vereinigt.
+  vorgeschichte: Vietnam hat sich 1954 von der französischen Kolonialherrschaft befreit und wurde vorläufig geteilt. Geplante gemeinsame Wahlen fanden nicht statt.
+  ursachen:
+    - Streben nach nationaler Einheit
+    - Angst der USA vor einer Ausbreitung des Kommunismus
+    - Schwäche und Unbeliebtheit der Regierung in Saigon
+  verlauf: Bis zu 540.000 US-Soldaten sind im Land. Bombardierungen und Entlaubungsmittel verwüsten Vietnam, Laos und Kambodscha. Die Tet-Offensive 1968 und das Massaker von My Lai verstärken die Proteste. 1973 ziehen die USA ab.
+  folgen:
+    - Schätzungen von ein bis über drei Millionen toten Vietnamesen, 58.000 tote US-Soldaten
+    - Flucht Hunderttausender mit Booten
+  langfristig: Folgen des Gifts Agent Orange belasten Menschen und Umwelt bis heute.
+  einordnung:
+    - { art: gesichert, text: 'Ein angeblicher zweiter Angriff im Golf von Tonkin 1964, der den Kriegseintritt begründete, fand sehr wahrscheinlich nicht statt.' }
+  reiche: [usa]
+  quellen: [us-vietnam, us-tonkin, os2-14-2]
+- id: kulturrevolution
+  titel: Kulturrevolution in China
+  zeit: 1966–1976
+  typ: verbrechen
+  themen: [politik, kultur, gesellschaft]
+  regionen: [ostasien]
+  orte: [peking]
+  gewicht: 2
+  kurz: Mao mobilisiert Jugendliche gegen Partei, Lehrer und alles „Alte“. Hunderttausende, möglicherweise bis zu zwei Millionen Menschen sterben.
+  ursachen:
+    - Maos Wunsch, seine Macht zurückzugewinnen
+    - Angst vor einer Abkehr vom Sozialismus
+  folgen:
+    - Zerstörung von Tempeln und Büchern
+    - Millionen Jugendliche werden aufs Land geschickt
+  langfristig: 1981 bezeichnet die Partei die Kulturrevolution als schweren Fehler. Offene Diskussion bleibt begrenzt.
+  personen: [mao]
+  quellen: [ebsco-kulturrevolution, os2-14-2, afe-china]
+- id: sechstagekrieg
+  titel: Sechstagekrieg
+  zeit: 5.6.1967 – 10.6.1967
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [vorderasien, nordafrika]
+  orte: [jerusalem, gaza]
+  gewicht: 2
+  kurz: Israel besiegt Ägypten, Jordanien und Syrien und besetzt den Sinai, den Gazastreifen, das Westjordanland, Ost-Jerusalem und die Golanhöhen.
+  ursachen:
+    - Ägyptischer Aufmarsch und Sperrung der Straße von Tiran
+    - Israelischer Entschluss zum ersten Schlag
+  folgen:
+    - Besatzung über mehr als eine Million Palästinenser
+    - UN-Resolution 242 mit der Formel Land gegen Frieden
+  langfristig: 1979 schließt Ägypten Frieden mit Israel und erhält den Sinai zurück. Der Bau israelischer Siedlungen in besetzten Gebieten ist nach überwiegender Auffassung völkerrechtswidrig.
+  quellen: [us-1967, us-campdavid]
+- id: prager-fruehling
+  titel: Ende des Prager Frühlings
+  zeit: 21.8.1968
+  typ: krieg
+  themen: [politik]
+  regionen: [europa]
+  orte: [prag]
+  gewicht: 2
+  kurz: Truppen des Warschauer Pakts besetzen die Tschechoslowakei und beenden Reformen für einen „Sozialismus mit menschlichem Gesicht“.
+  ursachen:
+    - Pressefreiheit und Reformen unter Alexander Dubček
+    - Furcht Moskaus vor Ansteckung
+  folgen:
+    - Rücknahme der Reformen
+    - Zehntausende fliehen in den Westen
+  langfristig: 1968 ist weltweit ein Jahr der Proteste, von Paris über Mexiko-Stadt bis Berkeley.
+  reiche: [sowjetunion]
+  quellen: [os2-14-2, westad-kalter-krieg]
+- id: mondlandung
+  titel: Erste Mondlandung
+  zeit: 20.7.1969
+  datierung: Neil Armstrong betrat den Mond nach mitteleuropäischer Zeit am frühen Morgen des 21. Juli.
+  typ: entdeckung
+  themen: [wissenschaft]
+  regionen: [nordamerika]
+  orte: [cape-canaveral]
+  gewicht: 1
+  kurz: Neil Armstrong und Buzz Aldrin betreten als erste Menschen den Mond, Michael Collins bleibt in der Umlaufbahn.
+  vorgeschichte: Präsident Kennedy hat 1961 das Ziel gesetzt, noch vor Ende des Jahrzehnts Menschen zum Mond und zurück zu bringen.
+  ursachen:
+    - Wettlauf mit der Sowjetunion
+    - Enorme staatliche Ausgaben, an denen rund 400.000 Menschen mitwirken
+  verlauf: Apollo 11 startet am 16. Juli. Die beiden verbringen etwa zweieinhalb Stunden im Freien, sammeln Gestein und kehren am 24. Juli zur Erde zurück.
+  folgen:
+    - Bis 1972 folgen fünf weitere Landungen
+    - Neue Erkenntnisse zur Entstehung des Mondes
+  langfristig: Fotos der Erde aus dem All stärken das Bewusstsein für die Umwelt.
+  einordnung:
+    - { art: gesichert, text: 'Die Landung ist durch Gesteinsproben, bis heute genutzte Spiegel und unabhängige Beobachtungen zweifelsfrei belegt.' }
+  quellen: [nasa-apollo]
+- id: oelkrise
+  titel: Ölkrise
+  zeit: 10.1973 – 3.1974
+  typ: wandel
+  themen: [wirtschaft, politik, umwelt]
+  regionen: [vorderasien, nordamerika, europa]
+  gewicht: 2
+  kurz: Arabische Staaten drosseln während des Jom-Kippur-Kriegs die Ölförderung und verhängen Lieferverbote. Der Preis vervierfacht sich.
+  ursachen:
+    - Unterstützung westlicher Staaten für Israel
+    - Wachsende Macht der Förderländer
+  folgen:
+    - Wirtschaftskrise und Arbeitslosigkeit in Industriestaaten
+    - In der Bundesrepublik gibt es autofreie Sonntage
+  langfristig: Die Suche nach anderen Energiequellen beginnt, die Abhängigkeit vom Öl bleibt.
+  quellen: [us-oel, os2-15-1]
+- id: helsinki
+  titel: Schlussakte von Helsinki
+  zeit: 1.8.1975
+  typ: vertrag
+  themen: [politik]
+  regionen: [europa, nordamerika]
+  gewicht: 3
+  kurz: 35 Staaten aus Ost und West erkennen die Grenzen in Europa an und bekennen sich zu Menschenrechten.
+  ursachen:
+    - Entspannungspolitik der 1970er-Jahre
+  folgen:
+    - Bürgerrechtsgruppen im Ostblock berufen sich auf die Zusagen
+  quellen: [us-helsinki]
+- id: khmer-rouge
+  titel: Herrschaft der Roten Khmer
+  zeit: 17.4.1975 – 7.1.1979
+  typ: verbrechen
+  themen: [politik, gesellschaft]
+  regionen: [suedostasien]
+  orte: [phnom-penh]
+  gewicht: 1
+  kurz: Unter Pol Pot zwingen die Roten Khmer die Bevölkerung Kambodschas aufs Land. Etwa 1,5 bis 2 Millionen Menschen sterben durch Mord, Hunger und Zwangsarbeit, rund ein Fünftel bis ein Viertel der Bevölkerung.
+  vorgeschichte: Der Vietnamkrieg und amerikanische Bombardierungen haben das Land zerrüttet. Ein Bürgerkrieg endet mit dem Sieg der Roten Khmer.
+  ursachen:
+    - Radikale Vorstellung eines reinen Bauernstaats
+    - Verfolgung Gebildeter und ethnischer Minderheiten
+  verlauf: Die Städte werden geräumt, Geld, Schulen und Religion abgeschafft. Im Gefängnis Tuol Sleng werden Tausende gefoltert und getötet.
+  folgen:
+    - Einmarsch Vietnams beendet die Herrschaft
+    - Jahrzehnte des Bürgerkriegs
+  langfristig: Ein Gericht mit Beteiligung der Vereinten Nationen verurteilt 2018 zwei frühere Anführer auch wegen Völkermords.
+  quellen: [os2-14-2, westad-kalter-krieg, ushmm-kambodscha]
+- id: iranische-revolution
+  titel: Iranische Revolution
+  zeit: 1978–1979
+  typ: revolution
+  themen: [politik, religion, gesellschaft]
+  regionen: [vorderasien]
+  orte: [teheran]
+  gewicht: 1
+  kurz: Massenproteste vertreiben den Schah. Aus einer breiten Bewegung geht die Islamische Republik unter Ajatollah Chomeini hervor.
+  vorgeschichte: 1953 stürzten britische und amerikanische Geheimdienste den gewählten Ministerpräsidenten Mossadegh und stärkten den Schah.
+  ursachen:
+    - Unterdrückung durch die Geheimpolizei
+    - Soziale Gegensätze trotz Ölreichtum
+    - Ablehnung westlichen Einflusses
+  verlauf: Streiks und Demonstrationen lähmen das Land. Der Schah flieht im Januar 1979, Chomeini kehrt aus dem Exil zurück. Im November besetzen Studenten die US-Botschaft.
+  folgen:
+    - Ausschaltung liberaler und linker Verbündeter
+    - Pflicht zum Kopftuch für Frauen
+    - 1980 greift der Irak an, der Krieg dauert acht Jahre
+  langfristig: Der Gegensatz zwischen Iran und den USA prägt die Region. Im Land kommt es immer wieder zu Protesten, 2022 nach dem Tod von Jina Mahsa Amini.
+  quellen: [os2-14-3, os2-14-5]
+- id: afghanistan-1979
+  titel: Sowjetischer Einmarsch in Afghanistan
+  zeit: 12.1979 – 2.1989
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [zentralasien]
+  orte: [kabul]
+  gewicht: 2
+  kurz: Die Sowjetunion will eine kommunistische Regierung stützen. Widerstandskämpfer erhalten Waffen aus den USA, Pakistan und Saudi-Arabien.
+  ursachen:
+    - Aufstände gegen die Regierung in Kabul
+    - Sorge Moskaus um seinen Einfluss
+  folgen:
+    - Etwa eine Million tote Afghanen und Millionen Flüchtlinge
+    - Neue Verschärfung des Kalten Krieges
+  langfristig: Bürgerkrieg und Aufstieg der Taliban folgen. Die Kosten schwächen auch die Sowjetunion.
+  reiche: [sowjetunion]
+  quellen: [us-afghanistan, os2-14-2, os2-14-5]
+- id: solidarnosc
+  titel: Gründung der Solidarność
+  zeit: 31.8.1980
+  datierung: An diesem Tag unterschrieben Streikende und Regierung das Danziger Abkommen, das freie Gewerkschaften zuließ.
+  typ: revolution
+  themen: [politik, gesellschaft, wirtschaft]
+  regionen: [europa]
+  orte: [warschau]
+  gewicht: 2
+  kurz: In Polen erkämpfen streikende Werftarbeiter die erste unabhängige Gewerkschaft im Ostblock. Sie wächst auf etwa zehn Millionen Mitglieder.
+  ursachen:
+    - Preiserhöhungen und Mangel
+    - Rückhalt durch Kirche und Intellektuelle
+  folgen:
+    - 1981 Kriegsrecht und Verbot
+    - 1989 Gespräche am Runden Tisch und erste teilweise freie Wahlen
+  quellen: [us-1989, os2-14-5]
+- id: tschernobyl
+  titel: Reaktorkatastrophe von Tschernobyl
+  zeit: 26.4.1986
+  typ: katastrophe
+  themen: [umwelt, wissenschaft, politik]
+  regionen: [europa]
+  orte: [tschernobyl]
+  gewicht: 2
+  kurz: Ein Reaktor in der Sowjetukraine explodiert. Radioaktive Stoffe verteilen sich über weite Teile Europas.
+  ursachen:
+    - Fehlerhafte Bauart des Reaktors
+    - Verstöße gegen Regeln bei einem Test
+  folgen:
+    - Umsiedlung von mehr als 300.000 Menschen
+    - Stärkung der Anti-Atomkraft-Bewegung
+  langfristig: 2011 kommt es in Fukushima zu einem weiteren schweren Unfall. Deutschland schaltet 2023 die letzten Kernkraftwerke ab.
+  einordnung:
+    - { art: umstritten, text: 'Die Zahl der Todesfälle durch Spätfolgen ist stark umstritten. Schätzungen reichen von einigen Tausend bis zu Zehntausenden.' }
+  personen: [gorbatschow]
+  reiche: [sowjetunion]
+  quellen: [os2-15-2, os2-14-5]
+- id: tiananmen
+  titel: Niederschlagung der Proteste auf dem Tiananmen-Platz
+  zeit: 4.6.1989
+  typ: verbrechen
+  themen: [politik]
+  regionen: [ostasien]
+  orte: [peking]
+  gewicht: 2
+  kurz: Panzer und Soldaten beenden eine wochenlange Protestbewegung für Freiheit und gegen Korruption.
+  ursachen:
+    - Trauer um den Reformer Hu Yaobang
+    - Inflation und Bestechlichkeit
+    - Wunsch nach politischer Beteiligung
+  folgen:
+    - Verhaftungen und Exil
+    - China setzt wirtschaftliche Reformen fort, politische nicht
+  einordnung:
+    - { art: umstritten, text: 'Eine gesicherte Zahl der Toten gibt es nicht. Schätzungen reichen von mehreren Hundert bis zu mehreren Tausend. In China ist das Thema tabu.' }
+  quellen: [us-tiananmen, os2-14-5]
+- id: mauerfall
+  titel: Fall der Berliner Mauer
+  zeit: 9.11.1989
+  typ: revolution
+  themen: [politik, gesellschaft]
+  regionen: [europa]
+  orte: [berlin]
+  gewicht: 1
+  kurz: Nach Massenprotesten und einer missverständlichen Pressekonferenz öffnen sich in Berlin die Grenzübergänge. Die Teilung Europas geht zu Ende.
+  vorgeschichte: Gorbatschows Reformen, der Umbruch in Polen und die Öffnung der ungarischen Grenze schwächen die SED. Zehntausende fliehen.
+  ursachen:
+    - Friedliche Massendemonstrationen in Leipzig und anderen Städten
+    - Verzicht der Sowjetunion auf ein Eingreifen
+    - Wirtschaftliche Krise der DDR
+  verlauf: Am Abend verkündet Günter Schabowski neue Reiseregeln und erklärt auf Nachfrage, sie gälten sofort. Tausende strömen an die Übergänge, überforderte Grenzer öffnen gegen 23.30 Uhr.
+  folgen:
+    - Freie Wahl in der DDR im März 1990
+    - Wiedervereinigung am 3. Oktober 1990
+  langfristig: In fast allen Staaten des Ostblocks enden 1989 die kommunistischen Regierungen, in Rumänien blutig.
+  personen: [gorbatschow]
+  quellen: [us-1989, us-berlin, os2-14-5]
+- id: deutsche-einheit
+  titel: Wiedervereinigung Deutschlands
+  zeit: 3.10.1990
+  typ: gruendung
+  themen: [politik]
+  regionen: [europa]
+  orte: [berlin, bonn]
+  gewicht: 1
+  kurz: Die DDR tritt der Bundesrepublik bei. Das vereinte Deutschland erhält volle Souveränität.
+  vorgeschichte: Nach dem Mauerfall wächst der Wunsch nach Einheit. Im Juli 1990 kommt die D-Mark in die DDR.
+  ursachen:
+    - Wahlsieg der Befürworter einer schnellen Einheit im März 1990
+    - Zustimmung der vier Siegermächte
+  verlauf: Im Zwei-plus-Vier-Vertrag vom 12. September regeln beide deutsche Staaten und die Siegermächte die äußeren Bedingungen. Deutschland erkennt die Grenze zu Polen endgültig an.
+  folgen:
+    - Zusammenbruch vieler Betriebe und hohe Arbeitslosigkeit in Ostdeutschland
+    - Milliardenhilfen für den Aufbau
+  langfristig: Unterschiede bei Einkommen, Vermögen und Vertrauen in die Politik bestehen teilweise fort.
+  personen: [gorbatschow]
+  quellen: [us-1989, grundgesetz, winkler-westen]
+- id: ende-sowjetunion
+  titel: Auflösung der Sowjetunion
+  zeit: 26.12.1991
+  datierung: Am 25. Dezember trat Gorbatschow zurück, am 26. Dezember erklärte der Oberste Sowjet das Ende der Union.
+  typ: wandel
+  themen: [politik]
+  regionen: [europa, zentralasien]
+  orte: [moskau]
+  gewicht: 1
+  kurz: Die Sowjetunion zerfällt in 15 Staaten. Der Kalte Krieg ist beendet.
+  vorgeschichte: Seit 1985 versucht Gorbatschow, den Staat durch Offenheit und Umbau zu erneuern. Wirtschaftliche Not und nationale Bewegungen nehmen zu.
+  ursachen:
+    - Dauerhafte Wirtschaftskrise
+    - Unabhängigkeitswille in Baltikum, Ukraine und Kaukasus
+    - Gescheiterter Putsch im August 1991
+  verlauf: In der Ukraine stimmen am 1. Dezember über 90 Prozent für die Unabhängigkeit. Eine Woche später erklären Russland, die Ukraine und Belarus die Union für aufgelöst.
+  folgen:
+    - Übergang zur Marktwirtschaft mit sinkender Lebenserwartung und Bereicherung weniger
+    - Atomwaffen gehen an Russland über
+  langfristig: Mehrere Konflikte haben hier Wurzeln, darunter Tschetschenien, Georgien und der russische Angriff auf die Ukraine.
+  einordnung:
+    - { art: umstritten, text: 'Wie stark äußerer Druck, innere Schwäche oder Gorbatschows Entscheidungen den Zerfall verursachten, wird verschieden gewichtet.' }
+  personen: [gorbatschow]
+  reiche: [sowjetunion]
+  quellen: [us-sowjetunion, os2-14-5, nobel-gorbatschow]

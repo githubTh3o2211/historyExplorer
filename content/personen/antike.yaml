@@ -1,0 +1,187 @@
+- id: kyros
+  name: Kyros II.
+  auch: [Kyros der Große, Cyrus]
+  leben: um 590 v. Chr. – 530 v. Chr.
+  datierung: Das Geburtsjahr ist unsicher, genannt werden Jahre zwischen etwa 601 und 590 v. Chr.
+  herkunft: Persis im heutigen Südiran
+  rolle: Gründer des Perserreichs
+  regionen: [vorderasien]
+  themen: [politik, krieg, religion]
+  kurz: Kyros machte aus einem kleinen Königtum in wenigen Jahrzehnten das bis dahin größte Reich der Geschichte.
+  biografie: Um 550 v. Chr. besiegte er den Mederkönig Astyages, danach Lydien in Kleinasien und 539 v. Chr. Babylon. Er fiel vermutlich im Kampf gegen ein Steppenvolk im Osten. Sein Grab steht in Pasargadai.
+  entscheidungen:
+    - Einbindung besiegter Eliten statt ihrer Vernichtung
+    - Rückkehr verschleppter Gruppen, darunter Juden aus Babylon
+  bedeutung: Er schuf die Grundlage des Achämenidenreichs, das über 200 Jahre bestand.
+  kontrovers: Der Kyros-Zylinder wird manchmal als erste Erklärung der Menschenrechte bezeichnet. Fachleute lehnen das ab, er steht in der Tradition babylonischer Königsinschriften.
+  quellen: [ebsco-kyros, livius-kyros, livius-kyroszylinder, briant-persien]
+- id: dareios
+  name: Dareios I.
+  auch: [Dareios der Große, Darius]
+  leben: um 550 v. Chr. – 486 v. Chr.
+  herkunft: Persischer Adel
+  rolle: Großkönig von Persien
+  regionen: [vorderasien]
+  themen: [politik, wirtschaft]
+  kurz: Dareios ordnete das Perserreich neu, baute Straßen und ließ Persepolis errichten.
+  biografie: Er kam 522 v. Chr. nach dem Tod des Kambyses an die Macht und schlug zahlreiche Aufstände nieder. Seine Version der Ereignisse ließ er in drei Sprachen in den Felsen von Behistun meißeln.
+  entscheidungen:
+    - Einteilung in Provinzen mit festen Abgaben
+    - Ausbau der Königsstraße und Einführung einer Goldmünze
+    - Feldzug gegen Athen, der 490 v. Chr. bei Marathon scheiterte
+  bedeutung: Seine Verwaltung wurde Vorbild für spätere Großreiche.
+  kontrovers: Er behauptete, einen Betrüger gestürzt zu haben, der sich als Königssohn ausgab. Viele Historiker halten es für möglich, dass er den echten Thronfolger beseitigte.
+  quellen: [livius-dareios, livius-behistun, briant-persien]
+- id: konfuzius
+  name: Konfuzius
+  auch: [Kong Qiu, Kongzi]
+  leben: 551 v. Chr. – 479 v. Chr.
+  datierung: Die Jahre beruhen auf späterer Überlieferung.
+  herkunft: Staat Lu im heutigen Shandong
+  rolle: Philosoph und Lehrer
+  regionen: [ostasien]
+  themen: [kultur, gesellschaft]
+  kurz: Konfuzius lehrte, dass gutes Zusammenleben auf Mitmenschlichkeit, Pflicht und vorbildlichem Verhalten beruht.
+  biografie: In einer Zeit zerfallender Ordnung suchte er vergeblich nach einem Fürsten, der seine Ideen umsetzte. Er sammelte Schüler um sich, die seine Aussprüche weitergaben. Daraus entstanden die „Gespräche“.
+  entscheidungen:
+    - Unterricht auch für Schüler ohne vornehme Herkunft
+  bedeutung: Unter den Han wurde seine Lehre zur Grundlage von Staat und Bildung und prägte ganz Ostasien.
+  kontrovers: Was er selbst sagte und was Schüler ergänzten, lässt sich kaum trennen. Reformer des 20. Jahrhunderts machten seine Lehre für Unterordnung und die Benachteiligung von Frauen verantwortlich.
+  quellen: [sep-konfuzius, os1-5-1]
+- id: alexander
+  name: Alexander der Große
+  auch: [Alexander III. von Makedonien]
+  leben: 356 v. Chr. – 323 v. Chr.
+  herkunft: Pella in Makedonien
+  rolle: König und Eroberer
+  regionen: [europa, vorderasien, zentralasien, suedasien]
+  themen: [krieg, politik, kultur]
+  kurz: In elf Jahren eroberte Alexander das Perserreich und kam bis an den Indus. Sein Reich zerfiel nach seinem Tod.
+  biografie: Der Sohn Philipps II. wurde von Aristoteles unterrichtet und mit 20 Jahren König. Er besiegte Dareios III. bei Issos und Gaugamela, ließ sich in Ägypten als Pharao ehren und zog bis Nordindien, wo das Heer die Umkehr erzwang. Mit 32 Jahren starb er in Babylon.
+  entscheidungen:
+    - Zerstörung der Stadt Theben
+    - Übernahme persischer Sitten und Heiraten mit persischen Frauen
+    - Gründung zahlreicher Städte, darunter Alexandria
+  bedeutung: Griechische Sprache und Kultur verbreiteten sich bis nach Zentralasien und verbanden sich mit örtlichen Traditionen.
+  kontrovers: Die einen sahen in ihm einen Vermittler der Kulturen, andere einen rücksichtslosen Eroberer, der Städte wie Tyros zerstören und Einwohner versklaven ließ. Fast alle erhaltenen Berichte entstanden Jahrhunderte später.
+  quellen: [livius-alexander, os1-6-3, briant-persien]
+- id: ashoka
+  name: Ashoka
+  auch: [Aschoka, Piyadasi]
+  leben: um 304 v. Chr. – um 232 v. Chr.
+  herkunft: Pataliputra, heute Patna
+  rolle: Herrscher des Maurya-Reichs
+  regionen: [suedasien]
+  themen: [politik, religion]
+  kurz: Nach einem blutigen Krieg erklärte Ashoka Reue und ließ in ganz Indien Aufrufe zu Rücksicht und Toleranz in Stein schlagen.
+  biografie: Er regierte ab etwa 268 v. Chr. fast den gesamten Subkontinent. Nach dem Feldzug gegen Kalinga wandte er sich dem Buddhismus zu und schickte Gesandte bis in den Mittelmeerraum.
+  entscheidungen:
+    - Verzicht auf weitere Eroberungskriege
+    - Förderung des Buddhismus bei Achtung anderer Lehren
+    - Brunnen, Rasthäuser und Heilpflanzen an den Straßen
+  bedeutung: Seine Edikte gehören zu den ältesten lesbaren Schriftzeugnissen Indiens. Das Löwenkapitell ist heute Staatswappen.
+  kontrovers: Wie weit seine Reue auch politisches Mittel war, ist offen. Kalinga gab er nicht frei, und er behielt die Todesstrafe bei.
+  quellen: [ashoka-edikte, os1-5-4, thapar-indien]
+- id: qin-shihuangdi
+  name: Qin Shihuangdi
+  auch: [Ying Zheng, Erster Kaiser von China]
+  leben: 259 v. Chr. – 210 v. Chr.
+  herkunft: Handan, Sohn des Königs von Qin
+  rolle: Erster Kaiser von China
+  regionen: [ostasien]
+  themen: [politik, krieg]
+  kurz: Er besiegte sechs rivalisierende Staaten und nannte sich 221 v. Chr. Erster Kaiser.
+  biografie: Mit 13 Jahren wurde er König von Qin. Zwischen 230 und 221 v. Chr. eroberte er alle Nachbarstaaten. Er reiste viel durch sein Reich und suchte nach einem Mittel für Unsterblichkeit.
+  entscheidungen:
+    - Einheitliche Schrift, Maße, Münzen und Achsbreiten
+    - Verwaltung durch Beamte statt Adlige
+    - Verbindung älterer Grenzmauern durch Zwangsarbeit
+  bedeutung: Seine Dynastie endete nach 15 Jahren, die Idee des geeinten Kaiserreichs blieb über 2000 Jahre.
+  kontrovers: Berichte über Bücherverbrennungen und lebendig begrabene Gelehrte stammen aus der nachfolgenden Han-Zeit, die ihn schlecht darstellen wollte. Wie viel davon stimmt, ist umstritten.
+  quellen: [ebsco-qin, os1-5-1, scheidel-rom-china]
+- id: hannibal
+  name: Hannibal Barkas
+  auch: [Hannibal]
+  leben: 247 v. Chr. – um 183 v. Chr.
+  herkunft: Karthago
+  rolle: Karthagischer Feldherr
+  regionen: [nordafrika, europa]
+  themen: [krieg, politik]
+  kurz: Hannibal zog mit Heer und Elefanten über die Alpen und brachte Rom an den Rand der Niederlage.
+  biografie: 218 v. Chr. marschierte er von Spanien nach Italien und siegte am Trasimenischen See und bei Cannae. 15 Jahre blieb er in Italien, ohne Rom einzunehmen. 202 v. Chr. unterlag er bei Zama Scipio. Später floh er in den Osten und nahm sich das Leben, um einer Auslieferung zu entgehen.
+  entscheidungen:
+    - Überquerung der Alpen im Herbst
+    - Verzicht auf einen Angriff auf die Stadt Rom nach Cannae
+  bedeutung: Die Einkreisung bei Cannae wird bis heute an Militärakademien behandelt. In Karthago setzte er sich nach dem Krieg für Reformen ein.
+  kontrovers: Karthagische Berichte sind nicht erhalten. Unser Bild stammt fast nur von Autoren auf römischer Seite. Welchen Pass er benutzte, ist ungeklärt.
+  reiche: [karthago]
+  quellen: [livius-hannibal, os1-6-4]
+- id: caesar
+  name: Gaius Julius Caesar
+  auch: [Julius Cäsar]
+  leben: 13.7.100 v. Chr. – 15.3.44 v. Chr.
+  herkunft: Rom, altes Adelsgeschlecht
+  rolle: Feldherr, Politiker und Diktator
+  regionen: [europa, nordafrika]
+  themen: [politik, krieg]
+  kurz: Caesar eroberte Gallien, gewann einen Bürgerkrieg und machte sich zum Diktator auf Lebenszeit. Verschwörer ermordeten ihn.
+  biografie: Mit Pompeius und Crassus bildete er 60 v. Chr. ein Bündnis. Von 58 bis 50 v. Chr. unterwarf er Gallien. Am 10. Januar 49 v. Chr. überschritt er mit Truppen den Rubikon und löste den Bürgerkrieg aus.
+  entscheidungen:
+    - Bruch mit dem Senat am Rubikon
+    - Begnadigung vieler Gegner
+    - Reform des Kalenders, der Grundlage unseres heutigen ist
+  bedeutung: Sein Aufstieg beschleunigte das Ende der Republik. Aus seinem Namen wurden die Titel „Kaiser“ und „Zar“.
+  kontrovers: Der Gallische Krieg kostete Hunderttausende das Leben. Caesars eigener Bericht darüber ist auch Werbung für ihn selbst.
+  quellen: [livius-caesar, os1-6-4, beard-spqr]
+- id: kleopatra
+  name: Kleopatra VII.
+  auch: [Kleopatra]
+  leben: 69 v. Chr. – 8.30 v. Chr.
+  herkunft: Alexandria, makedonisch-griechisches Herrscherhaus
+  rolle: Letzte Königin des Ptolemäerreichs
+  regionen: [nordafrika]
+  themen: [politik]
+  kurz: Kleopatra versuchte, Ägyptens Unabhängigkeit durch Bündnisse mit Caesar und Marcus Antonius zu bewahren.
+  biografie: Sie regierte ab 51 v. Chr. zunächst mit ihrem Bruder, der sie vertrieb. Mit Caesars Hilfe kehrte sie zurück. Mit Marcus Antonius hatte sie drei Kinder. Nach der Niederlage bei Actium 31 v. Chr. und dem Verlust Alexandrias nahm sie sich das Leben.
+  entscheidungen:
+    - Bündnis mit Caesar und später mit Antonius
+    - Auftreten als Göttin Isis
+    - Erlernen der ägyptischen Sprache, laut Plutarch als Erste ihrer Familie
+  bedeutung: Mit ihrem Tod endeten das letzte große hellenistische Reich und Ägyptens Selbstständigkeit.
+  kontrovers: Das Bild der Verführerin geht auf die Propaganda Octavians zurück. Neuere Forschung sieht eine gebildete und berechnende Politikerin.
+  quellen: [livius-kleopatra, livius-ptolemaeer, os1-6-3]
+- id: augustus
+  name: Augustus
+  auch: [Octavian, Gaius Octavius]
+  leben: 23.9.63 v. Chr. – 19.8.14
+  herkunft: Rom
+  rolle: Erster römischer Kaiser
+  regionen: [europa]
+  themen: [politik, kultur]
+  kurz: Caesars Adoptivsohn beendete die Bürgerkriege und errichtete eine Alleinherrschaft, die er als Rückkehr zur Republik ausgab.
+  biografie: Mit 18 Jahren trat er Caesars Erbe an. Er ließ politische Gegner ächten, darunter Cicero, und besiegte Antonius und Kleopatra. 27 v. Chr. verlieh ihm der Senat den Namen Augustus. Er regierte über 40 Jahre.
+  entscheidungen:
+    - Bewahrung republikanischer Formen
+    - Schaffung eines Berufsheeres
+    - Strenge Ehegesetze
+  bedeutung: Die von ihm geschaffene Ordnung bestand Jahrhunderte. Der Monat August trägt seinen Namen.
+  kontrovers: War er Friedensstifter oder ein geschickter Tyrann? Sein Tatenbericht verschweigt die Gewalt seines Aufstiegs weitgehend.
+  quellen: [livius-augustus, livius-resgestae, os1-6-5]
+- id: konstantin
+  name: Konstantin der Große
+  auch: [Konstantin I.]
+  leben: um 272 – 22.5.337
+  datierung: Das Geburtsjahr ist unsicher, genannt werden Jahre zwischen 272 und 285.
+  herkunft: Naissus, heute Niš in Serbien
+  rolle: Römischer Kaiser
+  regionen: [europa, vorderasien]
+  themen: [politik, religion]
+  kurz: Konstantin förderte als erster Kaiser das Christentum und gründete Konstantinopel als neue Hauptstadt.
+  biografie: 306 riefen ihn Truppen in York zum Kaiser aus. 312 siegte er an der Milvischen Brücke, 324 wurde er Alleinherrscher. Kurz vor seinem Tod ließ er sich taufen.
+  entscheidungen:
+    - Duldung und Förderung des Christentums
+    - Einberufung des Konzils von Nicäa 325
+    - Einweihung Konstantinopels 330
+  bedeutung: Er verband die Kirche mit der Staatsmacht und verlagerte das Zentrum des Reiches nach Osten.
+  kontrovers: Ob er aus Überzeugung oder Berechnung handelte, wird seit Langem diskutiert. Seinen Sohn Crispus und seine Frau Fausta ließ er töten.
+  quellen: [ebsco-konstantin, livius-konstantin, os1-10-1, brown-christentum]

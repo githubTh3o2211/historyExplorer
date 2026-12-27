@@ -1,0 +1,72 @@
+- id: antike
+  titel: Antike
+  zeit: 1000 v. Chr. – 500
+  kurz: Große Reiche entstehen rund um das Mittelmeer, in Iran, Indien und China. Weltreligionen und Philosophien formen sich.
+  text: |
+    Um 1000 v. Chr. sind die Großreiche der Bronzezeit im östlichen Mittelmeer zerfallen. In den folgenden Jahrhunderten wachsen neue Staaten, manche von nie gekannter Größe: das Perserreich, das Reich Alexanders, Rom, das Maurya-Reich und Han-China.
+    In denselben Jahrhunderten lehren Konfuzius und der Buddha, entstehen die Schriften der hebräischen Bibel und die griechische Philosophie, später das Christentum. Handelswege verbinden Mittelmeer, Indischen Ozean und China.
+  grenze: Der Begriff stammt aus der europäischen Geschichtsschreibung. Für China gliedern Dynastien die Zeit, für Mesoamerika spricht die Forschung von Präklassik und früher Klassik.
+  quellen: [os1-6-2, os1-5-1, os1-4-3]
+- id: fruehmittelalter
+  titel: Übergang und frühes Mittelalter
+  zeit: 500 – 1000
+  kurz: Im Westen zerfällt die römische Ordnung. Der Islam verbindet Regionen von Spanien bis zum Indus, und China unter den Tang wird zum Zentrum Ostasiens.
+  text: |
+    Aus Roms westlichen Provinzen gehen kleinere Königreiche hervor, während das Reich im Osten von Konstantinopel aus fortbesteht. Im 7. Jahrhundert entsteht der Islam, und innerhalb von gut hundert Jahren reicht das Kalifat vom Atlantik bis Zentralasien.
+    Bagdad, Chang’an und Córdoba gehören zu den großen Städten der Zeit. In Mesoamerika blühen die Maya-Städte der Klassik, im Sahel wächst das Reich von Ghana.
+  grenze: „Mittelalter“ ist eine Einteilung für Europa. Für die islamische Welt, China oder die Maya beschreibt das Wort nichts, viele nennen gerade diese Zeit dort eine Blüte.
+  quellen: [os1-11-2, os1-12-2, os1-13-1]
+- id: hochmittelalter
+  titel: Hoch- und Spätmittelalter
+  zeit: 1000 – 1500
+  kurz: Städte und Fernhandel wachsen. Das Mongolenreich verbindet Eurasien, die Pest erschüttert es. Mali, Inka und Azteken errichten große Reiche.
+  text: |
+    Bevölkerung und Städte wachsen in weiten Teilen Eurasiens. Das Mongolenreich schafft im 13. Jahrhundert den größten zusammenhängenden Herrschaftsraum der Geschichte, mit verheerenden Eroberungen und neuen Verbindungen.
+    Mitte des 14. Jahrhunderts tötet die Pest einen großen Teil der Menschen in Europa, Nordafrika und Vorderasien. Am Ende der Epoche stehen Osmanen in Konstantinopel, und europäische Schiffe erreichen Amerika.
+  grenze: Das Jahr 1500 markiert vor allem den Beginn dauerhafter Verbindungen über den Atlantik. In Japan, Indien oder Afrika liegen wichtige Einschnitte zu anderen Zeiten.
+  quellen: [os1-14-2, os1-16-3, os1-15-3]
+- id: fruehe-neuzeit
+  titel: Frühe Neuzeit
+  zeit: 1500 – 1800
+  kurz: Der Atlantik wird zum Verkehrsraum. Eroberung, Sklavenhandel und Kolonien verändern die Welt, Reformation und Aufklärung das Denken.
+  text: |
+    Europäische Seemächte erobern große Teile Amerikas. Eingeschleppte Krankheiten, Krieg und Zwangsarbeit lassen die indigene Bevölkerung zusammenbrechen. Millionen Menschen werden aus Afrika verschleppt.
+    Zugleich sind das Osmanische Reich, das Mogulreich und China unter Ming und Qing mächtiger und reicher als die meisten europäischen Staaten. In Europa spalten sich die Kirchen, und die Wissenschaften finden neue Methoden. Am Ende stehen Revolutionen in Nordamerika, Frankreich und Haiti.
+  grenze: Lange galt die Zeit als „Aufstieg Europas“. Heute betont die Forschung, dass Asien bis ins 18. Jahrhundert wirtschaftlich mindestens gleichauf lag.
+  quellen: [os2-5-2, os2-6-2, os2-7-3]
+- id: 19-jahrhundert
+  titel: 19. Jahrhundert
+  zeit: 1800 – 1900
+  kurz: Industrie, Nationalstaaten und Kolonialreiche verändern in hundert Jahren fast jede Gesellschaft der Erde.
+  text: |
+    Dampfkraft und Fabriken verändern Arbeit, Städte und Verkehr. In Europa und Amerika fordern Menschen Verfassungen, Nationalstaaten, Rechte für Arbeiter und das Ende der Sklaverei.
+    Zugleich unterwerfen europäische Staaten große Teile Afrikas und Asiens. Die Betroffenen leisten Widerstand, verhandeln und passen sich an. Japan baut nach 1868 in kurzer Zeit einen Industriestaat auf.
+  grenze: Historiker sprechen oft vom „langen 19. Jahrhundert“, das von 1789 bis 1914 reicht.
+  quellen: [os2-10-1, os2-9-2, os2-7-4]
+- id: weltkriege
+  titel: Frühes 20. Jahrhundert
+  zeit: 1900 – 1945
+  kurz: Zwei Weltkriege, Revolutionen, Diktaturen und der Holocaust. Zugleich erkämpfen viele Menschen Wahlrecht und Selbstbestimmung.
+  text: |
+    Der Erste Weltkrieg zerstört vier Kaiserreiche. In Russland entsteht der erste kommunistische Staat. Die Weltwirtschaftskrise ab 1929 stürzt viele Länder in Not und stärkt radikale Bewegungen.
+    Das nationalsozialistische Deutschland beginnt 1939 den Krieg in Europa und ermordet etwa sechs Millionen Jüdinnen und Juden sowie Hunderttausende Sinti und Roma und Millionen weitere Menschen. In Ostasien führt Japan seit 1937 Krieg gegen China.
+  grenze: In Ostasien beginnt der große Krieg nicht 1939, sondern spätestens 1937. Für Kolonien war das Kriegsende 1945 oft der Anfang neuer Kämpfe.
+  quellen: [os2-11-3, os2-13-1, os2-13-2]
+- id: kalter-krieg
+  titel: Nachkriegszeit und Kalter Krieg
+  zeit: 1945 – 1991
+  kurz: Zwei Supermächte teilen die Welt in Lager. Gleichzeitig endet die Kolonialherrschaft in Asien und Afrika.
+  text: |
+    Die Vereinigten Staaten und die Sowjetunion stehen sich mit Atomwaffen gegenüber. In Europa bleibt der Krieg kalt, in Korea, Vietnam, Angola oder Afghanistan sterben Millionen Menschen.
+    Zwischen 1945 und 1975 werden Dutzende Kolonien unabhängig. Bürgerrechtsbewegungen, Frauenbewegungen und die europäische Einigung verändern Gesellschaften. Zwischen 1989 und 1991 brechen die kommunistischen Regierungen in Osteuropa und die Sowjetunion zusammen.
+  grenze: Aus Sicht vieler neuer Staaten war nicht der Ost-West-Konflikt das Hauptthema, sondern Unabhängigkeit und Entwicklung.
+  quellen: [os2-14-1, os2-14-3, os2-14-4]
+- id: gegenwart
+  titel: Gegenwart
+  zeit: seit 1991
+  kurz: Globalisierung, Internet, neue Kriege, Klimawandel und Pandemie. Diese Zeit ist noch nicht abgeschlossen, Urteile sind vorläufig.
+  text: |
+    Handel, Reisen und Datenverkehr verbinden die Welt enger als je zuvor. China wird zur Wirtschaftsmacht, die Europäische Union wächst nach Osten.
+    Völkermord in Ruanda, Kriege in Jugoslawien, Afghanistan, Irak, Syrien und der Ukraine zeigen, dass der Frieden brüchig bleibt. Klimawandel und Pandemie sind Probleme, die kein Staat allein lösen kann.
+  grenze: Zeitgeschichte hat wenig Abstand. Viele Akten sind noch gesperrt, manche Konflikte dauern an.
+  quellen: [os2-15-1, os2-15-2, os2-15-4]

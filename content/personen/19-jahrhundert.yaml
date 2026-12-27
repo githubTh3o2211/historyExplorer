@@ -1,0 +1,99 @@
+- id: napoleon
+  name: Napoleon Bonaparte
+  auch: [Napoléon I.]
+  leben: 15.8.1769 – 5.5.1821
+  herkunft: Ajaccio auf Korsika
+  rolle: General und Kaiser der Franzosen
+  regionen: [europa, nordafrika]
+  themen: [politik, krieg]
+  kurz: Napoleon beherrschte zeitweise fast ganz Kontinentaleuropa. Seine Gesetze überdauerten sein Reich.
+  biografie: Die Revolution machte seinen schnellen Aufstieg möglich. 1799 übernahm er durch einen Staatsstreich die Macht, 1804 wurde er Kaiser. Der Russlandfeldzug 1812 endete in einer Katastrophe. Nach Waterloo wurde er 1815 nach St. Helena verbannt.
+  entscheidungen:
+    - Einführung des Code civil
+    - Wiedereinführung der Sklaverei in den Kolonien 1802
+    - Kontinentalsperre gegen Großbritannien
+    - Angriff auf Russland
+  bedeutung: Er verbreitete Verwaltungs- und Rechtsreformen und weckte zugleich nationale Gegenbewegungen.
+  kontrovers: In seinen Kriegen starben mehrere Millionen Menschen. Ob er Reformer oder Gewaltherrscher war, wird in Frankreich bis heute diskutiert.
+  quellen: [os2-7-4, us-frankreich, db-napoleon]
+- id: bolivar
+  name: Simón Bolívar
+  auch: [El Libertador]
+  leben: 24.7.1783 – 17.12.1830
+  herkunft: Caracas
+  rolle: Anführer der Unabhängigkeitskriege
+  regionen: [suedamerika]
+  themen: [politik, krieg]
+  kurz: Bolívar führte die Gebiete der heutigen Staaten Venezuela, Kolumbien, Panama, Ecuador, Peru und Bolivien in die Unabhängigkeit.
+  biografie: Der Sohn reicher Plantagenbesitzer lernte in Europa die Ideen der Aufklärung kennen. Nach mehreren Niederlagen fand er Hilfe in Haiti. 1819 siegte er bei Boyacá. Sein Traum eines vereinten Südamerika scheiterte.
+  entscheidungen:
+    - Versprechen an Haiti, die Sklaverei abzuschaffen
+    - Überquerung der Anden 1819
+    - Regierung mit diktatorischen Vollmachten
+  bedeutung: Bolivien trägt seinen Namen, viele politische Richtungen berufen sich auf ihn.
+  kontrovers: Er erklärte 1813 den „Krieg bis zum Tod“ gegen Spanier und misstraute der Demokratie in den neuen Staaten.
+  quellen: [ebsco-bolivar, os2-8-3]
+- id: lincoln
+  name: Abraham Lincoln
+  leben: 12.2.1809 – 15.4.1865
+  herkunft: Kentucky
+  rolle: 16. Präsident der USA
+  regionen: [nordamerika]
+  themen: [politik, krieg, gesellschaft]
+  kurz: Lincoln führte die USA durch den Bürgerkrieg und setzte das Ende der Sklaverei durch.
+  biografie: Er wuchs in einer Blockhütte auf, brachte sich vieles selbst bei und wurde Anwalt. Seine Wahl 1860 nahmen Südstaaten zum Anlass für den Austritt. Am 14. April 1865 schoss ihn der Schauspieler John Wilkes Booth in einem Theater nieder.
+  entscheidungen:
+    - Emanzipationserklärung vom 1. Januar 1863
+    - Rede von Gettysburg
+    - Einsatz für den 13. Verfassungszusatz
+  bedeutung: Er gilt in den USA als einer der bedeutendsten Präsidenten.
+  kontrovers: Sein erstes Ziel war die Einheit des Landes. Er lehnte Sklaverei ab, hielt aber lange eine Auswanderung Schwarzer für denkbar. Unter seiner Regierung wurden 38 Dakota hingerichtet.
+  quellen: [whha-lincoln, na-emanzipation, mcpherson-buergerkrieg]
+- id: bismarck
+  name: Otto von Bismarck
+  leben: 1.4.1815 – 30.7.1898
+  herkunft: Schönhausen an der Elbe
+  rolle: Preußischer Ministerpräsident und Reichskanzler
+  regionen: [europa]
+  themen: [politik, krieg]
+  kurz: Bismarck gründete durch Kriege und Diplomatie das Deutsche Reich und lenkte es fast 20 Jahre.
+  biografie: Der preußische Gutsbesitzer wurde 1862 Ministerpräsident und regierte zeitweise ohne genehmigten Haushalt. Nach drei Kriegen entstand 1871 das Kaiserreich. 1890 entließ ihn Wilhelm II.
+  entscheidungen:
+    - Kürzung der Emser Depesche 1870
+    - Verbot sozialistischer Vereine 1878
+    - Einführung von Kranken-, Unfall- und Rentenversicherung ab 1883
+    - Bündnispolitik zur Isolierung Frankreichs
+  bedeutung: Seine Sozialversicherung wurde Vorbild in vielen Ländern.
+  kontrovers: Er wurde als Reichsgründer verehrt, bekämpfte aber Katholiken, Sozialdemokraten und Polen als Reichsfeinde. Ob er damit Demokratie verhinderte, wird diskutiert.
+  quellen: [lemo-bismarck, lemo-sozialgesetze, lemo-reichsgruendung]
+- id: marx
+  name: Karl Marx
+  leben: 5.5.1818 – 14.3.1883
+  herkunft: Trier
+  rolle: Philosoph und Ökonom
+  regionen: [europa]
+  themen: [wirtschaft, politik, gesellschaft]
+  kurz: Marx untersuchte den Kapitalismus und sah in Klassenkämpfen die treibende Kraft der Geschichte.
+  biografie: Als Journalist wurde er mehrfach ausgewiesen und lebte ab 1849 in London, oft in Armut und unterstützt von Friedrich Engels. 1867 erschien der erste Band von „Das Kapital“.
+  entscheidungen:
+    - Zusammenarbeit mit Engels
+    - Mitwirkung an der Ersten Internationale ab 1864
+  bedeutung: Seine Analyse beeinflusst Ökonomie, Soziologie und Geschichtsschreibung bis heute.
+  kontrovers: Viele Vorhersagen trafen nicht ein. Wie weit er für Diktaturen verantwortlich ist, die sich auf ihn beriefen, ist umstritten.
+  quellen: [sep-marx, lemo-marx, os2-10-5]
+- id: marie-curie
+  name: Marie Curie
+  auch: [Maria Skłodowska-Curie]
+  leben: 7.11.1867 – 4.7.1934
+  herkunft: Warschau
+  rolle: Physikerin und Chemikerin
+  regionen: [europa]
+  themen: [wissenschaft, gesellschaft]
+  kurz: Marie Curie erforschte die Radioaktivität und erhielt als bisher einzige Person Nobelpreise in zwei verschiedenen Naturwissenschaften.
+  biografie: Weil Frauen im russisch beherrschten Polen nicht studieren durften, ging sie nach Paris. Mit ihrem Mann Pierre entdeckte sie 1898 Polonium und Radium. Nach seinem Tod wurde sie die erste Professorin an der Sorbonne. Sie starb an einer Bluterkrankung, vermutlich als Folge der Strahlung.
+  entscheidungen:
+    - Verzicht auf ein Patent für die Gewinnung von Radium
+    - Aufbau mobiler Röntgenstationen im Ersten Weltkrieg
+  bedeutung: Ihre Arbeit öffnete den Weg zur Atomphysik und zur Strahlentherapie.
+  kontrovers: 1911 wurde ihr als Frau die Aufnahme in die französische Akademie verweigert, und die Presse griff sie wegen ihres Privatlebens an. Gefahren der Strahlung unterschätzte sie lange.
+  quellen: [nobel-curie]

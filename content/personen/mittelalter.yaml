@@ -1,0 +1,188 @@
+- id: wu-zetian
+  name: Wu Zetian
+  auch: [Wu Zhao]
+  leben: 624 – 16.12.705
+  herkunft: Familie eines hohen Beamten
+  rolle: Kaiserin von China
+  regionen: [ostasien]
+  themen: [politik, religion]
+  kurz: Wu Zetian war die einzige Frau, die China unter eigenem Kaisertitel regierte.
+  biografie: Sie kam als Konkubine an den Hof und wurde Gemahlin des Kaisers Gaozong. Nach seinem Schlaganfall führte sie die Geschäfte, ab 690 regierte sie als Kaiserin einer eigenen Dynastie Zhou. 705 wurde sie zur Abdankung gezwungen.
+  entscheidungen:
+    - Ausbau der Beamtenprüfungen
+    - Förderung des Buddhismus
+    - Netz von Spitzeln und Hinrichtung von Gegnern
+  bedeutung: Sie öffnete Ämter für Männer außerhalb des alten Hochadels.
+  kontrovers: Die Hofgeschichtsschreiber waren Männer, die weibliche Herrschaft ablehnten. Die Berichte über ihre Grausamkeit gelten daher als teils übertrieben.
+  reiche: [tang]
+  quellen: [gale-wu-zetian, lewis-tang, os1-12-2]
+- id: karl-der-grosse
+  name: Karl der Große
+  auch: [Charlemagne, Carolus Magnus]
+  leben: um 747 – 28.1.814
+  datierung: Als Geburtsjahr werden 742, 747 und 748 genannt.
+  herkunft: Fränkisches Königshaus der Karolinger
+  rolle: König der Franken und Kaiser
+  regionen: [europa]
+  themen: [politik, kultur, religion]
+  kurz: Karl vereinte große Teile West- und Mitteleuropas und wurde im Jahr 800 in Rom zum Kaiser gekrönt.
+  biografie: Ab 771 war er alleiniger König. Er eroberte das Langobardenreich und unterwarf in über 30 Jahren die Sachsen. Aachen machte er zu seiner wichtigsten Residenz.
+  entscheidungen:
+    - Zwang zur Taufe in Sachsen
+    - Einladung von Gelehrten wie Alkuin
+    - Königsboten zur Kontrolle der Grafen
+  bedeutung: Die unter ihm verbreitete Schrift ist die Grundlage unserer Kleinbuchstaben. Deutsche und Franzosen berufen sich auf ihn.
+  kontrovers: Die Reichsannalen berichten von 4500 hingerichteten Sachsen in Verden 782. Die Zahl wird bezweifelt, die Gewalt nicht.
+  quellen: [os1-13-1, fried-karl, db-karl]
+- id: ibn-sina
+  name: Ibn Sina
+  auch: [Avicenna]
+  leben: um 980 – 6.1037
+  herkunft: Umgebung von Buchara im heutigen Usbekistan
+  rolle: Arzt und Philosoph
+  regionen: [zentralasien, vorderasien]
+  themen: [wissenschaft, kultur]
+  kurz: Ibn Sina schrieb ein medizinisches Handbuch, das von Iran bis Italien jahrhundertelang benutzt wurde.
+  biografie: Schon als Jugendlicher behandelte er Kranke. In unruhigen Zeiten diente er verschiedenen Fürsten als Arzt und Minister und saß zeitweise im Gefängnis. Er starb in Hamadan.
+  entscheidungen:
+    - Ordnung des medizinischen Wissens in einem Gesamtwerk, dem „Kanon der Medizin“
+    - Verbindung griechischer Philosophie mit islamischem Glauben
+  bedeutung: Lateinische Übersetzungen machten ihn an europäischen Universitäten zur Autorität.
+  kontrovers: Der Theologe al-Ghazali warf ihm vor, Lehren zu vertreten, die dem Koran widersprechen.
+  quellen: [sep-ibnsina, os1-11-3, mactutor-avicenna]
+- id: murasaki
+  name: Murasaki Shikibu
+  leben: um 973 – um 1014
+  datierung: Ihr wirklicher Name und genaue Lebensdaten sind unbekannt. Manche setzen den Tod erst um 1025 an.
+  herkunft: Heian, heute Kyoto
+  rolle: Schriftstellerin und Hofdame
+  regionen: [ostasien]
+  themen: [kultur, gesellschaft]
+  kurz: Murasaki schrieb mit der „Geschichte vom Prinzen Genji“ ein Werk, das oft als erster psychologischer Roman gilt.
+  biografie: Sie stammte aus einer gebildeten Seitenlinie der Fujiwara und lernte Chinesisch, was für Mädchen ungewöhnlich war. Nach dem Tod ihres Mannes diente sie der Kaiserin Shōshi.
+  entscheidungen:
+    - Schreiben in japanischer Silbenschrift statt im angesehenen Chinesisch
+  bedeutung: Ihr Werk und ihr Tagebuch zeigen das Leben am Kaiserhof und prägen Japans Kunst bis heute.
+  kontrovers: Ob alle Kapitel von ihr stammen, wird diskutiert.
+  reiche: [japan]
+  quellen: [gale-murasaki, os1-12-3]
+- id: saladin
+  name: Saladin
+  auch: [Salah ad-Din Yusuf ibn Ayyub]
+  leben: um 1137 – 4.3.1193
+  herkunft: Tikrit im heutigen Irak, kurdische Familie
+  rolle: Sultan von Ägypten und Syrien
+  regionen: [vorderasien, nordafrika]
+  themen: [politik, krieg, religion]
+  kurz: Saladin vereinte Ägypten und Syrien, besiegte die Kreuzfahrer und nahm 1187 Jerusalem ein.
+  biografie: Er kam als Offizier nach Ägypten, beendete dort 1171 das Kalifat der Fatimiden und gründete die Dynastie der Ayyubiden. Nach dem Sieg bei Hattin kämpfte er im Dritten Kreuzzug gegen Richard Löwenherz und schloss 1192 einen Waffenstillstand.
+  entscheidungen:
+    - Freilassung vieler Einwohner Jerusalems gegen Lösegeld
+    - Zugang christlicher Pilger zur Stadt nach 1192
+  bedeutung: Schon mittelalterliche christliche Dichter lobten ihn als ritterlich. Im 20. Jahrhundert wurde er zum Symbol arabischer Einheit.
+  kontrovers: Er führte lange Krieg gegen muslimische Konkurrenten. Nach Hattin ließ er gefangene Templer und Johanniter hinrichten.
+  quellen: [universalis-saladin, os1-13-4, asbridge-kreuzzuege]
+- id: dschingis-khan
+  name: Dschingis Khan
+  auch: [Temüdschin, Činggis Khan]
+  leben: um 1162 – 8.1227
+  datierung: Das Geburtsjahr ist unsicher, genannt werden Jahre zwischen 1155 und 1167.
+  herkunft: Nordosten der heutigen Mongolei
+  rolle: Gründer des Mongolenreichs
+  regionen: [zentralasien, ostasien]
+  themen: [krieg, politik]
+  kurz: Temüdschin einte die Völker der mongolischen Steppe und begann Eroberungen, aus denen das größte zusammenhängende Landreich der Geschichte entstand.
+  biografie: Nach der Ermordung seines Vaters wuchs er in Armut auf. Durch Bündnisse und Kriege setzte er sich durch und wurde 1206 zum Großkhan ausgerufen. Er griff Nordchina an und zerstörte das Reich der Choresm-Schahs in Zentralasien.
+  entscheidungen:
+    - Neuordnung des Heeres in Einheiten von zehn bis zehntausend Mann ohne Rücksicht auf Stämme
+    - Beförderung nach Leistung
+    - Duldung verschiedener Religionen
+    - Vernichtung von Städten, die Widerstand leisteten
+  bedeutung: In der Mongolei wird er als Staatsgründer verehrt, in Iran und Zentralasien steht sein Name für Zerstörung.
+  kontrovers: Die Zahl der Opfer ist unbekannt. Chronisten nannten Millionen für einzelne Städte, was als übertrieben gilt.
+  quellen: [ebsco-dschingis-khan, gale-dschingis-khan, os1-14-2, morgan-mongolen]
+- id: marco-polo
+  name: Marco Polo
+  leben: 1254 – 8.1.1324
+  herkunft: Venedig
+  rolle: Kaufmann und Reisender
+  regionen: [europa, ostasien, zentralasien]
+  themen: [wirtschaft, kultur]
+  kurz: Marco Polo reiste mit Vater und Onkel an den Hof Kublai Khans und machte China in Europa bekannt.
+  biografie: 1271 brach er auf und blieb etwa 17 Jahre in China. 1295 kehrte er nach Venedig zurück. In genuesischer Gefangenschaft diktierte er seine Erinnerungen dem Schriftsteller Rustichello da Pisa.
+  entscheidungen:
+    - Dienst für den mongolischen Großkhan
+    - Veröffentlichung seiner Erlebnisse
+  bedeutung: Kolumbus besaß ein Exemplar seines Buches mit eigenen Anmerkungen.
+  kontrovers: Er erwähnt weder die Große Mauer noch Tee, weshalb manche seine Reise bezweifelten. Die meisten Fachleute halten sie wegen vieler zutreffender Einzelheiten für echt.
+  reiche: [mongolen]
+  quellen: [os1-14-3, morgan-mongolen, afe-polo]
+- id: mansa-musa
+  name: Mansa Musa
+  auch: [Musa I.]
+  leben: um 1280 – um 1337
+  herkunft: Mali
+  rolle: Herrscher von Mali
+  regionen: [subsahara, nordafrika]
+  themen: [politik, wirtschaft, religion]
+  kurz: Mansa Musa machte Mali durch seine prachtvolle Pilgerfahrt nach Mekka weithin bekannt.
+  biografie: Er regierte ab etwa 1312. Auf der Reise 1324 verteilte er in Kairo so viel Gold, dass laut dem Gelehrten al-Umari der Goldpreis dort jahrelang gedrückt blieb.
+  entscheidungen:
+    - Förderung von Moscheen und Schulen in Timbuktu
+    - Anwerbung von Gelehrten
+    - Einbindung der Handelsstädte Gao und Timbuktu
+  bedeutung: Auf dem Katalanischen Atlas von 1375 ist er mit einer Goldkugel abgebildet.
+  kontrovers: Angaben, er sei der reichste Mensch der Geschichte gewesen, lassen sich nicht berechnen. In seinem Gefolge reisten auch viele Versklavte.
+  quellen: [gale-mansa-musa, os1-15-3, gomez-westafrika]
+- id: zheng-he
+  name: Zheng He
+  auch: [Ma He, Cheng Ho]
+  leben: 1371 – um 1433
+  datierung: Das Todesjahr ist unsicher, genannt werden Jahre zwischen 1433 und 1436.
+  herkunft: Yunnan, muslimische Familie
+  rolle: Admiral der Ming-Dynastie
+  regionen: [ostasien, suedostasien, suedasien]
+  themen: [politik, wirtschaft]
+  kurz: Zheng He leitete sieben große Seereisen, die bis an die Küste Ostafrikas führten.
+  biografie: Als Junge geriet er in Gefangenschaft und wurde kastriert. Er stieg im Dienst des späteren Kaisers Yongle auf. Zwischen 1405 und 1433 führte er Flotten mit bis zu 27.000 Menschen.
+  entscheidungen:
+    - Ehrung verschiedener Religionen, etwa durch eine dreisprachige Inschrift in Sri Lanka
+    - Gewaltsames Eingreifen gegen Piraten und örtliche Herrscher
+  bedeutung: Die Fahrten zeigen, dass China technisch zur Seemacht fähig war. In Südostasien wird er teils bis heute verehrt.
+  kontrovers: Die überlieferte Größe der Schatzschiffe von über 120 Metern gilt vielen Fachleuten als unwahrscheinlich. Behauptungen, er habe Amerika erreicht, sind nicht belegt.
+  quellen: [gale-zheng-he, ebsco-zheng-he, os1-17-2, brook-ming]
+- id: pachacuti
+  name: Pachacuti
+  auch: [Pachakutiq Inka Yupanki]
+  leben: um 1391 – um 1471
+  datierung: Alle Daten beruhen auf Berichten, die erst nach der spanischen Eroberung aufgeschrieben wurden. Das Geburtsjahr ist nur geschätzt, der Tod wird auch um 1473 angesetzt.
+  herkunft: Cusco
+  rolle: Herrscher der Inka
+  regionen: [suedamerika]
+  themen: [politik, krieg]
+  kurz: Unter Pachacuti wurde aus dem kleinen Staat von Cusco ein Reich in den Anden.
+  biografie: Nach der Überlieferung verteidigte er Cusco gegen die Chanka, während sein Vater floh. Danach übernahm er die Herrschaft und ließ die Hauptstadt neu bauen.
+  entscheidungen:
+    - Neuordnung des Reiches in vier Teile
+    - Ausbau von Straßen, Speichern und Arbeitsdienst
+    - Bau von Machu Picchu, vermutlich als Landsitz
+  bedeutung: Sein Name bedeutet etwa „der die Welt umwendet“.
+  kontrovers: Die Inka führten keine Chroniken in Schrift. Knotenschnüre hielten vor allem Zahlen fest, deshalb sind viele Einzelheiten seines Lebens legendenhaft.
+  quellen: [gale-pachacuti, nova-inka, os1-8-3, altroy-inka]
+- id: mehmed-ii
+  name: Mehmed II.
+  auch: [Mehmed der Eroberer, Fatih]
+  leben: 30.3.1432 – 3.5.1481
+  herkunft: Edirne
+  rolle: Osmanischer Sultan
+  regionen: [vorderasien, europa]
+  themen: [politik, krieg, kultur]
+  kurz: Mit 21 Jahren eroberte Mehmed Konstantinopel und machte es zur Hauptstadt des Osmanischen Reiches.
+  biografie: Er bereitete die Belagerung mit einer Festung am Bosporus und riesigen Kanonen vor. Später unterwarf er Serbien, Bosnien und Teile Griechenlands. Er sprach mehrere Sprachen und ließ sich von Gentile Bellini malen.
+  entscheidungen:
+    - Neubesiedlung der Stadt mit Muslimen, Christen und Juden
+    - Umwandlung der Hagia Sophia in eine Moschee
+    - Gesetzgebung, die auch die Tötung von Prinzenbrüdern erlaubte
+  bedeutung: Er verstand sich als Nachfolger der römischen Kaiser und schuf den zentral geführten osmanischen Staat.
+  kontrovers: Er gilt als gebildeter Förderer der Künste und zugleich als harter Eroberer.
+  quellen: [gale-mehmed, os1-17-1, finkel-osmanen]

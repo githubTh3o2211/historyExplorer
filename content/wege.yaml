@@ -1,0 +1,307 @@
+- id: seidenstrasse
+  titel: Seidenstraßen
+  art: handel
+  zeit: um 120 v. Chr. – um 1450
+  regionen: [ostasien, zentralasien, vorderasien, europa]
+  kurz: Ein Netz von Karawanenwegen zwischen China und dem Mittelmeer.
+  text: Kaum jemand reiste die ganze Strecke. Waren wechselten in Oasenstädten den Besitzer. Mit Seide, Pferden, Glas und Papier wanderten auch Religionen, Techniken und Krankheiten. Den Namen prägte erst Ferdinand von Richthofen im 19. Jahrhundert.
+  linien:
+    - [luoyang, changan, dunhuang, [83.0, 41.7], kaschgar, samarkand, buchara, merw, ktesiphon, antiochia]
+    - [dunhuang, [80.0, 37.1], kaschgar, [73.1, 36.9], kabul, taxila]
+    - [antiochia, konstantinopel, venedig]
+  genauigkeit: Schematische Linien zwischen belegten Stationen. Die Wege änderten sich je nach Zeit und Sicherheit.
+  quellen: [os1-10-4, os1-12-2]
+- id: indischer-ozean
+  titel: Seehandel im Indischen Ozean
+  art: handel
+  zeit: um 100 v. Chr. – 1500
+  regionen: [suedasien, vorderasien, subsahara, suedostasien, ostasien]
+  kurz: Monsunwinde verbanden Ostafrika, Arabien, Indien, Südostasien und China.
+  text: Im Sommer weht der Wind nach Nordosten, im Winter zurück. Händler nutzten das für planbare Fahrten mit Gewürzen, Stoffen, Elfenbein, Porzellan und Versklavten. In den Häfen lebten Menschen vieler Sprachen und Religionen zusammen.
+  linien:
+    - [kilwa, [45.3, 2.0], [51.0, 12.0], hormus, kalikut]
+    - [[45.0, 12.8], kalikut, [80.2, 6.0], malakka, [109.0, 11.0], quanzhou]
+  genauigkeit: Typische Verbindungen, keine einzelnen Reisen.
+  quellen: [os1-12-1, os2-3-3]
+- id: trans-sahara
+  titel: Transsaharahandel
+  art: handel
+  zeit: um 700 – 1600
+  regionen: [nordafrika, subsahara]
+  kurz: Karawanen tauschten Salz und Waren aus dem Norden gegen Gold und Versklavte aus dem Süden.
+  text: Das Kamel machte die Durchquerung der Wüste in etwa zwei Monaten möglich. Der Handel ließ Reiche wie Ghana, Mali und Songhai wachsen und brachte den Islam in den Sahel. Millionen Menschen wurden im Lauf der Jahrhunderte durch die Sahara verschleppt.
+  linien:
+    - [koumbi-saleh, [-9.0, 17.0], [-4.3, 31.3], [-5.0, 34.0]]
+    - [timbuktu, [-4.0, 22.6], [-4.3, 31.3]]
+    - [gao, [5.5, 23.0], tunis]
+    - [gao, [8.0, 17.0], [14.4, 27.0], kairo]
+  genauigkeit: Hauptrouten über belegte Orte wie Sidschilmasa und Taghaza. Der Verlauf dazwischen ist vereinfacht.
+  quellen: [os1-9-4, os1-15-3, os2-3-4]
+- id: ausbreitung-buddhismus
+  titel: Ausbreitung des Buddhismus
+  art: religion
+  zeit: um 250 v. Chr. – 600
+  regionen: [suedasien, zentralasien, ostasien, suedostasien]
+  kurz: Mönche und Händler brachten die Lehre Buddhas nach Sri Lanka, Zentralasien, China, Korea und Japan.
+  text: Ashoka förderte Gesandtschaften. Im 1. Jahrhundert ist der Buddhismus in China belegt, im 6. Jahrhundert erreichte er Japan. Unterwegs veränderten sich Bilder und Lehren und passten sich an.
+  linien:
+    - [bodhgaya, pataliputra, taxila, kabul, kaschgar, dunhuang, changan, luoyang, [126.7, 37.5], nara]
+    - [bodhgaya, [85.9, 19.8], [80.4, 8.3]]
+    - [[80.4, 8.3], [95.0, 17.0], angkor]
+    - [[80.4, 8.3], malakka, borobudur]
+  genauigkeit: Vereinfachte Richtungen, keine genauen Reisewege.
+  quellen: [os1-5-4, os1-12-1, thapar-indien]
+- id: ausbreitung-christentum
+  titel: Frühe Ausbreitung des Christentums
+  art: religion
+  zeit: um 30 – 600
+  regionen: [vorderasien, europa, nordafrika, subsahara, suedasien]
+  kurz: Aus einer jüdischen Gruppe in Jerusalem wurde eine Religion zwischen Irland, Äthiopien und Indien.
+  text: Städte mit jüdischen Gemeinden waren erste Stationen. Im Osten entstanden früh Kirchen in Persien, Armenien, Äthiopien und an der Küste Indiens. Christentum war also nie nur europäisch.
+  linien:
+    - [jerusalem, antiochia, [27.3, 37.9], athen, rom]
+    - [rom, [4.8, 45.8], [1.1, 51.3], [-6.6, 54.3]]
+    - [jerusalem, alexandria, karthago]
+    - [alexandria, aksum]
+    - [antiochia, ktesiphon, [76.2, 10.2]]
+  genauigkeit: Richtungen der Ausbreitung. Für Indien ist der frühe Zeitpunkt unsicher.
+  quellen: [os1-7-4, os1-10-3, brown-christentum]
+- id: ausbreitung-islam
+  titel: Frühe Ausbreitung des Islam
+  art: religion
+  zeit: 622 – 750
+  regionen: [vorderasien, nordafrika, europa, zentralasien]
+  kurz: In rund hundert Jahren entstand ein islamisches Herrschaftsgebiet von Spanien bis an den Indus.
+  text: Die Linien zeigen Eroberungszüge. Die Bekehrung der Bevölkerung dauerte viel länger, oft mehrere Jahrhunderte. In Südostasien und Westafrika verbreitete sich der Islam später vor allem durch Handel und Gelehrte.
+  linien:
+    - [mekka, medina, damaskus, jerusalem, kairo, tunis, algier, cordoba]
+    - [medina, bagdad, isfahan, merw, samarkand]
+    - [isfahan, [62.0, 27.0], [68.4, 24.7]]
+  genauigkeit: Hauptrichtungen. Bagdad wurde erst 762 gegründet und dient hier als Orientierung.
+  quellen: [os1-11-2, kennedy-eroberungen]
+- id: zug-alexanders
+  titel: Zug Alexanders des Großen
+  art: feldzug
+  zeit: 334–323 v. Chr.
+  regionen: [vorderasien, zentralasien, suedasien, nordafrika]
+  kurz: Von Makedonien bis zum Indus und zurück nach Babylon.
+  text: Das Heer legte über 20.000 Kilometer zurück. Der Rückweg durch die Wüste Gedrosien kostete viele das Leben.
+  linien:
+    - [pella, [26.2, 40.2], [28.0, 37.6], [36.2, 36.8], [35.2, 33.3], alexandria, [25.5, 29.2], gaugamela, babylon, persepolis, [48.5, 34.8], [62.2, 34.3], kabul, [66.9, 36.8], samarkand, taxila, [73.6, 32.7], [68.0, 25.4], [60.0, 26.5], persepolis, babylon]
+  genauigkeit: Belegte Stationen, dazwischen gerade Linien.
+  quellen: [livius-alexander, os1-6-3]
+- id: hannibals-zug
+  titel: Hannibals Marsch nach Italien
+  art: feldzug
+  zeit: 218–216 v. Chr.
+  regionen: [europa]
+  kurz: Von Spanien über Pyrenäen, Rhone und Alpen bis nach Cannae.
+  text: Der Marsch mit Soldaten, Pferden und 37 Elefanten sollte Rom überraschen. Viele Soldaten und fast alle Elefanten überlebten den ersten Winter nicht.
+  linien:
+    - [[-1.0, 37.6], [2.8, 42.4], [4.7, 44.1], [7.0, 45.0], [9.6, 45.0], [12.1, 43.1], [16.15, 41.3]]
+  genauigkeit: Welcher Alpenpass benutzt wurde, ist umstritten. Die Linie zeigt nur eine Möglichkeit.
+  quellen: [livius-hannibal]
+- id: erster-kreuzzug
+  titel: Erster Kreuzzug
+  art: feldzug
+  zeit: 1096–1099
+  regionen: [europa, vorderasien]
+  kurz: Mehrere Heere zogen über Konstantinopel nach Jerusalem.
+  text: Schon zu Beginn ermordeten Kreuzfahrer Juden in Städten am Rhein. 1099 töteten sie nach der Eroberung Jerusalems einen großen Teil der muslimischen und jüdischen Bewohner.
+  linien:
+    - [clermont, [7.7, 45.1], [15.4, 44.1], [20.8, 41.6], konstantinopel, [29.7, 40.4], [32.5, 37.9], antiochia, [35.8, 34.4], jerusalem]
+    - [mainz, [16.4, 48.2], [20.5, 44.8], konstantinopel]
+  genauigkeit: Vereinfachte Wege zweier Heere.
+  quellen: [os1-13-4, asbridge-kreuzzuege]
+- id: bantu-wanderung
+  titel: Ausbreitung der Bantusprachen
+  art: migration
+  zeit: um 1000 v. Chr. – 500
+  regionen: [subsahara]
+  kurz: Bäuerliche Gruppen verbreiteten Sprachen, Ackerbau und später Eisenverarbeitung über das südliche Afrika.
+  text: Die Ausbreitung begann vermutlich schon früher im Grenzgebiet von Nigeria und Kamerun. Sie verlief über viele Generationen und in Austausch mit Jägern und Sammlern sowie Viehhirten. Heute sprechen Hunderte Millionen Menschen Bantusprachen.
+  linien:
+    - [[10.5, 6.5], [11.5, 0.0], [15.3, -4.3], [18.0, -12.0], [25.0, -18.0], [29.0, -25.0]]
+    - [[10.5, 6.5], [20.0, 3.0], [31.0, -1.0], [36.0, -6.0], [34.0, -16.0], [31.5, -27.0]]
+  genauigkeit: Aus Sprachvergleich, Funden und Genetik erschlossen. Wege und Zeiten sind unsicher.
+  quellen: [os1-9-2]
+- id: polynesier
+  titel: Besiedlung Polynesiens
+  art: migration
+  zeit: um 900 v. Chr. – um 1300
+  regionen: [ozeanien]
+  kurz: Seefahrer besiedelten über weite Strecken offenen Meeres fast jede bewohnbare Insel des Pazifiks.
+  text: Um 900 v. Chr. waren Tonga und Samoa erreicht. Nach einer langen Pause folgten ab etwa 1000 in kurzer Zeit die Gesellschaftsinseln, Hawaiʻi, Rapa Nui und um 1300 Aotearoa.
+  linien:
+    - [tonga, [-149.5, -17.6], hawaii]
+    - [[-149.5, -17.6], [-139.0, -9.5], rapa-nui]
+    - [[-149.5, -17.6], [-159.8, -21.2], aotearoa]
+  genauigkeit: Reihenfolge nach Funden und Radiokarbondaten, der genaue Kurs ist unbekannt.
+  quellen: [os1-8-1]
+- id: pest-weg
+  titel: Weg des Schwarzen Todes
+  art: migration
+  zeit: 1338–1353
+  regionen: [zentralasien, vorderasien, europa, nordafrika]
+  kurz: Die Pest kam über Handelswege aus Asien nach Europa, Vorderasien und Nordafrika.
+  text: Alte DNA aus Gräbern im heutigen Kirgisistan von 1338 und 1339 deutet auf einen Ursprung in Zentralasien. 1347 erreichten Schiffe vom Schwarzen Meer aus Konstantinopel und Messina.
+  linien:
+    - [[76.0, 42.6], [59.0, 42.3], [47.0, 47.0], [35.4, 45.0], konstantinopel, [15.55, 38.2], genua, [5.4, 43.3], paris, london, [5.3, 60.4]]
+    - [konstantinopel, alexandria, kairo, damaskus, aleppo]
+    - [venedig, wien, prag]
+  genauigkeit: Reihenfolge aus Stadtchroniken, die Verbindungen sind vereinfacht. Der Weg nach Osten ist umstritten.
+  quellen: [os1-16-3, benedictow-pest]
+- id: marco-polo-weg
+  titel: Reise Marco Polos
+  art: entdeckung
+  zeit: 1271–1295
+  regionen: [europa, vorderasien, zentralasien, ostasien, suedasien]
+  kurz: Zu Land nach China und zur See zurück.
+  text: Die Polos nutzten die Sicherheit unter mongolischer Herrschaft. Auf dem Rückweg begleiteten sie eine Prinzessin nach Iran.
+  linien:
+    - [venedig, [35.0, 32.9], [44.0, 39.0], [46.3, 38.1], hormus, [66.9, 36.8], kaschgar, dunhuang, [116.2, 42.4], peking]
+    - [peking, hangzhou, quanzhou, [109.0, 11.0], malakka, [80.2, 6.0], kalikut, hormus, [39.7, 41.0], konstantinopel, venedig]
+  genauigkeit: Nach den Angaben im Buch. Einzelne Stationen sind umstritten.
+  quellen: [os1-14-3, morgan-mongolen]
+- id: zheng-he-fahrten
+  titel: Fahrten Zheng Hes
+  art: entdeckung
+  zeit: 1405–1433
+  regionen: [ostasien, suedostasien, suedasien, vorderasien, subsahara]
+  kurz: Sieben Expeditionen von Nanjing bis an die Küste Ostafrikas.
+  text: Die Flotte folgte bekannten Handelswegen. Neu waren Größe und staatlicher Auftrag.
+  linien:
+    - [nanjing, quanzhou, [109.2, 13.8], batavia, malakka, [80.2, 6.0], kalikut, hormus]
+    - [kalikut, [45.0, 12.8], [45.3, 2.0], [40.1, -3.2]]
+  genauigkeit: Zusammenfassung mehrerer Reisen.
+  quellen: [os1-17-2, brook-ming]
+- id: kolumbus-fahrt
+  titel: Erste Fahrt des Kolumbus
+  art: entdeckung
+  zeit: 1492–1493
+  regionen: [europa, mittelamerika]
+  kurz: Von Palos über die Kanaren in die Karibik.
+  text: Die Überfahrt ab den Kanarischen Inseln dauerte gut fünf Wochen. Eine der drei Schiffe, die Santa María, ging vor Hispaniola verloren.
+  linien:
+    - [[-6.9, 37.2], [-17.1, 28.1], guanahani, [-75.7, 20.9], [-72.2, 19.8]]
+    - [[-72.2, 19.8], [-28.0, 38.5], lissabon, [-6.9, 37.2]]
+  genauigkeit: Welche Insel Guanahani war, ist nicht sicher.
+  quellen: [fordham-kolumbus, os2-5-2]
+- id: vasco-da-gama-weg
+  titel: Seeweg nach Indien
+  art: entdeckung
+  zeit: 1497–1499
+  regionen: [europa, subsahara, suedasien]
+  kurz: Vasco da Gama umrundete Afrika und erreichte Kalikut.
+  text: Von Malindi aus führte ein ortskundiger Lotse die Portugiesen über den Indischen Ozean.
+  linien:
+    - [lissabon, [-23.5, 15.1], [-20.0, -10.0], [18.0, -32.8], [18.5, -35.2], [40.7, -15.0], [40.1, -3.2], kalikut]
+  genauigkeit: Vereinfachter Kurs.
+  quellen: [os2-5-2, os2-3-3]
+- id: magellan
+  titel: Erste Weltumsegelung
+  art: entdeckung
+  zeit: 1519–1522
+  regionen: [europa, suedamerika, ozeanien, suedostasien]
+  kurz: Ferdinand Magellan brach mit fünf Schiffen auf, nur eines kehrte unter Juan Sebastián Elcano zurück.
+  text: Magellan starb 1521 auf den Philippinen im Kampf. Von etwa 240 Männern kamen auf der Victoria 18 zurück. Vermutlich hatte Magellans versklavter Begleiter Enrique als Erster fast die ganze Erde umrundet.
+  linien:
+    - [sevilla, [-16.5, 28.3], rio, [-67.7, -49.3], [-70.9, -53.5], [-150.0, -15.0], [-180.0, 5.0]]
+    - [[180.0, 5.0], [144.8, 13.4], [124.0, 10.3], [127.4, 0.8], [124.0, -9.0], [60.0, -38.0], [18.5, -35.5], [-23.5, 15.1], sevilla]
+  genauigkeit: Vereinfachter Kurs nach dem Bericht Antonio Pigafettas.
+  quellen: [os2-5-2, os2-5-3]
+- id: sklavenrouten
+  titel: Atlantischer Sklavenhandel
+  art: verschleppung
+  zeit: 1520–1867
+  regionen: [subsahara, mittelamerika, suedamerika, nordamerika, europa]
+  kurz: Etwa 12,5 Millionen Menschen wurden aus Afrika verschleppt, rund 10,7 Millionen überlebten die Überfahrt.
+  text: Fast die Hälfte kam nach Brasilien, die meisten anderen in die Karibik. In das Gebiet der heutigen USA gelangten auf direktem Weg etwa 390.000. Schiffe aus Europa brachten Waren nach Afrika und kehrten mit Zucker, Tabak und Baumwolle zurück.
+  linien:
+    - [elmina, [-35.0, 5.0], cap-francais]
+    - [goree, [-45.0, 18.0], jamestown]
+    - [[13.2, -8.8], [-10.0, -12.0], salvador]
+    - [[13.2, -8.8], rio]
+    - [[2.1, 6.3], [-20.0, 2.0], salvador]
+  genauigkeit: Hauptrichtungen. Die Zahlen stammen aus der Auswertung von rund 36.000 dokumentierten Fahrten und werden laufend verbessert.
+  quellen: [os2-5-4, patterson-sklaverei]
+- id: manila-galeonen
+  titel: Manila-Galeonen
+  art: handel
+  zeit: 1565–1815
+  regionen: [suedostasien, mittelamerika, ozeanien]
+  kurz: Spanische Schiffe tauschten amerikanisches Silber gegen chinesische Seide und Porzellan.
+  text: Mit dieser Verbindung umspannte der Handel erstmals dauerhaft die ganze Erde.
+  linien:
+    - [[-99.9, 16.8], [-140.0, 13.0], [-180.0, 13.0]]
+    - [[180.0, 13.0], [144.8, 13.4], manila, quanzhou]
+    - [manila, [145.0, 32.0], [180.0, 38.0]]
+    - [[-180.0, 38.0], [-140.0, 40.0], [-122.0, 36.0], [-99.9, 16.8]]
+  genauigkeit: Typischer Kurs hin und zurück.
+  quellen: [os2-6-2]
+- id: roemische-strassen
+  titel: Römische Fernstraßen
+  art: infrastruktur
+  zeit: 312 v. Chr. – 476
+  regionen: [europa, vorderasien, nordafrika]
+  kurz: Gepflasterte Straßen verbanden Rom mit den Provinzen.
+  text: 312 v. Chr. begann der Bau der Via Appia. Um 200 umfasste das Netz mehr als 80.000 Kilometer Hauptstraßen. Es diente zuerst dem Heer, dann auch Handel und Nachrichten.
+  linien:
+    - [rom, [17.9, 40.6]]
+    - [[19.45, 41.3], [22.9, 40.6], konstantinopel]
+    - [rom, mailand, [4.8, 45.8], paris]
+    - [[4.8, 45.8], [3.0, 43.2], [-0.3, 39.5], sevilla]
+    - [konstantinopel, antiochia, jerusalem, alexandria]
+    - [mailand, augsburg, mainz]
+  genauigkeit: Auswahl wichtiger Verbindungen, stark vereinfacht.
+  quellen: [os1-7-3]
+- id: inka-strassen
+  titel: Straßennetz der Inka
+  art: infrastruktur
+  zeit: um 1440 – 1533
+  regionen: [suedamerika]
+  kurz: Rund 30.000 bis 40.000 Kilometer Wege, Treppen und Hängebrücken in den Anden.
+  text: Läuferstafetten beförderten Nachrichten etwa 240 Kilometer am Tag. Speicher versorgten Heer und Beamte.
+  linien:
+    - [quito, cajamarca, [-75.2, -12.1], cusco, tiwanaku, [-65.0, -24.0], [-70.6, -33.4]]
+    - [cajamarca, lima, [-71.0, -17.0], [-70.3, -27.4]]
+  genauigkeit: Zwei Hauptachsen, vereinfacht.
+  quellen: [os1-8-3, altroy-inka]
+- id: transsib
+  titel: Transsibirische Eisenbahn
+  art: infrastruktur
+  zeit: 1891–1916
+  regionen: [europa, zentralasien, ostasien]
+  kurz: Über 9000 Kilometer Schienen von Moskau bis zum Pazifik.
+  text: Die Bahn erschloss Sibirien für Siedler und Militär. Der Bau in Richtung Mandschurei verschärfte den Gegensatz zu Japan.
+  linien:
+    - [moskau, [56.2, 58.0], [73.4, 55.0], [104.3, 52.3], [113.5, 52.0], [135.1, 48.5], [131.9, 43.1]]
+  genauigkeit: Vereinfachter Verlauf der heutigen Hauptstrecke.
+  quellen: [os2-9-1, os2-11-1]
+- id: auswanderung-amerika
+  titel: Auswanderung aus Europa nach Amerika
+  art: migration
+  zeit: 1820–1914
+  regionen: [europa, nordamerika, suedamerika]
+  kurz: Über 50 Millionen Menschen verließen Europa, die meisten gingen in die USA.
+  text: Hunger, Verfolgung und Hoffnung auf Land oder Arbeit trieben sie an. Dampfschiffe verkürzten die Überfahrt auf ein bis zwei Wochen. Für indigene Völker bedeutete die Einwanderung den Verlust weiteren Landes.
+  linien:
+    - [[8.6, 53.5], [-3.0, 50.0], [-40.0, 45.0], new-york]
+    - [[-8.3, 51.85], [-40.0, 46.0], boston]
+    - [genua, [-6.0, 35.9], [-25.0, 5.0], rio, [-58.4, -34.6]]
+  genauigkeit: Wichtige Verbindungen ab Bremerhaven, Queenstown und Genua.
+  quellen: [os2-10-4, osterhammel-verwandlung]
+- id: teilung-indiens-flucht
+  titel: Flucht und Vertreibung bei der Teilung Indiens
+  art: migration
+  zeit: 1947–1948
+  regionen: [suedasien]
+  kurz: Zwölf bis fünfzehn Millionen Menschen wechselten in wenigen Monaten die neue Grenze.
+  text: Hindus und Sikhs flohen aus Pakistan, Muslime aus Indien. Züge voller Flüchtlinge wurden überfallen.
+  linien:
+    - [[74.3, 31.5], [74.9, 31.6], delhi]
+    - [delhi, [74.3, 31.5]]
+    - [[90.4, 23.8], kalkutta]
+    - [kalkutta, [90.4, 23.8]]
+  genauigkeit: Richtungen der Hauptströme.
+  quellen: [os2-14-4, us-dekolonisierung]

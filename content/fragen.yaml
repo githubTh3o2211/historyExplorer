@@ -1,0 +1,674 @@
+- id: antike-01
+  art: wahl
+  grad: 1
+  epoche: antike
+  frage: 'Welcher Staat eroberte 539 v. Chr. Babylon?'
+  link: 'ereignis:kyros-erobert-babylon'
+  antworten:
+    - { t: 'Das Perserreich unter Kyros II.', richtig: true, weil: 'Kyros zog kampflos oder fast kampflos in die Stadt ein.' }
+    - { t: 'Das Römische Reich', weil: 'Rom war damals noch ein kleiner Stadtstaat in Italien.' }
+    - { t: 'Das Reich Alexanders', weil: 'Alexander kam erst über 200 Jahre später nach Babylon.' }
+    - { t: 'Ägypten unter Kleopatra', weil: 'Kleopatra lebte rund 500 Jahre später.' }
+- id: antike-02
+  art: wahl
+  grad: 1
+  epoche: antike
+  frage: 'Was bedeutete Demokratie im antiken Athen?'
+  link: 'ereignis:kleisthenes'
+  antworten:
+    - { t: 'Erwachsene männliche Bürger stimmten selbst über Gesetze ab.', richtig: true, weil: 'Die Volksversammlung entschied direkt, ohne gewählte Abgeordnete.' }
+    - { t: 'Alle Bewohner wählten ein Parlament.', weil: 'Frauen, Sklaven und Zugezogene durften nicht abstimmen, und ein Parlament gab es nicht.' }
+    - { t: 'Ein gewählter König regierte auf Lebenszeit.', weil: 'Könige hatte Athen zu dieser Zeit nicht mehr.' }
+- id: antike-03
+  art: person
+  grad: 1
+  epoche: antike
+  frage: 'Wer ließ nach einem blutigen Krieg Botschaften der Reue in Felsen schlagen?'
+  link: 'person:ashoka'
+  antworten:
+    - { t: 'Ashoka', richtig: true, weil: 'Nach der Eroberung von Kalinga bekannte er öffentlich Reue.' }
+    - { t: 'Qin Shihuangdi', weil: 'Er ließ Inschriften zu seinem Ruhm setzen, nicht aus Reue.' }
+    - { t: 'Hannibal', weil: 'Von ihm sind keine solchen Inschriften bekannt.' }
+    - { t: 'Dareios I.', weil: 'Seine Inschrift von Behistun rechtfertigt seine Herrschaft.' }
+- id: antike-04
+  art: wahl
+  grad: 2
+  epoche: antike
+  frage: 'Was führte der Erste Kaiser von China ein?'
+  link: 'ereignis:einigung-chinas'
+  antworten:
+    - { t: 'Einheitliche Schrift, Maße und Münzen', richtig: true, weil: 'Das erleichterte Verwaltung und Handel im geeinten Reich.' }
+    - { t: 'Den Buddhismus als Staatsreligion', weil: 'Der Buddhismus erreichte China erst im 1. Jahrhundert n. Chr.' }
+    - { t: 'Papiergeld', weil: 'Papiergeld kam erst unter den Song auf.' }
+- id: antike-05
+  art: ursache
+  grad: 2
+  epoche: antike
+  frage: 'Warum konnten sich die Verschwörer gegen Caesar nicht durchsetzen?'
+  link: 'ereignis:ermordung-caesars'
+  antworten:
+    - { t: 'Sie hatten keinen Plan, wie die Republik danach regiert werden sollte, und Heer und Volk standen Caesars Erben nahe.', richtig: true, weil: 'Es folgten neue Bürgerkriege, die mit der Alleinherrschaft des Augustus endeten.' }
+    - { t: 'Caesar überlebte das Attentat.', weil: 'Er starb an den Iden des März 44 v. Chr.' }
+    - { t: 'Karthago griff Rom an.', weil: 'Karthago war schon 146 v. Chr. zerstört worden.' }
+- id: antike-06
+  art: vergleich
+  grad: 2
+  epoche: antike
+  frage: 'Was hatten das Römische Reich und Han-China gemeinsam?'
+  link: 'vergleich:rom-han'
+  antworten:
+    - { t: 'Beide verwalteten Dutzende Millionen Menschen und kämpften mit Völkern jenseits ihrer Grenzen.', richtig: true, weil: 'Größe, lange Grenzen und innere Machtkämpfe waren ähnlich.' }
+    - { t: 'Beide standen in direktem diplomatischem Austausch.', weil: 'Man wusste nur über Zwischenhändler voneinander.' }
+    - { t: 'Beide wurden 476 aufgelöst.', weil: '476 endete nur das Westkaisertum, die Han endeten schon 220.' }
+- id: antike-07
+  art: quelle
+  grad: 2
+  epoche: antike
+  frage: 'Augustus schreibt, er habe das Gemeinwesen dem Senat und dem Volk zurückgegeben. Was ist beim Umgang mit dieser Quelle am wichtigsten?'
+  link: 'dokument:res-gestae'
+  antworten:
+    - { t: 'Der Text ist Selbstdarstellung und muss mit anderen Quellen verglichen werden.', richtig: true, weil: 'Augustus behielt entscheidende Befugnisse und das Heer.' }
+    - { t: 'Der Text ist wertlos, weil er nicht neutral ist.', weil: 'Auch parteiische Quellen sind wertvoll, etwa um Absichten zu erkennen.' }
+    - { t: 'Der Text ist wahr, weil er in Stein gemeißelt wurde.', weil: 'Material sagt nichts über Wahrheit aus.' }
+- id: antike-08
+  art: ursache
+  grad: 3
+  epoche: antike
+  frage: 'Welche Erklärung für das Ende des Weströmischen Reiches entspricht am ehesten dem Forschungsstand?'
+  link: 'zusammenhang:ende-roms'
+  antworten:
+    - { t: 'Bürgerkriege, Verlust von Steuern und Druck an den Grenzen verstärkten einander.', richtig: true, weil: 'Heute wird ein Zusammenspiel vieler Ursachen angenommen.' }
+    - { t: 'Allein die Dekadenz der Römer', weil: 'Dieses moralische Urteil ist alt, erklärt aber wenig.' }
+    - { t: 'Ein einziger Angriff im Jahr 476', weil: '476 wurde nur der letzte Westkaiser abgesetzt.' }
+- id: antike-09
+  art: wahl
+  grad: 3
+  epoche: antike
+  frage: 'Warum halten Fachleute die Bezeichnung „erste Menschenrechtserklärung“ für den Kyros-Zylinder für falsch?'
+  link: 'person:kyros'
+  antworten:
+    - { t: 'Er folgt der Tradition babylonischer Königsinschriften und nennt keine allgemeinen Rechte.', richtig: true, weil: 'Kyros stellt sich als vom Gott Marduk erwählter Herrscher dar.' }
+    - { t: 'Er ist eine moderne Fälschung.', weil: 'Der Zylinder ist echt, gefälscht sind nur manche verbreiteten Übersetzungen.' }
+    - { t: 'Er wurde von Alexander verfasst.', weil: 'Er entstand rund 200 Jahre vor Alexander.' }
+- id: fruehmittelalter-01
+  art: wahl
+  grad: 1
+  epoche: fruehmittelalter
+  frage: 'Was bezeichnet die Hidschra im Jahr 622?'
+  link: 'ereignis:hidschra'
+  antworten:
+    - { t: 'Den Auszug Mohammeds von Mekka nach Yathrib, dem späteren Medina', richtig: true, weil: 'Mit diesem Jahr beginnt der islamische Kalender.' }
+    - { t: 'Die Eroberung Konstantinopels', weil: 'Sie gelang erst 1453 den Osmanen.' }
+    - { t: 'Die Pilgerfahrt nach Mekka', weil: 'Diese heißt Haddsch.' }
+- id: fruehmittelalter-02
+  art: wahl
+  grad: 1
+  epoche: fruehmittelalter
+  frage: 'Was geschah am Weihnachtstag des Jahres 800 in Rom?'
+  link: 'ereignis:kaiserkroenung-karls'
+  antworten:
+    - { t: 'Papst Leo III. krönte Karl den Großen zum Kaiser.', richtig: true, weil: 'Damit gab es im Westen erstmals seit 476 wieder einen Kaiser.' }
+    - { t: 'Karl der Große wurde getauft.', weil: 'Er war bereits Christ.' }
+    - { t: 'Das Frankenreich wurde geteilt.', weil: 'Die Teilung folgte 843 in Verdun.' }
+- id: fruehmittelalter-03
+  art: person
+  grad: 2
+  epoche: fruehmittelalter
+  frage: 'Wer war die einzige Frau, die China mit eigenem Kaisertitel regierte?'
+  link: 'person:wu-zetian'
+  antworten:
+    - { t: 'Wu Zetian', richtig: true, weil: 'Sie regierte ab 690 als Kaiserin einer eigenen Dynastie.' }
+    - { t: 'Cixi', weil: 'Sie lenkte die Politik im 19. Jahrhundert, war aber Regentin.' }
+    - { t: 'Murasaki Shikibu', weil: 'Sie war Schriftstellerin am japanischen Hof.' }
+- id: fruehmittelalter-04
+  art: ursache
+  grad: 2
+  epoche: fruehmittelalter
+  frage: 'Was erleichterte die schnellen islamischen Eroberungen im 7. Jahrhundert?'
+  link: 'ereignis:islamische-eroberungen'
+  antworten:
+    - { t: 'Byzanz und Persien waren nach einem langen Krieg gegeneinander erschöpft.', richtig: true, weil: 'Der Krieg hatte erst 628 geendet.' }
+    - { t: 'Die Araber besaßen als Einzige Feuerwaffen.', weil: 'Feuerwaffen gab es dort noch nicht.' }
+    - { t: 'Europa schickte Verbündete.', weil: 'Dafür gibt es keinen Beleg.' }
+- id: fruehmittelalter-05
+  art: ursache
+  grad: 1
+  epoche: fruehmittelalter
+  frage: 'Warum wurde das 762 gegründete Bagdad so bedeutend?'
+  link: 'ereignis:gruendung-bagdads'
+  antworten:
+    - { t: 'Als Hauptstadt der Abbasiden wurde es ein Zentrum von Handel und Wissenschaft.', richtig: true, weil: 'Gelehrte übersetzten dort griechische, persische und indische Werke ins Arabische.' }
+    - { t: 'Dort wurde der Islam begründet.', weil: 'Der Islam entstand in Mekka und Medina.' }
+    - { t: 'Es war die Hauptstadt des Byzantinischen Reiches.', weil: 'Das war Konstantinopel.' }
+- id: fruehmittelalter-06
+  art: wahl
+  grad: 1
+  epoche: fruehmittelalter
+  frage: 'Welches Ereignis gilt oft als Beginn der Wikingerzeit?'
+  link: 'ereignis:lindisfarne'
+  antworten:
+    - { t: 'Der Überfall auf das Kloster Lindisfarne 793', richtig: true, weil: 'Die Insel liegt vor der Küste Nordostenglands.' }
+    - { t: 'Die Kaiserkrönung Karls des Großen 800', weil: 'Sie fand in Rom statt und hatte mit den Wikingern nichts zu tun.' }
+    - { t: 'Die Taufe der Kiewer Rus 988', weil: 'Sie geschah erst fast 200 Jahre nach Lindisfarne.' }
+- id: fruehmittelalter-07
+  art: wahl
+  grad: 1
+  epoche: fruehmittelalter
+  frage: 'Was geschah im 9. Jahrhundert mit den Maya?'
+  link: 'ereignis:ende-maya-klassik'
+  antworten:
+    - { t: 'Viele Städte im südlichen Tiefland wurden verlassen.', richtig: true, weil: 'Im Norden blühten andere Städte auf. Maya-Sprachen werden bis heute gesprochen.' }
+    - { t: 'Das ganze Volk verschwand.', weil: 'Die Maya leben bis heute in Mexiko und Guatemala.' }
+    - { t: 'Spanische Eroberer zerstörten die Städte.', weil: 'Spanier kamen erst im 16. Jahrhundert.' }
+- id: fruehmittelalter-08
+  art: vergleich
+  grad: 2
+  epoche: fruehmittelalter
+  frage: 'Woran orientierte sich der japanische Hof, als er 710 Nara zur Hauptstadt machte?'
+  link: 'ereignis:nara-zeit'
+  antworten:
+    - { t: 'Am China der Tang und seiner Hauptstadt Chang’an', richtig: true, weil: 'Japan übernahm auch Schrift, Gesetze und Buddhismus aus China.' }
+    - { t: 'Am antiken Rom', weil: 'Zwischen Rom und dem japanischen Hof gab es keine Gesandtschaften.' }
+    - { t: 'Am Mongolischen Reich', weil: 'Es entstand erst 1206.' }
+- id: fruehmittelalter-09
+  art: quelle
+  grad: 3
+  epoche: fruehmittelalter
+  frage: 'Womit lässt sich die Anwesenheit von Nordleuten in Nordamerika sicher belegen?'
+  link: 'ereignis:vinland'
+  antworten:
+    - { t: 'Mit Ausgrabungen in L’Anse aux Meadows auf Neufundland', richtig: true, weil: 'Holz von dort wurde im Jahr 1021 mit Metallwerkzeug geschlagen.' }
+    - { t: 'Allein mit den isländischen Sagas', weil: 'Sie wurden erst im 13. Jahrhundert aufgeschrieben. Ohne Grabungen bliebe der Nachweis unsicher.' }
+    - { t: 'Mit dem Logbuch von Leif Eriksson', weil: 'Ein solches Logbuch ist nicht bekannt.' }
+- id: hochmittelalter-01
+  art: vergleich
+  grad: 2
+  epoche: hochmittelalter
+  frage: 'Welche Aussage passt zu Städten um das Jahr 1000?'
+  link: 'vergleich:europa-islam'
+  antworten:
+    - { t: 'Bagdad, Kairo und Córdoba waren deutlich größer als Paris oder Köln.', richtig: true, weil: 'In der islamischen Welt gab es mehrere sehr große Städte.' }
+    - { t: 'Köln war die größte Stadt der Welt.', weil: 'Köln hatte vermutlich höchstens einige Zehntausend Einwohner.' }
+    - { t: 'In der islamischen Welt gab es kaum Städte.', weil: 'Städte waren dort Zentren von Handel und Wissen.' }
+- id: hochmittelalter-02
+  art: wahl
+  grad: 1
+  epoche: hochmittelalter
+  frage: 'Wer gründete 1206 das Mongolische Reich?'
+  link: 'ereignis:dschingis-khan-1206'
+  antworten:
+    - { t: 'Dschingis Khan', richtig: true, weil: 'Eine Versammlung der Stämme erhob Temüdschin zum Großkhan.' }
+    - { t: 'Kublai Khan', weil: 'Er war ein Enkel und herrschte später in China.' }
+    - { t: 'Marco Polo', weil: 'Er war ein Reisender aus Venedig.' }
+    - { t: 'Timur', weil: 'Er lebte im 14. Jahrhundert.' }
+- id: hochmittelalter-03
+  art: wahl
+  grad: 1
+  epoche: hochmittelalter
+  frage: 'Welche Seuche tötete um 1350 einen großen Teil der Bevölkerung Europas?'
+  link: 'ereignis:schwarzer-tod'
+  antworten:
+    - { t: 'Die Pest', richtig: true, weil: 'Erreger ist das Bakterium Yersinia pestis.' }
+    - { t: 'Die Cholera', weil: 'Sie verbreitete sich in Europa erst im 19. Jahrhundert.' }
+    - { t: 'Die Pocken', weil: 'Sie waren verheerend in Amerika nach 1500.' }
+- id: hochmittelalter-04
+  art: ursache
+  grad: 2
+  epoche: hochmittelalter
+  frage: 'Welche Folge hatte der Schwarze Tod in Westeuropa häufig?'
+  link: 'ereignis:schwarzer-tod'
+  antworten:
+    - { t: 'Arbeitskräfte wurden knapp, und Löhne stiegen.', richtig: true, weil: 'Überlebende konnten bessere Bedingungen verlangen.' }
+    - { t: 'Die Städte verschwanden dauerhaft.', weil: 'Viele Städte erholten sich im Lauf der Zeit.' }
+    - { t: 'Adlige verloren sofort alle Rechte.', weil: 'Die Ständeordnung blieb bestehen.' }
+- id: hochmittelalter-05
+  art: person
+  grad: 2
+  epoche: hochmittelalter
+  frage: 'Welcher Herrscher machte Mali durch seine Pilgerfahrt von 1324 berühmt?'
+  link: 'person:mansa-musa'
+  antworten:
+    - { t: 'Mansa Musa', richtig: true, weil: 'Er verteilte in Kairo so viel Gold, dass der Preis sank.' }
+    - { t: 'Sundiata Keita', weil: 'Er gilt als Gründer des Reiches rund 90 Jahre früher.' }
+    - { t: 'Askia Muhammad', weil: 'Er regierte später Songhai.' }
+- id: hochmittelalter-06
+  art: quelle
+  grad: 3
+  epoche: hochmittelalter
+  frage: 'Vom Aufruf Papst Urbans II. gibt es fünf verschiedene Berichte. Welcher Schluss ist richtig?'
+  link: 'dokument:urban-clermont'
+  antworten:
+    - { t: 'Der genaue Wortlaut ist unbekannt, Übereinstimmungen sind glaubwürdiger als Einzelheiten.', richtig: true, weil: 'Die Berichte entstanden meist erst nach dem Kreuzzug.' }
+    - { t: 'Der längste Bericht ist der genaueste.', weil: 'Länge ist kein Beweis für Genauigkeit.' }
+    - { t: 'Die Rede wurde nie gehalten.', weil: 'Dass der Papst in Clermont sprach, gilt als gesichert.' }
+- id: hochmittelalter-07
+  art: wahl
+  grad: 3
+  epoche: hochmittelalter
+  frage: 'Warum heißt die Magna Carta zu Unrecht „erste demokratische Verfassung“?'
+  link: 'dokument:magna-carta-text'
+  antworten:
+    - { t: 'Sie sicherte vor allem Rechte des Adels und anderer Freier.', richtig: true, weil: 'Der Großteil der Bevölkerung war nicht frei.' }
+    - { t: 'Sie wurde nie besiegelt.', weil: 'König Johann ließ sein Siegel anbringen.' }
+    - { t: 'Sie galt nur in Frankreich.', weil: 'Sie galt in England.' }
+- id: hochmittelalter-08
+  art: vergleich
+  grad: 3
+  epoche: hochmittelalter
+  frage: 'Was unterschied die Herrschaft der Inka von der der Azteken?'
+  link: 'vergleich:azteken-inka'
+  antworten:
+    - { t: 'Die Inka verwalteten unterworfene Gebiete direkter und nutzten Arbeitspflicht statt Tribut über Märkte.', richtig: true, weil: 'Die Azteken ließen Städten meist eigene Fürsten.' }
+    - { t: 'Nur die Inka kannten Bilderhandschriften.', weil: 'Diese gab es bei den Azteken. Die Inka nutzten Knotenschnüre.' }
+    - { t: 'Die Inka hatten Geld aus Goldmünzen.', weil: 'Sie kamen weitgehend ohne Geld aus.' }
+- id: fruehe-neuzeit-01
+  art: wahl
+  grad: 1
+  epoche: fruehe-neuzeit
+  frage: 'Was kritisierte Martin Luther 1517 mit seinen 95 Thesen?'
+  link: 'ereignis:thesen-luthers'
+  antworten:
+    - { t: 'Den Handel mit Ablassbriefen', richtig: true, weil: 'Er widersprach der Vorstellung, man könne sich von Sündenstrafen freikaufen.' }
+    - { t: 'Die Übersetzung der Bibel', weil: 'Er übersetzte sie später selbst ins Deutsche.' }
+    - { t: 'Die Entdeckung Amerikas', weil: 'Dazu äußern sich die Thesen nicht.' }
+- id: fruehe-neuzeit-02
+  art: wahl
+  grad: 1
+  epoche: fruehe-neuzeit
+  frage: 'In wessen Auftrag segelte Kolumbus 1492?'
+  link: 'ereignis:kolumbus-1492'
+  antworten:
+    - { t: 'Für die Könige von Kastilien und Aragón', richtig: true, weil: 'Isabella und Ferdinand unterstützten die Reise.' }
+    - { t: 'Für Portugal', weil: 'Portugal hatte seinen Plan abgelehnt.' }
+    - { t: 'Für die Republik Genua', weil: 'Er stammte aus Genua, bekam von dort aber keinen Auftrag.' }
+- id: fruehe-neuzeit-03
+  art: ursache
+  grad: 2
+  epoche: fruehe-neuzeit
+  frage: 'Wie konnten wenige Hundert Spanier das Aztekenreich zu Fall bringen?'
+  link: 'ereignis:fall-tenochtitlans'
+  antworten:
+    - { t: 'Zehntausende indigene Verbündete kämpften mit, und die Pocken schwächten die Stadt.', richtig: true, weil: 'Besonders Tlaxcala war mit den Azteken verfeindet.' }
+    - { t: 'Die Azteken ergaben sich kampflos.', weil: 'Tenochtitlan verteidigte sich monatelang.' }
+    - { t: 'Die Spanier hatten Flugzeuge und Panzer.', weil: 'Sie hatten Pferde, Stahlwaffen und einige Kanonen.' }
+- id: fruehe-neuzeit-04
+  art: quelle
+  grad: 2
+  epoche: fruehe-neuzeit
+  frage: 'Was verrät der Satz über den Blick des Schreibers?'
+  zitat: 'Mir scheint, dass die Leute klug sind und gute Diener wären.'
+  link: 'dokument:kolumbus-tagebuch'
+  antworten:
+    - { t: 'Kolumbus betrachtet die Bewohner sofort danach, wie sie Spanien nützen könnten.', richtig: true, weil: 'Der Eintrag stammt vom ersten Tag der Begegnung.' }
+    - { t: 'Die Bewohner wollten Diener werden.', weil: 'Ihre Meinung kommt nicht vor, Kolumbus verstand ihre Sprache nicht.' }
+    - { t: 'Der Satz ist eine neutrale Beschreibung.', weil: '„Gute Diener“ ist eine Wertung mit einer Absicht.' }
+- id: fruehe-neuzeit-05
+  art: wahl
+  grad: 2
+  epoche: fruehe-neuzeit
+  frage: 'Welcher Friede beendete 1648 den Dreißigjährigen Krieg?'
+  link: 'ereignis:westfaelischer-frieden'
+  antworten:
+    - { t: 'Der Westfälische Friede', richtig: true, weil: 'Er wurde in Münster und Osnabrück ausgehandelt.' }
+    - { t: 'Der Augsburger Religionsfriede', weil: 'Er stammt von 1555.' }
+    - { t: 'Der Wiener Kongress', weil: 'Er tagte 1814 und 1815.' }
+- id: fruehe-neuzeit-06
+  art: person
+  grad: 1
+  epoche: fruehe-neuzeit
+  frage: 'Wer beschrieb 1687, dass dieselbe Kraft Äpfel fallen lässt und den Mond auf seiner Bahn hält?'
+  link: 'person:newton'
+  antworten:
+    - { t: 'Isaac Newton', richtig: true, weil: 'Sein Hauptwerk heißt „Principia“.' }
+    - { t: 'Galileo Galilei', weil: 'Er starb 1642 und lieferte wichtige Vorarbeiten.' }
+    - { t: 'Leonardo da Vinci', weil: 'Er lebte rund 200 Jahre früher.' }
+- id: fruehe-neuzeit-07
+  art: ursache
+  grad: 3
+  epoche: fruehe-neuzeit
+  frage: 'Welcher Zusammenhang führte zum Ausbau des atlantischen Sklavenhandels?'
+  link: 'zusammenhang:kolumbischer-austausch'
+  antworten:
+    - { t: 'Zuckerplantagen brauchten Arbeitskräfte, während die indigene Bevölkerung durch Seuchen und Gewalt stark zurückging.', richtig: true, weil: 'Beides steigerte die Nachfrage nach verschleppten Menschen.' }
+    - { t: 'Afrika war unbewohnt und musste besiedelt werden.', weil: 'Der Handel entvölkerte im Gegenteil Teile Afrikas.' }
+    - { t: 'Die Kirche hatte Zucker verboten.', weil: 'Ein solches Verbot gab es nicht.' }
+- id: fruehe-neuzeit-08
+  art: wahl
+  grad: 2
+  epoche: fruehe-neuzeit
+  frage: 'Was machte die Haitianische Revolution einzigartig?'
+  link: 'konflikt:haiti-revolution'
+  antworten:
+    - { t: 'Aus einem Aufstand Versklavter ging ein unabhängiger Staat hervor.', richtig: true, weil: 'Haiti wurde am 1. Januar 1804 unabhängig.' }
+    - { t: 'Sie verlief ohne Gewalt.', weil: 'Sie gehörte zu den blutigsten Konflikten ihrer Zeit.' }
+    - { t: 'Sie wurde von den USA sofort anerkannt.', weil: 'Die USA erkannten Haiti erst 1862 an.' }
+- id: fruehe-neuzeit-09
+  art: vergleich
+  grad: 3
+  epoche: fruehe-neuzeit
+  frage: 'Worin unterschieden sich Amerikanische und Französische Revolution?'
+  link: 'vergleich:revolution-usa-frankreich'
+  antworten:
+    - { t: 'In Amerika trennte man sich von einer fernen Regierung, in Frankreich wurde die eigene Gesellschaftsordnung umgestürzt.', richtig: true, weil: 'Deshalb waren Gegner und Verlauf verschieden.' }
+    - { t: 'Nur die Amerikanische berief sich auf Menschenrechte.', weil: 'Beide taten das ausdrücklich.' }
+    - { t: 'Nur in Frankreich gab es Krieg.', weil: 'Auch die USA erkämpften ihre Unabhängigkeit.' }
+- id: 19-jahrhundert-01
+  art: wahl
+  grad: 1
+  epoche: 19-jahrhundert
+  frage: 'Wo begann die Industrialisierung?'
+  link: 'ereignis:industrialisierung'
+  antworten:
+    - { t: 'In Großbritannien', richtig: true, weil: 'Kohle, Kapital und Maschinen kamen dort früh zusammen.' }
+    - { t: 'In Deutschland', weil: 'Deutschland folgte einige Jahrzehnte später.' }
+    - { t: 'In Japan', weil: 'Japan industrialisierte sich nach 1868.' }
+- id: 19-jahrhundert-02
+  art: wahl
+  grad: 1
+  epoche: 19-jahrhundert
+  frage: 'Wer schaffte im Amerikanischen Bürgerkrieg mit einer Erklärung die Sklaverei im aufständischen Süden ab?'
+  link: 'person:lincoln'
+  antworten:
+    - { t: 'Abraham Lincoln', richtig: true, weil: 'Die Emanzipationserklärung trat am 1. Januar 1863 in Kraft.' }
+    - { t: 'George Washington', weil: 'Er war der erste Präsident und besaß selbst Sklaven.' }
+    - { t: 'Franklin D. Roosevelt', weil: 'Er regierte im 20. Jahrhundert.' }
+- id: 19-jahrhundert-03
+  art: ursache
+  grad: 2
+  epoche: 19-jahrhundert
+  frage: 'Warum begann Großbritannien 1839 Krieg gegen China?'
+  link: 'ereignis:opiumkrieg'
+  antworten:
+    - { t: 'China hatte Opium britischer Händler vernichtet, und London wollte den Markt öffnen.', richtig: true, weil: 'Der Schmuggel brachte hohe Gewinne.' }
+    - { t: 'China hatte Hongkong besetzt.', weil: 'Hongkong gehörte zu China und wurde nach dem Krieg britisch.' }
+    - { t: 'China hatte Indien angegriffen.', weil: 'Einen solchen Angriff gab es nicht.' }
+- id: 19-jahrhundert-04
+  art: wahl
+  grad: 2
+  epoche: 19-jahrhundert
+  frage: 'Was regelte die Berliner Konferenz von 1884/85?'
+  link: 'ereignis:berliner-konferenz'
+  antworten:
+    - { t: 'Handel und Regeln für neue Besitzansprüche europäischer Mächte in Afrika', richtig: true, weil: 'Afrikanische Vertreter waren nicht eingeladen.' }
+    - { t: 'Die genauen Grenzen aller afrikanischen Staaten', weil: 'Die meisten Grenzen entstanden in einzelnen Verträgen davor und danach.' }
+    - { t: 'Die Unabhängigkeit der Kolonien', weil: 'Diese folgte erst Jahrzehnte später.' }
+- id: 19-jahrhundert-05
+  art: vergleich
+  grad: 2
+  epoche: 19-jahrhundert
+  frage: 'Was unterschied Deutschlands Industrialisierung von der britischen?'
+  link: 'vergleich:industrie-gb-d'
+  antworten:
+    - { t: 'Sie begann später und stützte sich früh auf Eisenbahn, Schwerindustrie und Chemie.', richtig: true, weil: 'Großbritannien startete mit Baumwolle.' }
+    - { t: 'Sie begann früher.', weil: 'Großbritannien war rund 60 bis 80 Jahre voraus.' }
+    - { t: 'Sie kam ohne Kohle aus.', weil: 'Kohle aus Ruhrgebiet und Schlesien war entscheidend.' }
+- id: 19-jahrhundert-06
+  art: person
+  grad: 2
+  epoche: 19-jahrhundert
+  frage: 'Wer führte ab 1883 staatliche Versicherungen für Arbeiter ein und verbot zugleich sozialistische Vereine?'
+  link: 'person:bismarck'
+  antworten:
+    - { t: 'Otto von Bismarck', richtig: true, weil: 'Er wollte Arbeiter an den Staat binden und die Sozialdemokratie schwächen.' }
+    - { t: 'Karl Marx', weil: 'Er war Kritiker des Kapitalismus und nie Politiker im Amt.' }
+    - { t: 'Wilhelm II.', weil: 'Er wurde erst 1888 Kaiser.' }
+- id: 19-jahrhundert-07
+  art: quelle
+  grad: 3
+  epoche: 19-jahrhundert
+  frage: 'Lin Zexu beruft sich gegenüber der britischen Königin auf ein gemeinsames Gewissen. Was erfahren wir aus dem Brief sicher?'
+  link: 'dokument:brief-lin-zexu'
+  antworten:
+    - { t: 'Wie chinesische Beamte den Opiumhandel moralisch beurteilten', richtig: true, weil: 'Der Brief zeigt Argumente und Selbstbild der Verfasser.' }
+    - { t: 'Dass Königin Victoria den Brief beantwortete', weil: 'Ob sie ihn erhielt, ist nicht belegt.' }
+    - { t: 'Dass alle Chinesen Opium ablehnten', weil: 'Es gab auch chinesische Händler und Abnehmer.' }
+- id: 19-jahrhundert-08
+  art: wahl
+  grad: 2
+  epoche: 19-jahrhundert
+  frage: 'Was war das Ergebnis der Schlacht von Adua 1896?'
+  link: 'ereignis:adua'
+  antworten:
+    - { t: 'Äthiopien besiegte Italien und blieb unabhängig.', richtig: true, weil: 'Der Sieg wurde zum Symbol des Widerstands.' }
+    - { t: 'Italien eroberte Äthiopien.', weil: 'Das versuchte Italien erneut 1935.' }
+    - { t: 'Äthiopien wurde britische Kolonie.', weil: 'Das war nie der Fall.' }
+- id: weltkriege-01
+  art: wahl
+  grad: 1
+  epoche: weltkriege
+  frage: 'Welches Ereignis löste im Sommer 1914 die Julikrise aus?'
+  link: 'ereignis:attentat-sarajewo'
+  antworten:
+    - { t: 'Das Attentat auf Franz Ferdinand in Sarajevo', richtig: true, weil: 'Der Thronfolger Österreich-Ungarns wurde am 28. Juni erschossen.' }
+    - { t: 'Der Überfall auf Polen', weil: 'Er begann 1939 den Zweiten Weltkrieg in Europa.' }
+    - { t: 'Die Oktoberrevolution', weil: 'Sie fand 1917 statt.' }
+- id: weltkriege-02
+  art: wahl
+  grad: 1
+  epoche: weltkriege
+  frage: 'Wann durften Frauen in Deutschland erstmals bei einer nationalen Wahl abstimmen?'
+  link: 'ereignis:frauenwahlrecht'
+  antworten:
+    - { t: '1919', richtig: true, weil: 'Bei der Wahl zur Nationalversammlung im Januar.' }
+    - { t: '1871', weil: 'Damals durften nur Männer ab 25 Jahren wählen.' }
+    - { t: '1949', weil: 'Zu dieser Zeit war das Wahlrecht für Frauen schon 30 Jahre alt.' }
+- id: weltkriege-03
+  art: ursache
+  grad: 2
+  epoche: weltkriege
+  frage: 'Warum sprechen viele Historiker von „Machtübertragung“ statt „Machtergreifung“?'
+  link: 'zusammenhang:ns-herrschaft'
+  antworten:
+    - { t: 'Hindenburg und konservative Politiker brachten Hitler ins Amt.', richtig: true, weil: '„Machtergreifung“ war ein Begriff der Nationalsozialisten selbst.' }
+    - { t: 'Hitler wurde direkt vom Volk zum Kanzler gewählt.', weil: 'Die NSDAP hatte keine absolute Mehrheit, der Präsident ernannte ihn.' }
+    - { t: 'Er übernahm die Macht durch einen Militärputsch.', weil: 'Sein Putsch von 1923 war gescheitert.' }
+- id: weltkriege-04
+  art: ursache
+  grad: 3
+  epoche: weltkriege
+  frage: 'Welche Aussage zum Ausbruch des Ersten Weltkriegs entspricht der heutigen Forschung?'
+  link: 'zusammenhang:weg-erster-weltkrieg'
+  antworten:
+    - { t: 'Mehrere Regierungen trugen Verantwortung, Berlin und Wien riskierten den Krieg jedoch bewusst.', richtig: true, weil: 'Über die Gewichtung wird weiter diskutiert.' }
+    - { t: 'Der Krieg war unvermeidlich.', weil: 'Die Julikrise bot mehrere Möglichkeiten zum Einlenken.' }
+    - { t: 'Niemand hatte Verantwortung.', weil: 'Entscheidungen lassen sich konkreten Personen zuordnen.' }
+- id: weltkriege-05
+  art: wahl
+  grad: 2
+  epoche: weltkriege
+  frage: 'Was geschah auf der Wannsee-Konferenz im Januar 1942?'
+  link: 'dokument:wannsee-protokoll'
+  antworten:
+    - { t: 'Behörden stimmten die Zusammenarbeit beim Massenmord an den Juden Europas ab.', richtig: true, weil: 'Das Morden hatte bereits begonnen.' }
+    - { t: 'Hitler beschloss dort den Krieg gegen Polen.', weil: 'Der Überfall war schon 1939, Hitler war nicht anwesend.' }
+    - { t: 'Die Kapitulation wurde vorbereitet.', weil: 'Sie folgte erst 1945.' }
+- id: weltkriege-06
+  art: wahl
+  grad: 1
+  epoche: weltkriege
+  frage: 'Wie viele Jüdinnen und Juden wurden im Holocaust ermordet?'
+  link: 'ereignis:holocaust'
+  antworten:
+    - { t: 'Etwa sechs Millionen', richtig: true, weil: 'Das waren rund zwei Drittel der jüdischen Bevölkerung Europas.' }
+    - { t: 'Etwa sechshunderttausend', weil: 'Allein im Lager Auschwitz wurden mehr Menschen ermordet.' }
+    - { t: 'Eine genaue Größenordnung ist unbekannt.', weil: 'Akten, Transportlisten und Volkszählungen belegen die Größenordnung.' }
+- id: weltkriege-07
+  art: quelle
+  grad: 3
+  epoche: weltkriege
+  frage: 'Im Protokoll der Wannsee-Konferenz stehen Wörter wie „Evakuierung“. Wie geht man damit um?'
+  link: 'dokument:wannsee-protokoll'
+  antworten:
+    - { t: 'Man liest sie als Tarnsprache und vergleicht sie mit anderen Belegen für die Morde.', richtig: true, weil: 'Nur der Zusammenhang macht die Bedeutung erkennbar.' }
+    - { t: 'Man nimmt sie wörtlich.', weil: 'Gemeint waren Verschleppung und Mord.' }
+    - { t: 'Man verwirft das Dokument.', weil: 'Gerade die Verschleierung ist aufschlussreich.' }
+- id: weltkriege-08
+  art: person
+  grad: 2
+  epoche: weltkriege
+  frage: 'Welche Methode prägte Gandhis Widerstand gegen die britische Herrschaft?'
+  link: 'person:gandhi'
+  antworten:
+    - { t: 'Gewaltloser ziviler Ungehorsam', richtig: true, weil: 'Ein Beispiel ist der Salzmarsch von 1930.' }
+    - { t: 'Bewaffneter Partisanenkampf', weil: 'Das lehnte er ab.' }
+    - { t: 'Bündnis mit Japan', weil: 'Diesen Weg wählte Subhash Chandra Bose.' }
+- id: weltkriege-09
+  art: ursache
+  grad: 2
+  epoche: weltkriege
+  frage: 'Wie wirkte die Weltwirtschaftskrise in Deutschland?'
+  link: 'ereignis:weltwirtschaftskrise'
+  antworten:
+    - { t: 'Massenarbeitslosigkeit stärkte die Gegner der Demokratie.', richtig: true, weil: 'NSDAP und KPD gewannen Stimmen.' }
+    - { t: 'Sie stärkte die demokratischen Parteien.', weil: 'Diese verloren überwiegend an Zustimmung.' }
+    - { t: 'Sie hatte keine Folgen für die Politik.', weil: 'Regierungen stützten sich zunehmend auf Notverordnungen.' }
+- id: kalter-krieg-01
+  art: wahl
+  grad: 1
+  epoche: kalter-krieg
+  frage: 'Was geschah am 9. November 1989?'
+  link: 'ereignis:mauerfall'
+  antworten:
+    - { t: 'Die Berliner Mauer wurde geöffnet.', richtig: true, weil: 'Auslöser war eine missverständliche Ankündigung zu neuen Reiseregeln.' }
+    - { t: 'Deutschland wurde wiedervereinigt.', weil: 'Das folgte am 3. Oktober 1990.' }
+    - { t: 'Die Sowjetunion löste sich auf.', weil: 'Das geschah Ende 1991.' }
+- id: kalter-krieg-02
+  art: wahl
+  grad: 1
+  epoche: kalter-krieg
+  frage: 'Welche zwei Staaten führten die Lager im Kalten Krieg an?'
+  link: 'konflikt:kalter-krieg-konflikt'
+  antworten:
+    - { t: 'USA und Sowjetunion', richtig: true, weil: 'Beide besaßen die meisten Atomwaffen.' }
+    - { t: 'Großbritannien und Frankreich', weil: 'Beide gehörten zum westlichen Lager.' }
+    - { t: 'China und Indien', weil: 'Indien blieb blockfrei, China ging eigene Wege.' }
+- id: kalter-krieg-03
+  art: ursache
+  grad: 2
+  epoche: kalter-krieg
+  frage: 'Warum baute die DDR 1961 die Mauer?'
+  link: 'ereignis:mauerbau'
+  antworten:
+    - { t: 'Um die Flucht der eigenen Bevölkerung zu stoppen', richtig: true, weil: 'Seit 1949 waren etwa 2,7 Millionen Menschen gegangen.' }
+    - { t: 'Um einen Angriff des Westens abzuwehren', weil: 'So stellte es die Propaganda dar.' }
+    - { t: 'Weil die Westmächte es verlangten', weil: 'Sie protestierten dagegen.' }
+- id: kalter-krieg-04
+  art: wahl
+  grad: 2
+  epoche: kalter-krieg
+  frage: 'Was erfuhr die Öffentlichkeit erst Jahre nach der Kubakrise?'
+  link: 'ereignis:kubakrise'
+  antworten:
+    - { t: 'Die USA hatten den Abzug eigener Raketen aus der Türkei zugesagt.', richtig: true, weil: 'Die Lösung war ein gegenseitiges Nachgeben.' }
+    - { t: 'Es hatte nie Raketen auf Kuba gegeben.', weil: 'Luftaufnahmen belegten die Raketen.' }
+    - { t: 'Kuba hatte den USA den Krieg erklärt.', weil: 'Das ist nicht geschehen.' }
+- id: kalter-krieg-05
+  art: person
+  grad: 1
+  epoche: kalter-krieg
+  frage: 'Wer hielt 1963 in Washington die Rede „I Have a Dream“?'
+  link: 'person:martin-luther-king'
+  antworten:
+    - { t: 'Martin Luther King Jr.', richtig: true, weil: 'Er sprach beim Marsch auf Washington.' }
+    - { t: 'Nelson Mandela', weil: 'Er kämpfte in Südafrika gegen die Apartheid.' }
+    - { t: 'John F. Kennedy', weil: 'Er war Präsident und empfing die Anführer des Marsches.' }
+- id: kalter-krieg-06
+  art: vergleich
+  grad: 2
+  epoche: kalter-krieg
+  frage: 'Welche Lehre zog das Grundgesetz aus der Weimarer Verfassung?'
+  link: 'vergleich:weimar-bonn'
+  antworten:
+    - { t: 'Ein Kanzler kann nur gestürzt werden, wenn zugleich ein Nachfolger gewählt wird.', richtig: true, weil: 'Das nennt man konstruktives Misstrauensvotum.' }
+    - { t: 'Der Präsident erhielt mehr Macht.', weil: 'Seine Befugnisse wurden stark verringert.' }
+    - { t: 'Grundrechte wurden gestrichen.', weil: 'Sie stehen nun am Anfang der Verfassung.' }
+- id: kalter-krieg-07
+  art: wahl
+  grad: 2
+  epoche: kalter-krieg
+  frage: 'Warum heißt 1960 „Afrikanisches Jahr“?'
+  link: 'ereignis:jahr-afrikas'
+  antworten:
+    - { t: '17 afrikanische Staaten wurden unabhängig.', richtig: true, weil: 'Darunter waren Nigeria, Senegal und der Kongo.' }
+    - { t: 'Die Afrikanische Union wurde gegründet.', weil: 'Sie entstand 2002, ihre Vorgängerin 1963.' }
+    - { t: 'Südafrika beendete die Apartheid.', weil: 'Das geschah erst Anfang der 1990er-Jahre.' }
+- id: kalter-krieg-08
+  art: ursache
+  grad: 3
+  epoche: kalter-krieg
+  frage: 'Welche Entscheidung Gorbatschows war für die Revolutionen von 1989 besonders wichtig?'
+  link: 'zusammenhang:ende-kalter-krieg'
+  antworten:
+    - { t: 'Moskau verzichtete darauf, in Osteuropa militärisch einzugreifen.', richtig: true, weil: '1956 in Ungarn und 1968 in Prag war das anders gewesen.' }
+    - { t: 'Er schickte Truppen nach Berlin.', weil: 'Die sowjetischen Soldaten blieben in den Kasernen.' }
+    - { t: 'Er löste 1985 die Sowjetunion auf.', weil: '1985 trat er sein Amt an, die Union endete 1991.' }
+- id: gegenwart-01
+  art: wahl
+  grad: 1
+  epoche: gegenwart
+  frage: 'Wer wurde 1994 erster demokratisch gewählter Präsident Südafrikas?'
+  link: 'person:mandela'
+  antworten:
+    - { t: 'Nelson Mandela', richtig: true, weil: 'Er hatte 27 Jahre in Haft verbracht.' }
+    - { t: 'Kwame Nkrumah', weil: 'Er war Präsident Ghanas.' }
+    - { t: 'Frederik de Klerk', weil: 'Er war der letzte Präsident der Apartheidzeit und wurde Vizepräsident.' }
+- id: gegenwart-02
+  art: wahl
+  grad: 1
+  epoche: gegenwart
+  frage: 'Wo wurde das World Wide Web entwickelt?'
+  link: 'ereignis:world-wide-web'
+  antworten:
+    - { t: 'Am Forschungszentrum CERN bei Genf', richtig: true, weil: 'Tim Berners-Lee schlug es 1989 vor.' }
+    - { t: 'Bei der NASA', weil: 'Die Raumfahrtbehörde war daran nicht beteiligt.' }
+    - { t: 'Bei Apple', weil: 'Apple baute Computer, entwickelte das Web aber nicht.' }
+- id: gegenwart-03
+  art: ursache
+  grad: 2
+  epoche: gegenwart
+  frage: 'Was löste die weltweite Finanzkrise von 2008 aus?'
+  link: 'ereignis:finanzkrise'
+  antworten:
+    - { t: 'Riskante Immobilienkredite in den USA, die weltweit weiterverkauft worden waren', richtig: true, weil: 'Die Insolvenz von Lehman Brothers verschärfte die Krise.' }
+    - { t: 'Die Einführung des Euro', weil: 'Der Euro war schon seit 1999 beziehungsweise 2002 in Gebrauch.' }
+    - { t: 'Eine Ölkrise wie 1973', weil: 'Der Ölpreis war hoch, aber nicht der Auslöser.' }
+- id: gegenwart-04
+  art: wahl
+  grad: 2
+  epoche: gegenwart
+  frage: 'Was vereinbarten die Staaten 2015 in Paris?'
+  link: 'ereignis:pariser-abkommen'
+  antworten:
+    - { t: 'Die Erwärmung deutlich unter zwei Grad zu halten', richtig: true, weil: 'Jeder Staat legt eigene Beiträge fest.' }
+    - { t: 'Den Ausstieg aus der Kernenergie', weil: 'Darüber entscheidet jedes Land selbst.' }
+    - { t: 'Ein Verbot aller Kohlekraftwerke', weil: 'Ein solches Verbot enthält das Abkommen nicht.' }
+- id: gegenwart-05
+  art: ursache
+  grad: 3
+  epoche: gegenwart
+  frage: 'Warum sind Urteile über sehr junge Ereignisse schwieriger?'
+  link: 'ereignis:ukrainekrieg'
+  antworten:
+    - { t: 'Archive sind verschlossen, Folgen noch offen und Informationen oft Teil des Konflikts.', richtig: true, weil: 'Einschätzungen können sich mit neuen Quellen ändern.' }
+    - { t: 'Weil es zu wenige Nachrichten gibt.', weil: 'Es gibt sehr viele, aber ihre Prüfung ist schwierig.' }
+    - { t: 'Weil Geschichte erst nach 100 Jahren beginnt.', weil: 'Zeitgeschichte ist ein anerkanntes Fachgebiet.' }
+- id: gegenwart-06
+  art: wahl
+  grad: 2
+  epoche: gegenwart
+  frage: 'Wie stufte ein UN-Gericht das Massaker von Srebrenica 1995 ein?'
+  link: 'ereignis:jugoslawienkriege'
+  antworten:
+    - { t: 'Als Völkermord', richtig: true, weil: 'Auch der Internationale Gerichtshof kam zu diesem Ergebnis.' }
+    - { t: 'Als Unfall', weil: 'Die Morde waren geplant und organisiert.' }
+    - { t: 'Es gab nie ein Urteil.', weil: 'Mehrere Haupttäter wurden verurteilt.' }
+- id: gegenwart-07
+  art: vergleich
+  grad: 3
+  epoche: gegenwart
+  frage: 'Was gilt für den Begriff „Epoche“?'
+  link: 'quiz:alle'
+  antworten:
+    - { t: 'Epochen sind nachträgliche Einteilungen und passen nicht für alle Weltregionen gleich.', richtig: true, weil: '„Mittelalter“ ist zum Beispiel ein europäischer Begriff.' }
+    - { t: 'Epochen beginnen überall am selben Tag.', weil: 'Übergänge sind fließend und regional verschieden.' }
+    - { t: 'Zeitgenossen kannten immer die Epoche, in der sie lebten.', weil: 'Die Namen entstanden meist erst später.' }

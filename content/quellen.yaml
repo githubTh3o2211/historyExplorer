@@ -1,0 +1,326 @@
+# Quellen und Literatur. Webseiten werden mit „npm run check:quellen“ geprüft.
+# Die Kapitel des Lehrwerks „World History“ (os1-…, os2-…) stehen in quellen-lehrwerk.yaml.
+
+# --- Museen, Archive, Gedenkstätten, Behörden ---
+- { id: lemo-wiener-kongress, art: museum, titel: 'LeMO: Der Wiener Kongress 1814/15', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/wiener-kongress.html' }
+- { id: lemo-1848, art: museum, titel: 'LeMO: Revolution 1848/49', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/revolution-1848.html' }
+- { id: lemo-bund, art: museum, titel: 'LeMO: Der Deutsche Bund', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/der-deutsche-bund.html' }
+- { id: lemo-weber, art: museum, titel: 'LeMO: Weberaufstand 1844', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/der-deutsche-bund/weberaufstand-1844.html' }
+- { id: lemo-reichsgruendung, art: museum, titel: 'LeMO: Die Reichsgründung 1871', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/kaiserreich/reich/reichsgruendung.html' }
+- { id: lemo-sozialgesetze, art: museum, titel: 'LeMO: Sozialgesetzgebung', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/kaiserreich/innenpolitik/sozialgesetze.html' }
+- { id: lemo-herero, art: museum, titel: 'LeMO: Der Herero-Krieg 1904', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/herero-krieg-1904.html' }
+- { id: lemo-majimaji, art: museum, titel: 'LeMO: Der Maji-Maji-Krieg', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/maji-maji-krieg.html' }
+- { id: lemo-mietskaserne, art: museum, titel: 'LeMO: Mietskasernen', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/kaiserreich/alltagsleben/mietskaserne.html' }
+- { id: lemo-sarajewo, art: museum, titel: 'LeMO: Das Attentat von Sarajewo 1914', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/attentat-von-sarajewo.html' }
+- { id: lemo-juli, art: museum, titel: 'LeMO: Die Juli-Krise 1914', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/juli-krise-1914.html' }
+- { id: lemo-verdun, art: museum, titel: 'LeMO: Die Schlacht um Verdun 1916', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/verdun-1916.html' }
+- { id: lemo-erster-weltkrieg, art: museum, titel: 'LeMO: Der Erste Weltkrieg', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/erster-weltkrieg.html' }
+- { id: lemo-steckrueben, art: museum, titel: 'LeMO: Der Kohlrübenwinter 1916/17', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/erster-weltkrieg/alltagsleben/kohlruebenwinter-191617.html' }
+- { id: lemo-frauenwahlrecht, art: museum, titel: 'LeMO: Einführung des Frauenwahlrechts', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/weimarer-republik/revolution/einfuehrung-frauenwahlrecht.html' }
+- { id: lemo-revolution-1918, art: museum, titel: 'LeMO: Die Revolution 1918/19', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/weimarer-republik/revolution.html' }
+- { id: lemo-weimar, art: museum, titel: 'LeMO: Die Weimarer Republik', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/weimarer-republik.html' }
+- { id: lemo-versailles, art: museum, titel: 'LeMO: Der Versailler Vertrag', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/versailles.html' }
+- { id: lemo-inflation, art: museum, titel: 'LeMO: Die Inflation 1923', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/inflation.html' }
+- { id: lemo-weltwirtschaftskrise, art: museum, titel: 'LeMO: Die Weltwirtschaftskrise', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/weimarer-republik/industrie-und-wirtschaft/weltwirtschaftskrise.html' }
+- { id: lemo-ermaechtigung, art: museum, titel: 'LeMO: Das Ermächtigungsgesetz', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/ns-regime/etablierung-der-ns-herrschaft/ermaechtigungsgesetz.html' }
+- { id: lemo-ns, art: museum, titel: 'LeMO: Das NS-Regime', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/ns-regime.html' }
+- { id: lemo-nuernberger-gesetze, art: museum, titel: 'LeMO: Die Nürnberger Gesetze 1935', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/ns-regime/ausgrenzung-und-verfolgung/nuernberger-gesetze-1935.html' }
+- { id: lemo-hitler-stalin, art: museum, titel: 'LeMO: Der Hitler-Stalin-Pakt 1939', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/hitler-stalin-pakt-1939.html' }
+- { id: lemo-polen, art: museum, titel: 'LeMO: Der Überfall auf Polen 1939', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/ueberfall-auf-polen-1939.html' }
+- { id: lemo-sowjetunion, art: museum, titel: 'LeMO: Der Überfall auf die Sowjetunion 1941', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/ueberfall-auf-die-sowjetunion-1941.html' }
+- { id: lemo-stalingrad, art: museum, titel: 'LeMO: Die Schlacht um Stalingrad 1942/43', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/schlacht-um-stalingrad-194243.html' }
+- { id: lemo-kriegsende, art: museum, titel: 'LeMO: Das Kriegsende 1945', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/kriegsende-1945.html' }
+- { id: lemo-voelkermord, art: museum, titel: 'LeMO: Der Völkermord an den europäischen Juden', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord.html' }
+- { id: lemo-sinti-roma, art: museum, titel: 'LeMO: Der Völkermord an den Sinti und Roma', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord/voelkermord-an-sinti-und-roma.html' }
+- { id: lemo-wannsee, art: museum, titel: 'LeMO: Die Wannsee-Konferenz', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord/wannsee-konferenz.html' }
+- { id: lemo-20-juli, art: museum, titel: 'LeMO: Das Attentat vom 20. Juli 1944', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/widerstand-im-zweiten-weltkrieg/attentat-vom-20-juli.html' }
+- { id: lemo-bismarck, art: museum, titel: 'LeMO: Otto von Bismarck, Biografie', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/biografie/otto-bismarck.html' }
+- { id: lemo-hitler, art: museum, titel: 'LeMO: Adolf Hitler, Biografie', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/biografie/adolf-hitler.html' }
+- { id: lemo-marx, art: museum, titel: 'LeMO: Karl Marx', verlag: Deutsches Historisches Museum, url: 'https://www.dhm.de/lemo/kapitel/reaktionszeit/industrie/karl-marx.html' }
+- { id: ushmm-holocaust, art: museum, titel: 'Einführung in den Holocaust', verlag: 'United States Holocaust Memorial Museum, Holocaust-Enzyklopädie', url: 'https://encyclopedia.ushmm.org/content/de/article/introduction-to-the-holocaust' }
+- { id: ushmm-kristallnacht, art: museum, titel: 'Die Novemberpogrome', verlag: 'United States Holocaust Memorial Museum, Holocaust-Enzyklopädie', url: 'https://encyclopedia.ushmm.org/content/de/article/kristallnacht' }
+- { id: ushmm-armenien, art: museum, titel: 'The Armenian Genocide (1915–16): In Depth', verlag: 'United States Holocaust Memorial Museum, Holocaust Encyclopedia', url: 'https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-in-depth' }
+- { id: ushmm-ruanda, art: museum, titel: 'Rwanda', verlag: 'United States Holocaust Memorial Museum, Holocaust Encyclopedia', url: 'https://encyclopedia.ushmm.org/content/en/article/rwanda' }
+- { id: us-haiti, art: behoerde, titel: 'The United States and the Haitian Revolution, 1791–1804', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1784-1800/haitian-rev' }
+- { id: us-frankreich, art: behoerde, titel: 'The United States and the French Revolution, 1789–1799', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1784-1800/french-rev' }
+- { id: us-opium1, art: behoerde, titel: 'The Opening to China Part I: the First Opium War', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1830-1860/china-1' }
+- { id: us-japan, art: behoerde, titel: 'The United States and the Opening to Japan, 1853', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1830-1860/opening-to-japan' }
+- { id: us-portsmouth, art: behoerde, titel: 'The Treaty of Portsmouth and the Russo-Japanese War, 1904–1905', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1899-1913/portsmouth-treaty' }
+- { id: us-china1911, art: behoerde, titel: 'The Chinese Revolution of 1911', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1899-1913/chinese-rev' }
+- { id: us-pearl-harbor, art: behoerde, titel: 'Japan, China, the United States and the Road to Pearl Harbor, 1937–41', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1937-1945/pearl-harbor' }
+- { id: us-mukden, art: behoerde, titel: 'The Mukden Incident of 1931 and the Stimson Doctrine', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1921-1936/mukden-incident' }
+- { id: us-uno, art: behoerde, titel: 'The Formation of the United Nations, 1945', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1937-1945/un' }
+- { id: us-nuernberg, art: behoerde, titel: 'The Nuremberg Trial and the Tokyo War Crimes Trials (1945–1948)', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1945-1952/nuremberg' }
+- { id: us-nato, art: behoerde, titel: 'North Atlantic Treaty Organization (NATO), 1949', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1945-1952/nato' }
+- { id: us-luftbruecke, art: behoerde, titel: 'The Berlin Airlift, 1948–1949', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1945-1952/berlin-airlift' }
+- { id: us-israel, art: behoerde, titel: 'The Arab-Israeli War of 1948', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1945-1952/arab-israeli-war' }
+- { id: us-china1949, art: behoerde, titel: 'The Chinese Revolution of 1949', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1945-1952/chinese-rev' }
+- { id: us-dekolonisierung, art: behoerde, titel: 'Decolonization of Asia and Africa, 1945–1960', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1945-1952/asia-and-africa' }
+- { id: us-korea, art: behoerde, titel: 'The Korean War, 1950–1953', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1945-1952/korean-war' }
+- { id: us-warschau, art: behoerde, titel: 'The Warsaw Treaty Organization, 1955', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1953-1960/warsaw-treaty' }
+- { id: us-bandung, art: behoerde, titel: 'Bandung Conference (Asian-African Conference), 1955', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1953-1960/bandung-conf' }
+- { id: us-suez, art: behoerde, titel: 'The Suez Crisis, 1956', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1953-1960/suez' }
+- { id: us-sputnik, art: behoerde, titel: 'Sputnik, 1957', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1953-1960/sputnik' }
+- { id: us-berlin, art: behoerde, titel: 'The Berlin Crisis, 1958–1961', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1953-1960/berlin-crises' }
+- { id: us-kuba, art: behoerde, titel: 'The Cuban Missile Crisis, October 1962', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1961-1968/cuban-missile-crisis' }
+- { id: us-1967, art: behoerde, titel: 'The 1967 Arab-Israeli War', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1961-1968/arab-israeli-war-1967' }
+- { id: us-vietnam, art: behoerde, titel: 'Ending the Vietnam War, 1969–1973', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1969-1976/ending-vietnam' }
+- { id: us-tonkin, art: behoerde, titel: 'U.S. Involvement in the Vietnam War: The Gulf of Tonkin and Escalation, 1964', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1961-1968/gulf-of-tonkin' }
+- { id: us-oel, art: behoerde, titel: 'Oil Embargo, 1973–1974', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1969-1976/oil-embargo' }
+- { id: us-helsinki, art: behoerde, titel: 'Helsinki Final Act, 1975', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1969-1976/helsinki' }
+- { id: us-campdavid, art: behoerde, titel: 'Camp David Accords and the Arab-Israeli Peace Process', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1977-1980/camp-david' }
+- { id: us-afghanistan, art: behoerde, titel: 'The Soviet Invasion of Afghanistan and the U.S. Response, 1978–1980', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1977-1980/soviet-invasion-afghanistan' }
+- { id: us-1989, art: behoerde, titel: 'Fall of Communism in Eastern Europe, 1989', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1989-1992/fall-of-communism' }
+- { id: us-sowjetunion, art: behoerde, titel: 'The Collapse of the Soviet Union', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1989-1992/collapse-soviet-union' }
+- { id: us-jugoslawien, art: behoerde, titel: 'The Breakup of Yugoslavia, 1990–1992', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1989-1992/breakup-yugoslavia' }
+- { id: us-tiananmen, art: behoerde, titel: 'Tiananmen Square, 1989', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1989-1992/tiananmen-square' }
+- { id: us-apartheid, art: behoerde, titel: 'The End of Apartheid', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1989-1992/apartheid' }
+- { id: us-golfkrieg, art: behoerde, titel: 'The Gulf War, 1991', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1989-1992/gulf-war' }
+- { id: us-oslo, art: behoerde, titel: 'The Oslo Accords and the Arab-Israeli Peace Process', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1993-2000/oslo' }
+- { id: us-kongo, art: behoerde, titel: 'The Congo, Decolonization, and the Cold War, 1960–1965', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1961-1968/congo-decolonization' }
+- { id: na-emanzipation, art: archiv, titel: 'Emancipation Proclamation (1863)', verlag: U.S. National Archives, url: 'https://www.archives.gov/milestone-documents/emancipation-proclamation' }
+- { id: na-marshall, art: archiv, titel: 'Marshall Plan (1948)', verlag: U.S. National Archives, url: 'https://www.archives.gov/milestone-documents/marshall-plan' }
+- { id: na-buergerrechte, art: archiv, titel: 'Civil Rights Act (1964)', verlag: U.S. National Archives, url: 'https://www.archives.gov/milestone-documents/civil-rights-act' }
+- { id: na-13, art: archiv, titel: '13th Amendment to the U.S. Constitution: Abolition of Slavery (1865)', verlag: U.S. National Archives, url: 'https://www.archives.gov/milestone-documents/13th-amendment' }
+- { id: na-unabhaengigkeit, art: archiv, titel: 'Declaration of Independence: A Transcription', verlag: U.S. National Archives, url: 'https://www.archives.gov/founding-docs/declaration-transcript' }
+- { id: na-uk-magna, art: archiv, titel: 'Magna Carta, 1215', verlag: 'The National Archives (Vereinigtes Königreich)', url: 'https://www.nationalarchives.gov.uk/education/resources/magna-carta/british-library-magna-carta-1215-runnymede/' }
+- { id: un-geschichte, art: behoerde, titel: 'History of the United Nations', verlag: Vereinte Nationen, url: 'https://www.un.org/en/about-us/history-of-the-un' }
+- { id: un-menschenrechte, art: behoerde, titel: 'Universal Declaration of Human Rights', verlag: Vereinte Nationen, url: 'https://www.un.org/en/about-us/universal-declaration-of-human-rights' }
+- { id: un-ruanda, art: behoerde, titel: 'The Genocide', verlag: 'Internationaler Strafgerichtshof für Ruanda (UN)', url: 'https://unictr.irmct.org/en/genocide' }
+- { id: un-jugoslawien, art: behoerde, titel: 'The Conflicts', verlag: 'Internationaler Strafgerichtshof für das ehemalige Jugoslawien (UN)', url: 'https://www.icty.org/en/about/what-former-yugoslavia/conflicts' }
+- { id: eu-geschichte, art: behoerde, titel: 'History of the EU', verlag: Europäische Union, url: 'https://european-union.europa.eu/principles-countries-history/history-eu_en' }
+- { id: who-covid, art: behoerde, titel: 'Archived: WHO Timeline – COVID-19', verlag: Weltgesundheitsorganisation, url: 'https://www.who.int/news/item/27-04-2020-who-timeline---covid-19' }
+- { id: fed-krise, art: behoerde, titel: 'The Great Recession', verlag: Federal Reserve History, url: 'https://www.federalreservehistory.org/essays/great-recession-of-200709' }
+- { id: nasa-apollo, art: behoerde, titel: Apollo 11, verlag: NASA, url: 'https://www.nasa.gov/mission/apollo-11/' }
+- { id: chm-1969, art: museum, titel: 'Timeline of Computer History: 1969', verlag: Computer History Museum, url: 'https://www.computerhistory.org/timeline/1969/' }
+- { id: chm-computer, art: museum, titel: 'Timeline of Computer History: Computers', verlag: Computer History Museum, url: 'https://www.computerhistory.org/timeline/computers/' }
+- { id: w3c-vorschlag, art: edition, titel: 'Information Management: A Proposal', autor: Tim Berners-Lee, jahr: 1989, verlag: 'World Wide Web Consortium (W3C)', url: 'https://www.w3.org/History/1989/proposal.html' }
+- { id: sah-sharpeville, art: archiv, titel: 'Sharpeville Massacre, 21 March 1960', verlag: South African History Online, url: 'https://www.sahistory.org.za/article/sharpeville-massacre-21-march-1960' }
+- { id: nasa-artemis, art: behoerde, titel: Artemis II, verlag: NASA, url: 'https://www.nasa.gov/mission/artemis-ii/' }
+- { id: cfr-iran, art: nachschlagewerk, titel: 'Conflict With Iran (Global Conflict Tracker)', verlag: Council on Foreign Relations, url: 'https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran', hinweis: 'Fortlaufend aktualisierte Übersicht einer US-Denkfabrik. Abgerufen am 27.12.2026.' }
+- { id: cfr-ukraine, art: nachschlagewerk, titel: 'War in Ukraine (Global Conflict Tracker)', verlag: Council on Foreign Relations, url: 'https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine', hinweis: 'Fortlaufend aktualisierte Übersicht einer US-Denkfabrik. Abgerufen am 27.12.2026.' }
+- { id: cfr-sudan, art: nachschlagewerk, titel: 'Civil War in Sudan (Global Conflict Tracker)', verlag: Council on Foreign Relations, url: 'https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan', hinweis: 'Fortlaufend aktualisierte Übersicht einer US-Denkfabrik. Abgerufen am 27.12.2026.' }
+- { id: cfr-syrien, art: nachschlagewerk, titel: 'Conflict in Syria (Global Conflict Tracker)', verlag: Council on Foreign Relations, url: 'https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria', hinweis: 'Fortlaufend aktualisierte Übersicht einer US-Denkfabrik. Abgerufen am 27.12.2026.' }
+- { id: cfr-nahost, art: nachschlagewerk, titel: 'Israeli-Palestinian Conflict (Global Conflict Tracker)', verlag: Council on Foreign Relations, url: 'https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict', hinweis: 'Fortlaufend aktualisierte Übersicht einer US-Denkfabrik. Abgerufen am 27.12.2026.' }
+- { id: un-2803, art: behoerde, titel: 'Security Council Meeting Coverage, 17 November 2025 (Resolution 2803)', verlag: Vereinte Nationen, url: 'https://www.un.org/unispal/document/security-council-meeting-coverage-17nov25/' }
+- { id: un-klima, art: behoerde, titel: The Paris Agreement, verlag: UN-Klimasekretariat, url: 'https://unfccc.int/process-and-meetings/the-paris-agreement' }
+- { id: grundgesetz, art: behoerde, titel: 'Grundgesetz für die Bundesrepublik Deutschland', verlag: Bundesministerium der Justiz, url: 'https://www.gesetze-im-internet.de/gg/BJNR000010949.html' }
+
+# --- Nachschlagewerke und Biografien ---
+- { id: livius-alexander, art: nachschlagewerk, titel: Alexander the Great, autor: Jona Lendering, verlag: Livius.org, url: 'https://www.livius.org/articles/person/alexander-the-great/' }
+- { id: livius-hannibal, art: nachschlagewerk, titel: Hannibal Barca, autor: Jona Lendering, verlag: Livius.org, url: 'https://www.livius.org/articles/person/hannibal-3-barca/' }
+- { id: livius-caesar, art: nachschlagewerk, titel: Gaius Julius Caesar, autor: Jona Lendering, verlag: Livius.org, url: 'https://www.livius.org/articles/person/caesar/' }
+- { id: livius-augustus, art: nachschlagewerk, titel: Augustus, autor: Jona Lendering, verlag: Livius.org, url: 'https://www.livius.org/articles/person/augustus/' }
+- { id: livius-kleopatra, art: nachschlagewerk, titel: Cleopatra VII Philopator, autor: Jona Lendering, verlag: Livius.org, url: 'https://www.livius.org/articles/person/cleopatra-vii/' }
+- { id: livius-kyros, art: nachschlagewerk, titel: Cyrus the Great, autor: Jona Lendering, verlag: Livius.org, url: 'https://www.livius.org/articles/person/cyrus-the-great/' }
+- { id: livius-dareios, art: nachschlagewerk, titel: Darius the Great, autor: Jona Lendering, verlag: Livius.org, url: 'https://www.livius.org/articles/person/darius-the-great/' }
+- { id: livius-ptolemaeer, art: nachschlagewerk, titel: Ptolemies, autor: Jona Lendering, verlag: Livius.org, url: 'https://www.livius.org/articles/dynasty/ptolemies/' }
+- { id: livius-konstantin, art: nachschlagewerk, titel: Constantine the Great, autor: Jona Lendering, verlag: Livius.org, url: 'https://www.livius.org/articles/person/constantine-the-great/' }
+- { id: livius-varus, art: nachschlagewerk, titel: 'Teutoburg Forest (9 CE)', autor: Jona Lendering, verlag: Livius.org, url: 'https://www.livius.org/articles/battle/teutoburg-forest-9-ce/' }
+- { id: livius-kelten, art: nachschlagewerk, titel: Celts, autor: Jona Lendering, verlag: Livius.org, url: 'https://www.livius.org/articles/people/celts/' }
+- { id: livius-marathon, art: nachschlagewerk, titel: 'Marathon (490 BCE)', autor: Jona Lendering, verlag: Livius.org, url: 'https://www.livius.org/articles/battle/marathon-490-bce/' }
+- { id: livius-behistun, art: edition, titel: 'Behistun, Persian Text', verlag: Livius.org, url: 'https://www.livius.org/sources/content/behistun-persian-text/' }
+- { id: livius-kyroszylinder, art: edition, titel: Cyrus Cylinder, verlag: Livius.org, url: 'https://www.livius.org/sources/content/cyrus-cylinder/' }
+- { id: livius-resgestae, art: edition, titel: 'Augustus, Res Gestae', verlag: Livius.org, url: 'https://www.livius.org/sources/content/augustus-res-gestae/' }
+- { id: sep-konfuzius, art: nachschlagewerk, titel: Confucius, verlag: Stanford Encyclopedia of Philosophy, url: 'https://plato.stanford.edu/entries/confucius/' }
+- { id: sep-ibnsina, art: nachschlagewerk, titel: 'Ibn Sina [Avicenna]', verlag: Stanford Encyclopedia of Philosophy, url: 'https://plato.stanford.edu/entries/ibn-sina/' }
+- { id: sep-luther, art: nachschlagewerk, titel: Martin Luther, verlag: Stanford Encyclopedia of Philosophy, url: 'https://plato.stanford.edu/entries/luther/' }
+- { id: sep-kopernikus, art: nachschlagewerk, titel: Nicolaus Copernicus, verlag: Stanford Encyclopedia of Philosophy, url: 'https://plato.stanford.edu/entries/copernicus/' }
+- { id: sep-galilei, art: nachschlagewerk, titel: Galileo Galilei, verlag: Stanford Encyclopedia of Philosophy, url: 'https://plato.stanford.edu/entries/galileo/' }
+- { id: sep-newton, art: nachschlagewerk, titel: Isaac Newton, verlag: Stanford Encyclopedia of Philosophy, url: 'https://plato.stanford.edu/entries/newton/' }
+- { id: sep-aufklaerung, art: nachschlagewerk, titel: Enlightenment, verlag: Stanford Encyclopedia of Philosophy, url: 'https://plato.stanford.edu/entries/enlightenment/' }
+- { id: sep-turing, art: nachschlagewerk, titel: Alan Turing, verlag: Stanford Encyclopedia of Philosophy, url: 'https://plato.stanford.edu/entries/turing/' }
+- { id: sep-ki, art: nachschlagewerk, titel: Artificial Intelligence, verlag: Stanford Encyclopedia of Philosophy, url: 'https://plato.stanford.edu/entries/artificial-intelligence/' }
+- { id: sep-marx, art: nachschlagewerk, titel: Karl Marx, verlag: Stanford Encyclopedia of Philosophy, url: 'https://plato.stanford.edu/entries/marx/' }
+- { id: sep-wollstonecraft, art: nachschlagewerk, titel: Mary Wollstonecraft, verlag: Stanford Encyclopedia of Philosophy, url: 'https://plato.stanford.edu/entries/wollstonecraft/' }
+- { id: nobel-curie, art: nachschlagewerk, titel: 'Marie Curie – Biographical', verlag: The Nobel Prize, url: 'https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/' }
+- { id: nobel-mandela, art: nachschlagewerk, titel: 'Nelson Mandela – Biographical', verlag: The Nobel Prize, url: 'https://www.nobelprize.org/prizes/peace/1993/mandela/biographical/' }
+- { id: nobel-king, art: nachschlagewerk, titel: 'Martin Luther King Jr. – Biographical', verlag: The Nobel Prize, url: 'https://www.nobelprize.org/prizes/peace/1964/king/biographical/' }
+- { id: nobel-gorbatschow, art: nachschlagewerk, titel: 'Mikhail Gorbachev – Biographical', verlag: The Nobel Prize, url: 'https://www.nobelprize.org/prizes/peace/1990/gorbachev/biographical/' }
+- { id: nobel-churchill, art: nachschlagewerk, titel: 'Winston Churchill – Biographical', verlag: The Nobel Prize, url: 'https://www.nobelprize.org/prizes/literature/1953/churchill/biographical/' }
+- { id: nobel-gandhi, art: nachschlagewerk, titel: 'Mahatma Gandhi, the missing laureate', autor: Øyvind Tønnesson, verlag: The Nobel Prize, url: 'https://www.nobelprize.org/prizes/themes/mahatma-gandhi-the-missing-laureate/' }
+- { id: nobel-maathai, art: nachschlagewerk, titel: 'Wangari Maathai – Biographical', verlag: The Nobel Prize, url: 'https://www.nobelprize.org/prizes/peace/2004/maathai/biographical/' }
+- { id: nobel-penicillin, art: nachschlagewerk, titel: 'Sir Alexander Fleming – Biographical', verlag: The Nobel Prize, url: 'https://www.nobelprize.org/prizes/medicine/1945/fleming/biographical/' }
+- { id: whha-fdr, art: nachschlagewerk, titel: Franklin D. Roosevelt, verlag: White House Historical Association, url: 'https://www.whitehousehistory.org/bios/franklin-roosevelt' }
+- { id: whha-lincoln, art: nachschlagewerk, titel: Abraham Lincoln, verlag: White House Historical Association, url: 'https://www.whitehousehistory.org/bios/abraham-lincoln' }
+- { id: afe-song, art: lehrwerk, titel: The Song Dynasty in China, verlag: 'Columbia University, Asia for Educators', url: 'https://afe.easia.columbia.edu/song/' }
+- { id: afe-china, art: lehrwerk, titel: Timeline of Chinese Historical Periods, verlag: 'Columbia University, Asia for Educators', url: 'https://afe.easia.columbia.edu/timelines/china_timeline.htm' }
+
+# --- Editionen historischer Texte ---
+- { id: avalon-westfalen, art: edition, titel: Treaty of Westphalia, verlag: 'Yale Law School, The Avalon Project', url: 'https://avalon.law.yale.edu/17th_century/westphal.asp' }
+- { id: avalon-menschenrechte, art: edition, titel: 'Declaration of the Rights of Man, 1789', verlag: 'Yale Law School, The Avalon Project', url: 'https://avalon.law.yale.edu/18th_century/rightsof.asp' }
+- { id: avalon-wannsee, art: edition, titel: 'Wannsee Protocol, January 20, 1942', verlag: 'Yale Law School, The Avalon Project', url: 'https://avalon.law.yale.edu/imt/wannsee.asp' }
+- { id: avalon-versailles, art: edition, titel: 'The Versailles Treaty, June 28, 1919', verlag: 'Yale Law School, The Avalon Project', url: 'https://avalon.law.yale.edu/imt/partviii.asp' }
+- { id: avalon-balfour, art: edition, titel: Balfour Declaration 1917, verlag: 'Yale Law School, The Avalon Project', url: 'https://avalon.law.yale.edu/20th_century/balfour.asp' }
+- { id: fordham-urban, art: edition, titel: 'Urban II: Speech at Clermont 1095 (Five versions)', verlag: 'Fordham University, Medieval Sourcebook', url: 'https://sourcebooks.fordham.edu/source/urban2-5vers.asp' }
+- { id: fordham-kolumbus, art: edition, titel: 'Christopher Columbus: Extracts from Journal', verlag: 'Fordham University, Medieval Sourcebook', url: 'https://sourcebooks.fordham.edu/source/columbus1.asp' }
+- { id: fordham-luther, art: edition, titel: 'Martin Luther: Letter to the Archbishop of Mainz, 1517', verlag: 'Fordham University, Medieval Sourcebook', url: 'https://sourcebooks.fordham.edu/source/lutherltr-indulgences.asp' }
+- { id: fordham-lin, art: edition, titel: 'Commissioner Lin: Letter to Queen Victoria, 1839', verlag: 'Fordham University, Modern History Sourcebook', url: 'https://sourcebooks.fordham.edu/mod/1839lin2.asp' }
+- { id: fordham-magna, art: edition, titel: Magna Carta 1215, verlag: 'Fordham University, Medieval Sourcebook', url: 'https://sourcebooks.fordham.edu/source/magnacarta.asp' }
+- { id: fordham-dictatus, art: edition, titel: 'Gregory VII: Dictatus Papae 1090', verlag: 'Fordham University, Medieval Sourcebook', url: 'https://sourcebooks.fordham.edu/halsall/source/g7-dictpap.asp' }
+- { id: fordham-prokop, art: edition, titel: 'Procopius: The Plague, 542', verlag: 'Fordham University, Medieval Sourcebook', url: 'https://sourcebooks.fordham.edu/source/542procopius-plague.asp' }
+- { id: fordham-boccaccio, art: edition, titel: 'Boccaccio: The Decameron, Introduction', verlag: 'Fordham University, Medieval Sourcebook', url: 'https://sourcebooks.fordham.edu/source/boccacio2.asp' }
+- { id: fordham-battuta, art: edition, titel: 'Ibn Battuta: Travels in Asia and Africa 1325–1354', verlag: 'Fordham University, Medieval Sourcebook', url: 'https://sourcebooks.fordham.edu/source/1354-ibnbattuta.asp' }
+- { id: fordham-perikles, art: edition, titel: "Thucydides: Pericles' Funeral Oration", verlag: 'Fordham University, Ancient History Sourcebook', url: 'https://sourcebooks.fordham.edu/ancient/pericles-funeralspeech.asp' }
+- { id: ashoka-edikte, art: edition, titel: The Edicts of King Asoka, autor: Ven. S. Dhammika, jahr: 1993, verlag: Access to Insight, url: 'https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html' }
+
+# --- Kartendaten ---
+- { id: karten-ourednik, art: daten, titel: historical-basemaps, autor: André Ourednik, url: 'https://github.com/aourednik/historical-basemaps', hinweis: 'Grundlage der Grenzen, GPL-3.0. Der Autor weist auf Fehler und fehlende Prüfung hin.' }
+
+# --- Fachbücher zum Weiterlesen (bibliografisch geprüft, nicht Satz für Satz abgeglichen) ---
+- { id: osterhammel-verwandlung, art: fachbuch, titel: 'Die Verwandlung der Welt. Eine Geschichte des 19. Jahrhunderts', autor: Jürgen Osterhammel, jahr: 2009, verlag: C. H. Beck, url: 'https://openlibrary.org/works/OL9059399W' }
+- { id: osterhammel-kolonialismus, art: fachbuch, titel: 'Kolonialismus. Geschichte, Formen, Folgen', autor: Jürgen Osterhammel, jahr: 1995, verlag: C. H. Beck, url: 'https://openlibrary.org/works/OL9059402W' }
+- { id: beard-spqr, art: fachbuch, titel: 'SPQR. A History of Ancient Rome', autor: Mary Beard, jahr: 2015, verlag: Profile Books, url: 'https://openlibrary.org/works/OL17340134W' }
+- { id: briant-persien, art: fachbuch, titel: 'From Cyrus to Alexander. A History of the Persian Empire', autor: Pierre Briant, jahr: 2002, verlag: Eisenbrauns, url: 'https://openlibrary.org/works/OL2193808W' }
+- { id: cunliffe-kelten, art: fachbuch, titel: The Ancient Celts, autor: Barry Cunliffe, verlag: Oxford University Press, url: 'https://openlibrary.org/works/OL7975729W' }
+- { id: thapar-indien, art: fachbuch, titel: 'Early India. From the Origins to AD 1300', autor: Romila Thapar, jahr: 2002, verlag: University of California Press, url: 'https://openlibrary.org/works/OL360026W' }
+- { id: scheidel-rom-china, art: fachbuch, titel: State Power in Ancient China and Rome, autor: 'Walter Scheidel (Hg.)', jahr: 2015, verlag: Oxford University Press, url: 'https://openlibrary.org/works/OL20804255W' }
+- { id: brown-christentum, art: fachbuch, titel: The Rise of Western Christendom, autor: Peter Brown, jahr: 1995, verlag: Blackwell, url: 'https://openlibrary.org/works/OL2734367W' }
+- { id: kennedy-eroberungen, art: fachbuch, titel: The Great Arab Conquests, autor: Hugh Kennedy, jahr: 2007, verlag: Da Capo Press, url: 'https://openlibrary.org/works/OL3275651W' }
+- { id: fried-karl, art: fachbuch, titel: 'Karl der Große. Gewalt und Glaube', autor: Johannes Fried, jahr: 2013, verlag: C. H. Beck, url: 'https://openlibrary.org/works/OL20738866W' }
+- { id: price-wikinger, art: fachbuch, titel: 'Children of Ash and Elm. A History of the Vikings', autor: Neil Price, jahr: 2020, verlag: Basic Books, url: 'https://openlibrary.org/works/OL21664163W' }
+- { id: lewis-tang, art: fachbuch, titel: 'China’s Cosmopolitan Empire. The Tang Dynasty', autor: Mark Edward Lewis, jahr: 2009, verlag: Belknap Press, url: 'https://openlibrary.org/works/OL1977200W' }
+- { id: kuhn-song, art: fachbuch, titel: 'The Age of Confucian Rule. The Song Transformation of China', autor: Dieter Kuhn, jahr: 2009, verlag: Belknap Press, url: 'https://openlibrary.org/works/OL1670285W' }
+- { id: brook-ming, art: fachbuch, titel: 'The Troubled Empire. China in the Yuan and Ming Dynasties', autor: Timothy Brook, jahr: 2010, verlag: Belknap Press, url: 'https://openlibrary.org/works/OL18778208W' }
+- { id: rowe-qing, art: fachbuch, titel: 'China’s Last Empire. The Great Qing', autor: William T. Rowe, jahr: 2009, verlag: Belknap Press, url: 'https://openlibrary.org/works/OL4794573W' }
+- { id: asbridge-kreuzzuege, art: fachbuch, titel: The Crusades, autor: Thomas Asbridge, jahr: 2010, verlag: HarperCollins, url: 'https://openlibrary.org/works/OL14936405W' }
+- { id: wilson-hrr, art: fachbuch, titel: 'Heart of Europe. A History of the Holy Roman Empire', autor: Peter H. Wilson, jahr: 2016, verlag: Belknap Press, url: 'https://openlibrary.org/works/OL17595795W' }
+- { id: morgan-mongolen, art: fachbuch, titel: The Mongols, autor: David Morgan, verlag: Blackwell, url: 'https://openlibrary.org/works/OL284219W' }
+- { id: gomez-westafrika, art: fachbuch, titel: 'African Dominion. A New History of Empire in Early and Medieval West Africa', autor: Michael A. Gomez, jahr: 2018, verlag: Princeton University Press, url: 'https://openlibrary.org/works/OL20186528W' }
+- { id: benedictow-pest, art: fachbuch, titel: 'The Black Death, 1346–1353', autor: Ole J. Benedictow, jahr: 2004, verlag: Boydell Press, url: 'https://openlibrary.org/works/OL8646153W' }
+- { id: finkel-osmanen, art: fachbuch, titel: 'Osman’s Dream. The Story of the Ottoman Empire', autor: Caroline Finkel, jahr: 2005, verlag: Basic Books, url: 'https://openlibrary.org/works/OL8203300W' }
+- { id: altroy-inka, art: fachbuch, titel: The Incas, autor: Terence N. D’Altroy, jahr: 2002, verlag: Blackwell, url: 'https://openlibrary.org/works/OL4089918W' }
+- { id: berdan-azteken, art: fachbuch, titel: Everyday Life in the Aztec World, autor: Frances F. Berdan und Michael E. Smith, jahr: 2020, verlag: Cambridge University Press, url: 'https://openlibrary.org/works/OL21672540W' }
+- { id: coe-maya, art: fachbuch, titel: The Maya, autor: Michael D. Coe, jahr: 1966, verlag: Thames & Hudson, url: 'https://openlibrary.org/works/OL526755W', hinweis: 'Seither mehrfach überarbeitet.' }
+- { id: roeck-renaissance, art: fachbuch, titel: 'Der Morgen der Welt. Geschichte der Renaissance', autor: Bernd Roeck, jahr: 2017, verlag: C. H. Beck, url: 'https://openlibrary.org/works/OL45908570W' }
+- { id: eisenstein-druck, art: fachbuch, titel: The Printing Press as an Agent of Change, autor: Elizabeth L. Eisenstein, jahr: 1979, verlag: Cambridge University Press, url: 'https://openlibrary.org/works/OL3610191W' }
+- { id: restall-mythen, art: fachbuch, titel: Seven Myths of the Spanish Conquest, autor: Matthew Restall, jahr: 2003, verlag: Oxford University Press, url: 'https://openlibrary.org/works/OL1865275W' }
+- { id: crosby-austausch, art: fachbuch, titel: The Columbian Exchange, autor: Alfred W. Crosby, jahr: 1972, url: 'https://openlibrary.org/works/OL3236379W' }
+- { id: patterson-sklaverei, art: fachbuch, titel: Slavery and Social Death, autor: Orlando Patterson, jahr: 1982, verlag: Harvard University Press, url: 'https://openlibrary.org/works/OL1990170W' }
+- { id: richards-mogul, art: fachbuch, titel: The Mughal Empire, autor: John F. Richards, verlag: Cambridge University Press, url: 'https://openlibrary.org/works/OL3913654W' }
+- { id: jansen-japan, art: fachbuch, titel: The Making of Modern Japan, autor: Marius B. Jansen, jahr: 2000, verlag: Belknap Press, url: 'https://openlibrary.org/works/OL3513934W' }
+- { id: dubois-haiti, art: fachbuch, titel: 'Avengers of the New World. The Story of the Haitian Revolution', autor: Laurent Dubois, jahr: 2004, verlag: Belknap Press, url: 'https://openlibrary.org/works/OL4222138W' }
+- { id: allen-industrie, art: fachbuch, titel: The British Industrial Revolution in Global Perspective, autor: Robert C. Allen, jahr: 2009, verlag: Cambridge University Press, url: 'https://openlibrary.org/works/OL15503397W' }
+- { id: mcpherson-buergerkrieg, art: fachbuch, titel: Battle Cry of Freedom, autor: James M. McPherson, jahr: 1988, verlag: Oxford University Press, url: 'https://openlibrary.org/works/OL51158W' }
+- { id: hochschild-kongo, art: fachbuch, titel: King Leopold’s Ghost, autor: Adam Hochschild, jahr: 1998, verlag: Houghton Mifflin, url: 'https://openlibrary.org/works/OL1869541W' }
+- { id: zimmerer-voelkermord, art: fachbuch, titel: Völkermord in Deutsch-Südwestafrika, autor: 'Jürgen Zimmerer und Joachim Zeller (Hg.)', jahr: 2003, verlag: Ch. Links, url: 'https://openlibrary.org/works/OL19098812W' }
+- { id: clark-schlafwandler, art: fachbuch, titel: 'The Sleepwalkers. How Europe Went to War in 1914', autor: Christopher Clark, jahr: 2012, verlag: HarperCollins, url: 'https://openlibrary.org/works/OL17366836W' }
+- { id: kershaw-hitler, art: fachbuch, titel: Hitler, autor: Ian Kershaw, jahr: 1991, url: 'https://openlibrary.org/works/OL1924195W' }
+- { id: kotkin-stalin, art: fachbuch, titel: Stalin, autor: Stephen Kotkin, jahr: 2014, verlag: Penguin Press, url: 'https://openlibrary.org/works/OL19990022W' }
+- { id: snyder-bloodlands, art: fachbuch, titel: 'Bloodlands. Europe Between Hitler and Stalin', autor: Timothy Snyder, jahr: 2010, url: 'https://openlibrary.org/works/OL15688711W' }
+- { id: hilberg-vernichtung, art: fachbuch, titel: The Destruction of the European Jews, autor: Raul Hilberg, jahr: 1961, url: 'https://openlibrary.org/works/OL3257132W' }
+- { id: friedlaender-vernichtung, art: fachbuch, titel: 'The Years of Extermination. Nazi Germany and the Jews, 1939–1945', autor: Saul Friedländer, jahr: 2007, verlag: HarperCollins, url: 'https://openlibrary.org/works/OL4372937W' }
+- { id: beevor-weltkrieg, art: fachbuch, titel: The Second World War, autor: Antony Beevor, jahr: 2012, verlag: Little Brown, url: 'https://openlibrary.org/works/OL16521912W' }
+- { id: westad-kalter-krieg, art: fachbuch, titel: The Global Cold War, autor: Odd Arne Westad, jahr: 2005, verlag: Cambridge University Press, url: 'https://openlibrary.org/works/OL4293881W' }
+- { id: dikoetter-hunger, art: fachbuch, titel: Mao’s Great Famine, autor: Frank Dikötter, jahr: 2010, verlag: Walker & Company, url: 'https://openlibrary.org/works/OL15632797W' }
+- { id: vanreybrouck-kongo, art: fachbuch, titel: Congo, autor: David Van Reybrouck, jahr: 2010, url: 'https://openlibrary.org/works/OL19980745W' }
+- { id: winkler-westen, art: fachbuch, titel: Geschichte des Westens, autor: Heinrich August Winkler, verlag: C. H. Beck, url: 'https://openlibrary.org/works/OL16530994W' }
+- { id: tooze-crashed, art: fachbuch, titel: 'Crashed. How a Decade of Financial Crises Changed the World', autor: Adam Tooze, jahr: 2018, url: 'https://openlibrary.org/works/OL19752591W' }
+- { id: darwin-tamerlan, art: fachbuch, titel: 'After Tamerlane. The Global History of Empire', autor: John Darwin, jahr: 2007, verlag: Allen Lane, url: 'https://openlibrary.org/works/OL4473026W' }
+- { id: livius-kleisthenes, art: nachschlagewerk, titel: 'Cleisthenes', autor: 'Jona Lendering', verlag: 'Livius.org', url: 'https://www.livius.org/articles/person/cleisthenes/' }
+- { id: livius-maurya, art: nachschlagewerk, titel: 'Maurya', autor: 'Jona Lendering', verlag: 'Livius.org', url: 'https://www.livius.org/articles/dynasty/maurya/' }
+- { id: livius-karthago, art: nachschlagewerk, titel: 'Punic Carthage', autor: 'Jona Lendering', verlag: 'Livius.org', url: 'https://www.livius.org/articles/place/carthage/' }
+- { id: livius-romulus, art: nachschlagewerk, titel: 'Romulus Augustulus', autor: 'Jona Lendering', verlag: 'Livius.org', url: 'https://www.livius.org/articles/person/romulus-augustulus/' }
+- { id: livius-pilatus, art: nachschlagewerk, titel: 'Pontius Pilate', autor: 'Jona Lendering', verlag: 'Livius.org', url: 'https://www.livius.org/articles/person/pontius-pilate/' }
+- { id: afe-japan, art: nachschlagewerk, titel: 'Timelines: Japan', verlag: 'Asia for Educators, Columbia University', url: 'https://afe.easia.columbia.edu/timelines/japan_timeline.htm' }
+- { id: afe-suedasien, art: nachschlagewerk, titel: 'Timelines: South Asia', verlag: 'Asia for Educators, Columbia University', url: 'https://afe.easia.columbia.edu/timelines/southasia_timeline.htm' }
+- { id: afe-taiping, art: nachschlagewerk, titel: 'Taiping Rebellion (1850–1864)', verlag: 'Asia for Educators, Columbia University', url: 'https://afe.easia.columbia.edu/special/china_1750_taiping.htm' }
+- { id: afe-mao, art: nachschlagewerk, titel: 'Mao Zedong: Biographical and Political Profile, The Early Years', verlag: 'Asia for Educators, Columbia University', url: 'https://afe.easia.columbia.edu/special/china_1900_mao_early.htm' }
+- { id: afe-polo, art: nachschlagewerk, titel: 'The Mongols in World History: Marco Polo', verlag: 'Asia for Educators, Columbia University', url: 'https://afe.easia.columbia.edu/mongols/figures/figu_polo.htm' }
+- { id: avalon-chronik-8, art: edition, titel: 'The Anglo-Saxon Chronicle: Eighth Century', verlag: 'Avalon Project, Yale Law School', url: 'https://avalon.law.yale.edu/medieval/ang08.asp' }
+- { id: avalon-chronik-11, art: edition, titel: 'The Anglo-Saxon Chronicle: Eleventh Century', verlag: 'Avalon Project, Yale Law School', url: 'https://avalon.law.yale.edu/medieval/ang11.asp' }
+- { id: nps-buergerkrieg, art: behoerde, titel: 'Facts: The Civil War', verlag: 'U.S. National Park Service', url: 'https://www.nps.gov/civilwar/facts.htm' }
+- { id: ushmm-kambodscha, art: museum, titel: 'Cambodia 1975–1979', verlag: 'United States Holocaust Memorial Museum', url: 'https://www.ushmm.org/genocide-prevention/countries/cambodia/cambodia-1975' }
+- { id: eu-2000, art: behoerde, titel: 'Geschichte der EU: 2000–2009', verlag: 'Europäische Union', url: 'https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_de' }
+- { id: genome-dna, art: behoerde, titel: '1953: DNA Double Helix', verlag: 'National Human Genome Research Institute', url: 'https://www.genome.gov/25520255/online-education-kit-1953-dna-double-helix' }
+- { id: nobel-radium, art: aufsatz, titel: 'Marie and Pierre Curie and the discovery of polonium and radium', verlag: 'Nobel Foundation', url: 'https://www.nobelprize.org/prizes/themes/marie-and-pierre-curie-and-the-discovery-of-polonium-and-radium/' }
+- { id: nobel-koch, art: nachschlagewerk, titel: 'Robert Koch: Biographical', verlag: 'Nobel Foundation', url: 'https://www.nobelprize.org/prizes/medicine/1905/koch/biographical/' }
+- { id: who-pocken, art: behoerde, titel: 'History of smallpox vaccination', verlag: 'Weltgesundheitsorganisation (WHO)', url: 'https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination' }
+- { id: who-covid-europa, art: behoerde, titel: 'Coronavirus disease (COVID-19) pandemic', verlag: 'WHO, Regionalbüro für Europa', url: 'https://www.who.int/europe/emergencies/situations/covid-19' }
+- { id: lemo-stalin, art: museum, titel: 'Biografie Josef W. Stalin', verlag: 'Deutsches Historisches Museum, LeMO', url: 'https://www.dhm.de/lemo/biografie/josef-stalin.html' }
+- { id: lemo-lenin, art: museum, titel: 'Biografie Wladimir I. Lenin', verlag: 'Deutsches Historisches Museum, LeMO', url: 'https://www.dhm.de/lemo/biografie/wladimir-lenin.html' }
+- { id: lemo-adenauer, art: museum, titel: 'Biografie Konrad Adenauer', verlag: 'Haus der Geschichte, LeMO', url: 'https://www.hdg.de/lemo/biografie/konrad-adenauer.html' }
+- { id: db-karl, art: nachschlagewerk, titel: 'Karl der Große', verlag: 'Deutsche Biographie', url: 'https://www.deutsche-biographie.de/pnd118560034.html' }
+- { id: db-napoleon, art: nachschlagewerk, titel: 'Napoléon I.', verlag: 'Deutsche Biographie', url: 'https://www.deutsche-biographie.de/pnd118586408.html' }
+- { id: db-gutenberg, art: nachschlagewerk, titel: 'Gutenberg, Johannes', verlag: 'Deutsche Biographie', url: 'https://www.deutsche-biographie.de/pnd118543768.html' }
+- { id: royal-elisabeth, art: nachschlagewerk, titel: 'Elizabeth I (r. 1558–1603)', verlag: 'The Royal Family', url: 'https://www.royal.uk/elizabeth-i' }
+- { id: royal-wilhelm-maria, art: nachschlagewerk, titel: 'William III and Mary II', verlag: 'The Royal Family', url: 'https://www.royal.uk/william-and-mary' }
+- { id: hls-hrr, art: nachschlagewerk, titel: 'Heiliges Römisches Reich', verlag: 'Historisches Lexikon der Schweiz', url: 'https://hls-dhs-dss.ch/de/articles/006626/' }
+- { id: mactutor-avicenna, art: nachschlagewerk, titel: 'Avicenna (980–1037)', autor: 'J. J. O’Connor, E. F. Robertson', verlag: 'MacTutor, University of St Andrews', url: 'https://mathshistory.st-andrews.ac.uk/Biographies/Avicenna/' }
+- { id: mactutor-newton, art: nachschlagewerk, titel: 'Isaac Newton (1643–1727)', autor: 'J. J. O’Connor, E. F. Robertson', verlag: 'MacTutor, University of St Andrews', url: 'https://mathshistory.st-andrews.ac.uk/Biographies/Newton/' }
+- { id: nationalgallery-leonardo, art: museum, titel: 'Leonardo da Vinci (1452–1519)', verlag: 'National Gallery, London', url: 'https://www.nationalgallery.org.uk/artists/leonardo-da-vinci' }
+- { id: osti-kernspaltung, art: behoerde, titel: 'The Discovery of Fission, 1938–1939', verlag: 'U.S. Department of Energy, OSTI', url: 'https://www.osti.gov/opennet/manhattan-project-history/Events/1890s-1939/discovery_fission.htm' }
+- { id: nrc-geschichte, art: behoerde, titel: 'History of Emergency Preparedness', verlag: 'U.S. Nuclear Regulatory Commission', url: 'https://www.nrc.gov/about-nrc/emerg-preparedness/history.html' }
+- { id: nam-krim, art: museum, titel: 'Crimean War', verlag: 'National Army Museum, London', url: 'https://www.nam.ac.uk/explore/crimean-war' }
+- { id: us-japan-besatzung, art: behoerde, titel: 'Occupation and Reconstruction of Japan, 1945–52', verlag: 'U.S. Department of State, Office of the Historian', url: 'https://history.state.gov/milestones/1945-1952/japan-reconstruction' }
+- { id: ebsco-seidenstrasse, art: nachschlagewerk, titel: 'Silk Road Opens', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/silk-road-opens/' }
+- { id: ebsco-axum, art: nachschlagewerk, titel: 'Axum', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/axum/' }
+- { id: ebsco-ezana, art: nachschlagewerk, titel: 'Ezana', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/ezana/' }
+- { id: dacb-gudit, art: nachschlagewerk, titel: 'Gudit', verlag: 'Dictionary of African Christian Biography', url: 'https://dacb.org/stories/ethiopia/gudit/' }
+- { id: gale-sklavenhandel, art: nachschlagewerk, titel: 'Slave Trade', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/social-sciences-and-law/political-science-and-government/military-affairs-nonnaval/slave-trade' }
+- { id: pbs-slavevoyages, art: archiv, titel: 'This digital archive of slave voyages details the largest forced migration in history', jahr: 2017, verlag: 'PBS News', url: 'https://www.pbs.org/newshour/nation/digital-archive-slave-voyages-details-largest-forced-migration-history' }
+- { id: gale-bagdad, art: nachschlagewerk, titel: 'Baghdad', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/baghdad-0' }
+- { id: ebsco-an-lushan, art: nachschlagewerk, titel: 'Rebellion of An Lushan', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/rebellion-lushan/' }
+- { id: universalis-an-lushan, art: nachschlagewerk, titel: 'An Lushan, rébellion d’ (755–763)', verlag: 'Encyclopædia Universalis', url: 'https://www.universalis.fr/encyclopedie/an-lushan-ngan-lou-chan-rebellion-d/' }
+- { id: eu-christianisierung, art: nachschlagewerk, titel: 'Christianization of Ukraine', verlag: 'Internet Encyclopedia of Ukraine', url: 'https://www.encyclopediaofukraine.com/pages/c/h/christianizationofukraine.htm' }
+- { id: gale-arabischer-fruehling, art: nachschlagewerk, titel: 'Arab Spring', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/arab-spring' }
+- { id: weinfurter-canossa, art: aufsatz, titel: 'Canossa – Sieg der Moral?', autor: 'Stefan Weinfurter', jahr: 2007, verlag: 'Universität Heidelberg, Ruperto Carola', url: 'https://www.uni-heidelberg.de/presse/ruca/ruca07-1/canossa.html' }
+- { id: ebsco-yoritomo, art: nachschlagewerk, titel: 'Minamoto Yoritomo Becomes Shogun', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/minamoto-yoritomo-becomes-shogun/' }
+- { id: ebsco-osman, art: nachschlagewerk, titel: 'Osman I', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/biography/osman-i/' }
+- { id: gale-osmanen, art: nachschlagewerk, titel: 'Ottoman Empire', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/history/modern-europe/turkish-and-ottoman-history/ottoman-empire' }
+- { id: gale-mehmed, art: nachschlagewerk, titel: 'Mehmed II 1432–1481 Ottoman Sultan', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mehmed-ii-1432-1481-ottoman-sultan' }
+- { id: nova-inka, art: nachschlagewerk, titel: 'Rise of the Inca', verlag: 'PBS NOVA', url: 'https://www.pbs.org/wgbh/nova/article/inca-empire/' }
+- { id: gale-pachacuti, art: nachschlagewerk, titel: 'Pachacuti (c. 1391–c. 1473)', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/pachacuti-c-1391-c-1473' }
+- { id: gale-inka, art: nachschlagewerk, titel: 'Incas, The', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/incas' }
+- { id: kinaston-wairau, art: aufsatz, titel: 'The First New Zealanders: Patterns of Diet and Mobility Revealed through Isotope Analysis', autor: 'Rebecca L. Kinaston u. a.', jahr: 2013, verlag: 'PLoS ONE', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3654917/' }
+- { id: ebsco-bolivar, art: nachschlagewerk, titel: 'Simón Bolívar', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/simon-bolivar/' }
+- { id: ebsco-akbar, art: nachschlagewerk, titel: 'Akbar', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/akbar/' }
+- { id: gale-wu-zetian, art: nachschlagewerk, titel: 'Wu Zetian (624–705)', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/wu-zetian-624-705' }
+- { id: gale-murasaki, art: nachschlagewerk, titel: 'Murasaki Shikibu (c. 973–c. 1015)', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/murasaki-shikibu-c-973-c-1015' }
+- { id: universalis-saladin, art: nachschlagewerk, titel: 'Saladin (1137–1193)', verlag: 'Encyclopædia Universalis', url: 'https://www.universalis.fr/encyclopedie/saladin/' }
+- { id: gale-mansa-musa, art: nachschlagewerk, titel: 'Mansa Musa', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/mansa-musa' }
+- { id: gale-ausbreitung-islam, art: nachschlagewerk, titel: 'Expansion of Islam (600–1200)', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200' }
+- { id: gale-seldschuken, art: nachschlagewerk, titel: 'Sultanates: Seljuk', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sultanates-seljuk' }
+- { id: ebsco-salomoniden, art: nachschlagewerk, titel: 'Solomonid Dynasty', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/solomonid-dynasty/' }
+- { id: gale-britisches-empire, art: nachschlagewerk, titel: 'Empire, British', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/empire-british' }
+- { id: universalis-industrie, art: nachschlagewerk, titel: 'Révolution industrielle', verlag: 'Encyclopædia Universalis', url: 'https://www.universalis.fr/encyclopedie/revolution-industrielle/' }
+- { id: norman-alphabet, art: nachschlagewerk, titel: 'The Oldest Known Evidence of the Phoenician Alphabet', verlag: 'HistoryofInformation.com', url: 'https://historyofinformation.com/detail.php?id=1310' }
+- { id: ebsco-papier, art: nachschlagewerk, titel: 'Cai Lun Invents Paper', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/cai-lun-invents-paper/' }
+- { id: matthews-aquaedukte, art: museum, titel: 'Roman Aqueducts', autor: 'Kenneth D. Matthews', jahr: 1970, verlag: 'Penn Museum, Expedition Magazine', url: 'https://www.penn.museum/sites/expedition/roman-aqueducts/' }
+- { id: gale-schiesspulver, art: nachschlagewerk, titel: 'Gunpowder', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/gunpowder' }
+- { id: ebsco-dampfmaschine, art: nachschlagewerk, titel: 'Steam Engine is Developed', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/steam-engine-developed/' }
+- { id: ebsco-stockton, art: nachschlagewerk, titel: 'Stockton and Darlington Railway', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/stockton-and-darlington-railway/' }
+- { id: ebsco-kulturrevolution, art: nachschlagewerk, titel: 'Chinese Cultural Revolution', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/chinese-cultural-revolution/' }
+- { id: ebsco-krimkrieg, art: nachschlagewerk, titel: 'Crimean War', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/crimean-war/' }
+- { id: froese-teotihuacan, art: aufsatz, titel: 'Can Government Be Self-Organized? A Mathematical Model of the Collective Social Organization of Ancient Teotihuacan, Central Mexico', autor: 'Tom Froese, Carlos Gershenson, Linda R. Manzanilla', jahr: 2014, verlag: 'PLoS ONE', url: 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0109966' }
+- { id: ebsco-teotihuacan, art: nachschlagewerk, titel: 'Development Begins at Teotihuacán', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/anthropology/development-begins-teotihuacan' }
+- { id: ebsco-trient, art: nachschlagewerk, titel: 'Council of Trent', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/council-trent/' }
+- { id: barbieri-pest, art: aufsatz, titel: 'Yersinia pestis: the Natural History of Plague', autor: 'Rémi Barbieri u. a.', jahr: 2020, verlag: 'Clinical Microbiology Reviews', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7920731/' }
+- { id: ebsco-hungersnot-china, art: nachschlagewerk, titel: 'Great Leap Forward famine', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/great-leap-forward-famine' }
+- { id: ebsco-kyros, art: nachschlagewerk, titel: 'Cyrus the Great and the Persian Empire', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/cyrus-great-and-persian-empire/' }
+- { id: ebsco-qin, art: nachschlagewerk, titel: 'Shi Huangdi', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/shi-huangdi/' }
+- { id: ebsco-konstantin, art: nachschlagewerk, titel: 'Constantine the Great', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/constantine-great/' }
+- { id: gale-kolumbus, art: nachschlagewerk, titel: 'Columbus, Christopher (c. 1451–1506)', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/columbus-christopher-c-1451-1506' }
+- { id: ebsco-leonardo, art: nachschlagewerk, titel: 'Leonardo da Vinci', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/leonardo-da-vinci/' }
+- { id: gale-moctezuma, art: nachschlagewerk, titel: 'Motecuhzoma II (c. 1466–c. 1520)', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/motecuhzoma-ii-c-1466-c-1520' }
+- { id: universalis-atahualpa, art: nachschlagewerk, titel: 'Atahualpa, empereur inca (1500 env.–1533)', verlag: 'Encyclopædia Universalis', url: 'https://www.universalis.fr/encyclopedie/atahualpa/' }
+- { id: gale-atahualpa, art: nachschlagewerk, titel: 'Atahuallpa', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/atahuallpa' }
+- { id: gale-toussaint, art: nachschlagewerk, titel: 'Toussaint-Louverture', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/toussaint-louverture' }
+- { id: ebsco-dschingis-khan, art: nachschlagewerk, titel: 'Genghis Khan', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/biography/genghis-khan/' }
+- { id: gale-dschingis-khan, art: nachschlagewerk, titel: 'Genghis Khan', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/people/history/chinese-and-taiwanese-history-biographies/genghis-khan' }
+- { id: gale-zheng-he, art: nachschlagewerk, titel: 'Cheng Ho', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/people/history/chinese-and-taiwanese-history-biographies/cheng-ho' }
+- { id: ebsco-zheng-he, art: nachschlagewerk, titel: 'Zheng He’s Naval Expeditions', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/zheng-hes-naval-expeditions/' }
+- { id: ebsco-ptolemaeer, art: nachschlagewerk, titel: 'Ptolemaic Dynasty', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/ptolemaic-dynasty/' }
+- { id: gale-gupta, art: nachschlagewerk, titel: 'Gupta', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/people/history/south-asian-history-biographies/gupta' }
+- { id: gale-maya, art: nachschlagewerk, titel: 'Maya, The', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/maya' }
+- { id: ebsco-franken, art: nachschlagewerk, titel: 'Franks and the Holy Roman Empire', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/franks-and-holy-roman-empire/' }
+- { id: gale-merowinger, art: nachschlagewerk, titel: 'Merovingians', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/people/history/french-history-biographies/merovingians' }
+- { id: ebsco-songhai, art: nachschlagewerk, titel: 'Songhai Empire', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/songhai-empire/' }
+- { id: gale-russisches-reich, art: nachschlagewerk, titel: 'Empire, Russian and the Middle East', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/empire-russian-and-middle-east' }
+- { id: gale-oesterreich-ungarn, art: nachschlagewerk, titel: 'Austro-Hungarian Monarchy', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/history/modern-europe/austria-and-hungary-history/austro-hungarian-monarchy' }
+- { id: gale-kreuzzuege, art: nachschlagewerk, titel: 'Crusades', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/history/modern-europe/wars-and-battles/crusades' }
+- { id: ebsco-indochina, art: nachschlagewerk, titel: 'Nationalist Vietnamese Fight French Control of Indochina', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/nationalist-vietnamese-fight-french-control-indochina/' }
+- { id: ebsco-fernrohr, art: nachschlagewerk, titel: 'Invention of the Telescope', verlag: 'EBSCO Research Starters', url: 'https://www.ebsco.com/research-starters/history/invention-telescope/' }
+- { id: gale-keimtheorie, art: nachschlagewerk, titel: 'Germ Theory', verlag: 'Encyclopedia.com (Gale)', url: 'https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/germ-theory' }
+- { id: dm-starkstrom, art: museum, titel: 'Starkstromtechnik: Geschichte', verlag: 'Deutsches Museum, München', url: 'https://www.deutsches-museum.de/ausstellungen/werkstoffe-energie/starkstromtechnik/geschichte/' }
+- { id: nps-edison, art: behoerde, titel: 'Timeline of Edison and His Inventions', verlag: 'U.S. National Park Service, Thomas Edison National Historical Park', url: 'https://www.nps.gov/edis/learn/kidsyouth/timeline-of-edison-and-his-inventions.htm' }

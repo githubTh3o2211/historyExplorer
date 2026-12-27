@@ -1,0 +1,300 @@
+- id: justinian
+  titel: Herrschaft Justinians und Corpus Iuris
+  zeit: 527 – 565
+  typ: wandel
+  themen: [politik, kultur, krieg]
+  regionen: [europa, vorderasien, nordafrika]
+  orte: [konstantinopel, ravenna]
+  gewicht: 2
+  kurz: Der oströmische Kaiser Justinian lässt das römische Recht sammeln, baut die Hagia Sophia und erobert Teile des Westens zurück.
+  ursachen:
+    - Anspruch, das ganze Römische Reich zu erneuern
+    - Reiche Steuereinnahmen aus Ägypten und Syrien
+  folgen:
+    - Italien wird durch lange Kriege verwüstet
+    - Ab 541 tötet eine Pestwelle große Teile der Bevölkerung
+  langfristig: Das Corpus Iuris Civilis wird ab dem Hochmittelalter an Universitäten gelehrt und prägt das Recht vieler Länder bis heute.
+  einordnung:
+    - { art: umstritten, text: 'Wie hoch die Verluste durch die „Justinianische Pest“ waren, wird neu diskutiert. Manche Studien halten die alten Schätzungen für zu hoch.' }
+  reiche: [byzanz]
+  quellen: [os1-10-2]
+- id: tang-gruendung
+  titel: Beginn der Tang-Dynastie
+  zeit: '618'
+  typ: gruendung
+  themen: [politik, kultur, wirtschaft]
+  regionen: [ostasien, zentralasien]
+  orte: [changan]
+  gewicht: 1
+  kurz: Li Yuan begründet die Tang-Dynastie. Chang’an wird zu einer Weltstadt mit etwa einer Million Einwohnern im Großraum.
+  vorgeschichte: Die kurzlebige Sui-Dynastie hat China 589 wieder geeint und den Kaiserkanal ausgebaut, aber mit Zwangsarbeit und Kriegen gegen Korea Aufstände ausgelöst.
+  ursachen:
+    - Zusammenbruch der Sui-Herrschaft
+    - Militärische Erfahrung der Grenzfamilien im Nordwesten
+  verlauf: Die Tang festigen die Verwaltung mit Beamtenprüfungen und einem einheitlichen Gesetzbuch. Kaufleute, Mönche und Diplomaten aus Zentralasien, Persien, Korea und Japan leben in der Hauptstadt.
+  folgen:
+    - Buddhismus, Dichtung und Kunst erleben eine Blüte
+    - Japan und Korea übernehmen Schrift und Verwaltungsformen
+  langfristig: Wu Zetian regiert von 690 bis 705 als einzige Frau der chinesischen Geschichte mit dem Titel Kaiser.
+  global: Nur wenige Jahre später beginnt in Arabien mit der Hidschra die Geschichte der muslimischen Gemeinschaft.
+  reiche: [tang]
+  quellen: [os1-12-2, afe-china, lewis-tang]
+- id: hidschra
+  titel: Hidschra des Propheten Mohammed
+  zeit: '622'
+  datierung: Das Jahr ist der Beginn der islamischen Zeitrechnung (1 AH). Sie folgt dem Mond und zählt rund elf Tage weniger je Jahr.
+  typ: kultur
+  themen: [religion, politik]
+  regionen: [vorderasien]
+  orte: [mekka, medina]
+  gewicht: 1
+  kurz: Mohammed zieht mit seinen Anhängern von Mekka nach Yathrib, das spätere Medina. Dort entsteht eine religiöse und politische Gemeinschaft.
+  vorgeschichte: Seit etwa 610 verkündet Mohammed in Mekka den Glauben an den einen Gott. Die führenden Familien sehen ihre Götterkulte und ihren Einfluss bedroht.
+  ursachen:
+    - Anfeindung der ersten Muslime in Mekka
+    - Einladung aus Yathrib, wo ein Schlichter zwischen verfeindeten Gruppen gesucht wird
+  verlauf: In Medina regelt Mohammed das Zusammenleben verschiedener Gruppen. Nach mehreren Kämpfen nimmt er 630 Mekka weitgehend kampflos ein.
+  folgen:
+    - Vereinigung großer Teile Arabiens unter dem Islam
+    - Nach Mohammeds Tod 632 leiten Kalifen die Gemeinschaft
+  langfristig: Aus dem Streit um die Nachfolge entwickeln sich Sunniten und Schiiten. Der Islam wird zur Weltreligion.
+  einordnung:
+    - { art: gesichert, text: 'Der Koran entstand im 7. Jahrhundert. Sehr frühe Handschriften bestätigen das.' }
+    - { art: umstritten, text: 'Ausführliche Lebensbeschreibungen Mohammeds wurden erst über hundert Jahre später verfasst. Wie verlässlich Einzelheiten sind, wird diskutiert.' }
+  reiche: [kalifat]
+  quellen: [os1-11-1]
+- id: islamische-eroberungen
+  titel: Arabisch-islamische Eroberungen
+  zeit: 632 – 750
+  typ: krieg
+  themen: [krieg, politik, religion]
+  regionen: [vorderasien, nordafrika, zentralasien, europa]
+  orte: [medina, damaskus, jerusalem, ktesiphon, cordoba]
+  gewicht: 1
+  kurz: Unter den ersten Kalifen und den Umayyaden wächst das Kalifat in gut hundert Jahren von Arabien bis Spanien und Zentralasien.
+  vorgeschichte: Byzanz und das Sassanidenreich haben sich bis 628 in einem langen Krieg gegenseitig erschöpft.
+  ursachen:
+    - Schwäche der beiden Großreiche
+    - Glaube, Beute und Zusammenhalt der neuen Gemeinschaft
+    - Unzufriedenheit in byzantinischen Provinzen mit Steuern und Kirchenstreit
+  verlauf: 636 siegen arabische Heere am Jarmuk in Syrien. Bis 651 fällt das Sassanidenreich. 711 setzen Truppen nach Spanien über.
+  folgen:
+    - Christen und Juden dürfen gegen eine besondere Steuer ihren Glauben behalten
+    - Arabisch wird Verwaltungs- und Wissenschaftssprache
+  langfristig: Die Bevölkerung wird erst im Lauf von Jahrhunderten mehrheitlich muslimisch. Es entsteht ein riesiger Raum für Handel, Recht und Gelehrsamkeit.
+  einordnung:
+    - { art: gesichert, text: 'Eroberung und Bekehrung waren zwei verschiedene Vorgänge. Massenhafte Zwangsbekehrungen sind für die Frühzeit nicht belegt.' }
+    - { art: umstritten, text: 'Wie stark religiöse und wie stark wirtschaftliche Antriebe waren, wird unterschiedlich gewichtet.' }
+  reiche: [kalifat, sassaniden, byzanz]
+  quellen: [os1-11-2, kennedy-eroberungen]
+- id: nara-zeit
+  titel: Nara wird Hauptstadt Japans
+  zeit: '710'
+  typ: gruendung
+  themen: [politik, religion, kultur]
+  regionen: [ostasien]
+  orte: [nara, changan]
+  gewicht: 2
+  kurz: Der japanische Hof errichtet nach dem Vorbild Chang’ans eine dauerhafte Hauptstadt und übernimmt Schrift, Gesetze und Buddhismus aus China.
+  ursachen:
+    - Stärkung des Kaiserhofs gegenüber mächtigen Adelssippen
+    - Gesandtschaften in das China der Tang
+  folgen:
+    - Entstehung der ältesten erhaltenen Geschichtswerke Japans, Kojiki und Nihon Shoki
+    - 794 Verlegung der Hauptstadt nach Heian, dem heutigen Kyoto
+  langfristig: In der Heian-Zeit entsteht eine eigene Hofkultur. Um 1000 schreibt die Hofdame Murasaki Shikibu die Geschichte vom Prinzen Genji.
+  reiche: [japan]
+  quellen: [os1-12-3, jansen-japan, afe-japan]
+- id: gruendung-bagdads
+  titel: Abbasiden gründen Bagdad
+  zeit: '762'
+  typ: gruendung
+  themen: [politik, wissenschaft, wirtschaft]
+  regionen: [vorderasien]
+  orte: [bagdad]
+  gewicht: 1
+  kurz: Kalif al-Mansur lässt am Tigris eine neue Hauptstadt bauen. Bagdad wird ein Zentrum von Handel und Wissenschaft.
+  vorgeschichte: 750 stürzen die Abbasiden die Dynastie der Umayyaden. Nur in Spanien behauptet sich ein umayyadischer Prinz.
+  ursachen:
+    - Unterstützung der Abbasiden durch Muslime aus Iran und Zentralasien
+    - Günstige Lage an Flüssen und Fernhandelswegen
+  verlauf: Unter Kalifen wie Harun ar-Raschid und al-Ma’mun übersetzen Gelehrte griechische, persische und indische Werke ins Arabische.
+  folgen:
+    - Fortschritte in Mathematik, Medizin, Astronomie und Optik
+    - Papierherstellung verbreitet sich
+  langfristig: Al-Chwarizmi gibt der Algebra ihren Namen, sein eigener Name lebt im Wort Algorithmus fort. Über Spanien und Sizilien gelangt das Wissen nach Europa.
+  global: Im Jahr 800 stehen Kalif Harun ar-Raschid und Karl der Große durch Gesandte in Kontakt.
+  einordnung:
+    - { art: umstritten, text: 'Das berühmte „Haus der Weisheit“ wird oft als Akademie beschrieben. Die Quellen belegen sicher nur eine Bibliothek am Hof.' }
+  reiche: [kalifat]
+  quellen: [gale-bagdad, os1-11-3, os1-11-2]
+- id: an-lushan
+  titel: Rebellion des An Lushan
+  zeit: 755 – 763
+  typ: revolution
+  themen: [krieg, politik]
+  regionen: [ostasien, zentralasien]
+  orte: [changan, luoyang]
+  gewicht: 2
+  kurz: Der Militärgouverneur An Lushan erhebt sich gegen den Tang-Kaiser. Der Bürgerkrieg verwüstet Nordchina.
+  ursachen:
+    - Große Macht der Grenzgenerale
+    - Rivalitäten am Kaiserhof
+  folgen:
+    - Der Kaiserhof verliert die Kontrolle über viele Provinzen
+    - China gibt seine Stellung in Zentralasien auf
+  langfristig: Bevölkerung und Wirtschaft verlagern sich in den Süden. Die Tang-Dynastie besteht geschwächt bis 907.
+  einordnung:
+    - { art: umstritten, text: 'Oft liest man von 36 Millionen Toten. Die Zahl beruht auf einem Vergleich von Steuerlisten und zeigt vor allem, dass der Staat viele Haushalte nicht mehr erfasste.' }
+  reiche: [tang]
+  quellen: [ebsco-an-lushan, universalis-an-lushan, os1-12-2, lewis-tang]
+- id: lindisfarne
+  titel: Überfall auf Lindisfarne
+  zeit: '793'
+  typ: krieg
+  themen: [krieg, wirtschaft]
+  regionen: [europa]
+  orte: [lindisfarne]
+  gewicht: 2
+  kurz: Skandinavische Seefahrer plündern das Kloster auf der englischen Insel Lindisfarne. Das Ereignis gilt als Beginn der Wikingerzeit.
+  ursachen:
+    - Schnelle Schiffe, die auch Flüsse befahren können
+    - Reiche und ungeschützte Klöster
+    - Machtkämpfe und Suche nach Ansehen in Skandinavien
+  folgen:
+    - Raubzüge, Handel und Siedlungen von Irland bis zur Wolga
+    - Entstehung der Normandie im Jahr 911
+  langfristig: Skandinavier besiedeln Island und Grönland und erreichen um 1000 Nordamerika. Im Osten sind sie an der Entstehung der Kiewer Rus beteiligt.
+  einordnung:
+    - { art: gesichert, text: 'Helme mit Hörnern trugen Wikinger nicht. Das Bild stammt aus dem 19. Jahrhundert.' }
+    - { art: deutung, text: 'Die Berichte stammen fast nur von den Opfern. Ausgrabungen zeigen Skandinavier auch als Händler, Handwerker und Siedler.' }
+  quellen: [price-wikinger, os1-13-1, avalon-chronik-8]
+- id: kaiserkroenung-karls
+  titel: Kaiserkrönung Karls des Großen
+  zeit: 25.12.800
+  typ: wandel
+  themen: [politik, religion]
+  regionen: [europa]
+  orte: [rom, aachen]
+  gewicht: 1
+  kurz: Papst Leo III. krönt den Frankenkönig Karl in Rom zum Kaiser. Damit gibt es im Westen wieder ein Kaisertum.
+  vorgeschichte: Karl hat das Langobardenreich, Sachsen und Bayern unterworfen. Der Papst braucht seinen Schutz, nachdem Gegner ihn in Rom überfallen haben.
+  ursachen:
+    - Bündnis zwischen Papsttum und Franken
+    - Karls Herrschaft über große Teile West- und Mitteleuropas
+    - In Konstantinopel regiert mit Irene eine Frau, was im Westen als Vakanz ausgelegt wird
+  verlauf: Während der Weihnachtsmesse setzt der Papst Karl die Krone auf. Laut seinem Biografen Einhard soll Karl davon überrascht gewesen sein.
+  folgen:
+    - Spannungen mit Byzanz bis zur Anerkennung 812
+    - Förderung von Schulen und einer einheitlichen Schrift
+    - Teilung des Reiches unter Karls Enkeln 843 in Verdun
+  langfristig: Aus den Teilreichen entwickeln sich später Frankreich und das Heilige Römische Reich.
+  einordnung:
+    - { art: umstritten, text: 'Dass Karl nichts von der Krönung wusste, glauben die meisten Historiker nicht. Möglich ist, dass ihm die Rolle des Papstes missfiel.' }
+    - { art: gesichert, text: 'Die Christianisierung der Sachsen geschah mit großer Gewalt, darunter Massenhinrichtungen und Deportationen.' }
+  personen: [karl-der-grosse]
+  reiche: [frankenreich, byzanz]
+  quellen: [os1-13-1, fried-karl]
+- id: borobudur
+  titel: Bau des Borobudur auf Java
+  zeit: 9. Jh.
+  datierung: Bauzeit etwa zwischen 780 und 850.
+  typ: kultur
+  themen: [religion, kultur]
+  regionen: [suedostasien]
+  orte: [borobudur]
+  gewicht: 3
+  kurz: Unter der Dynastie der Shailendra entsteht auf Java das größte buddhistische Bauwerk der Welt.
+  ursachen:
+    - Reiche Reisernten auf Java
+    - Handel und Pilger zwischen Indien und China
+  folgen:
+    - Java wird ein Zentrum des Buddhismus
+    - Bald darauf entsteht mit Prambanan auch eine große hinduistische Tempelanlage
+  langfristig: Die Anlage wird später aufgegeben und unter Asche und Pflanzen verborgen. Im 20. Jahrhundert wird sie mit Hilfe der UNESCO restauriert.
+  quellen: [os1-12-1]
+- id: ende-maya-klassik
+  titel: Aufgabe vieler Maya-Städte
+  zeit: 9. Jh.
+  typ: katastrophe
+  themen: [politik, umwelt, gesellschaft]
+  regionen: [mittelamerika]
+  orte: [tikal, palenque, chichen-itza]
+  gewicht: 1
+  kurz: Im südlichen Tiefland werden innerhalb von etwa hundert Jahren große Städte wie Tikal verlassen. Im Norden blühen andere auf.
+  vorgeschichte: Zwischen etwa 250 und 900 beherrschen Dutzende Stadtstaaten das Gebiet. Ihre Könige lassen Taten und Daten in einer entwickelten Schrift festhalten.
+  ursachen:
+    - Lange Dürren
+    - Häufige Kriege zwischen den Städten
+    - Übernutzung der Böden bei dichter Besiedlung
+    - Verlust des Glaubens an die Könige
+  verlauf: Eine Stadt nach der anderen errichtet keine Monumente mehr. In Tikal stammt die letzte datierte Stele von 869.
+  folgen:
+    - Menschen wandern in den Norden und in das Hochland
+    - Chichén Itzá wird mächtig
+  langfristig: Die Maya verschwinden nicht. Heute sprechen Millionen Menschen in Mexiko und Guatemala Maya-Sprachen.
+  einordnung:
+    - { art: gesichert, text: 'Klimadaten aus Seen und Tropfsteinen belegen mehrere schwere Dürren im 9. Jahrhundert.' }
+    - { art: umstritten, text: 'Ob Dürre die Hauptursache war oder nur bestehende Krisen verschärfte, ist offen.' }
+  reiche: [maya]
+  quellen: [os1-8-2, coe-maya]
+- id: song-gruendung
+  titel: Beginn der Song-Dynastie
+  zeit: '960'
+  typ: gruendung
+  themen: [politik, wirtschaft, wissenschaft]
+  regionen: [ostasien]
+  orte: [kaifeng, hangzhou]
+  gewicht: 2
+  kurz: General Zhao Kuangyin begründet die Song-Dynastie. China erlebt ein starkes Wachstum von Städten, Handel und Technik.
+  ursachen:
+    - Ende einer Zeit der Zersplitterung nach dem Fall der Tang
+    - Neue Reissorten und bessere Anbaumethoden
+  folgen:
+    - Beamtenprüfungen werden zum wichtigsten Weg in Ämter
+    - Papiergeld und Buchdruck verbreiten sich
+    - Kompass und Schießpulver werden praktisch genutzt
+  langfristig: 1127 geht der Norden an die Jin verloren, 1279 erobern die Mongolen auch den Süden.
+  einordnung:
+    - { art: umstritten, text: 'Manche Historiker sehen in der Song-Zeit fast eine industrielle Revolution. Andere warnen davor, China am europäischen Weg zu messen.' }
+  reiche: [song]
+  quellen: [os1-14-1, afe-song, kuhn-song]
+- id: taufe-der-rus
+  titel: Taufe der Kiewer Rus
+  zeit: '988'
+  typ: kultur
+  themen: [religion, politik]
+  regionen: [europa]
+  orte: [kiew, konstantinopel]
+  gewicht: 2
+  kurz: Großfürst Wolodymyr (Wladimir) von Kiew lässt sich nach byzantinischem Ritus taufen und macht das Christentum zur Religion seines Reiches.
+  ursachen:
+    - Handel und Bündnis mit Byzanz
+    - Heirat mit der byzantinischen Prinzessin Anna
+  folgen:
+    - Kyrillische Schrift und byzantinische Kunst verbreiten sich
+    - Bau von Kirchen und Klöstern
+  langfristig: Die orthodoxe Kirche prägt die Geschichte der heutigen Ukraine, Belarus und Russlands.
+  einordnung:
+    - { art: deutung, text: 'Ukraine, Belarus und Russland beziehen sich alle auf die Rus. Die Vorstellung, sie gehöre nur zu einer dieser Nationen, ist politisch und nicht mittelalterlich.' }
+  reiche: [byzanz]
+  quellen: [eu-christianisierung, os1-14-4, os1-13-3]
+- id: vinland
+  titel: Nordleute erreichen Nordamerika
+  zeit: um 1000
+  typ: entdeckung
+  themen: [wirtschaft, kultur]
+  regionen: [nordamerika, europa]
+  orte: [vinland]
+  gewicht: 2
+  kurz: Von Grönland aus segeln Skandinavier nach Neufundland und errichten dort für kurze Zeit eine Siedlung.
+  ursachen:
+    - Suche nach Holz und anderen Rohstoffen für Grönland
+    - Seetüchtige Schiffe und Erfahrung im Nordatlantik
+  folgen:
+    - Begegnungen und Kämpfe mit Einheimischen
+    - Aufgabe der Siedlung nach wenigen Jahren
+  einordnung:
+    - { art: gesichert, text: 'Ausgrabungen in L’Anse aux Meadows beweisen die Anwesenheit. Holz von dort wurde nachweislich im Jahr 1021 mit Metallwerkzeug geschlagen.' }
+    - { art: umstritten, text: 'Die isländischen Sagas nennen Leif Eriksson. Sie wurden erst im 13. Jahrhundert aufgeschrieben.' }
+  quellen: [price-wikinger]

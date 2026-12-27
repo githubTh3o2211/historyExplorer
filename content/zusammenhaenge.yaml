@@ -1,0 +1,330 @@
+- id: industrialisierung-folgen
+  titel: 'Ursachen und Folgen der Industrialisierung'
+  kurz: 'Wie aus Maschinen in englischen Spinnereien weltweite Veränderungen wurden.'
+  knoten:
+    - id: landwirtschaft
+      titel: 'Ertragreichere Landwirtschaft'
+      zeit: 'ab 1700'
+      text: 'Weniger Menschen ernähren mehr. Arbeitskräfte werden frei, manche verlieren durch Einhegungen ihr Land.'
+      link: 'alltag:landwirtschaft'
+    - id: kohle
+      titel: 'Kohle und hohe Löhne'
+      zeit: '18. Jahrhundert'
+      text: 'Billige Energie und teure Arbeit machen Maschinen lohnend.'
+    - id: kolonien
+      titel: 'Kolonien und Sklavenarbeit'
+      zeit: '17.–19. Jahrhundert'
+      text: 'Rohstoffe wie Baumwolle, Absatzmärkte und Gewinne aus Übersee.'
+      link: 'ereignis:sklavenhandel'
+    - id: maschinen
+      titel: 'Dampfmaschine und Textilmaschinen'
+      zeit: '1712–1785'
+      text: 'Kraft und Tempo hängen nicht mehr von Muskeln und Wasser ab.'
+      link: 'technik:dampfmaschine'
+    - id: fabrik
+      titel: 'Fabriken'
+      zeit: 'ab 1770'
+      text: 'Viele Menschen arbeiten nach festen Zeiten unter einem Dach.'
+      link: 'ereignis:industrialisierung'
+    - id: eisenbahn
+      titel: 'Eisenbahn'
+      zeit: 'ab 1825'
+      text: 'Waren und Menschen bewegen sich schneller und billiger.'
+      link: 'technik:eisenbahn'
+    - id: staedte
+      titel: 'Wachsende Städte'
+      zeit: '19. Jahrhundert'
+      text: 'Enge Wohnungen, Seuchen, aber auch neue Chancen.'
+      link: 'alltag:wohnen'
+    - id: soziale-frage
+      titel: 'Soziale Frage'
+      zeit: 'ab 1830'
+      text: 'Lange Arbeitstage, Kinderarbeit und Armut führen zu Protest.'
+      link: 'alltag:kindheit'
+    - id: arbeiterbewegung
+      titel: 'Arbeiterbewegung und Sozialgesetze'
+      zeit: 'ab 1848'
+      text: 'Gewerkschaften, Parteien und Versicherungen entstehen.'
+      link: 'ereignis:kommunistisches-manifest'
+    - id: imperialismus
+      titel: 'Imperialismus'
+      zeit: 'ab 1870'
+      text: 'Industriestaaten suchen Rohstoffe, Märkte und Ansehen in Afrika und Asien.'
+      link: 'ereignis:berliner-konferenz'
+    - id: klima
+      titel: 'Klimawandel'
+      zeit: 'seit etwa 1850'
+      text: 'Das Kohlendioxid aus Kohle, Öl und Gas erwärmt die Erde.'
+      link: 'ereignis:pariser-abkommen'
+  kanten:
+    - { von: landwirtschaft, nach: fabrik, text: 'Arbeitskräfte ziehen in die Städte' }
+    - { von: kohle, nach: maschinen, text: 'Maschinen sparen teure Arbeit' }
+    - { von: kolonien, nach: fabrik, text: 'liefern Baumwolle und Märkte' }
+    - { von: maschinen, nach: fabrik, text: 'ermöglichen Massenproduktion' }
+    - { von: maschinen, nach: eisenbahn, text: 'Dampfkraft auf Schienen' }
+    - { von: fabrik, nach: staedte, text: 'ziehen Menschen an' }
+    - { von: eisenbahn, nach: staedte, text: 'versorgt große Städte' }
+    - { von: staedte, nach: soziale-frage, text: 'Enge und Armut werden sichtbar' }
+    - { von: fabrik, nach: soziale-frage, text: 'harte Arbeitsbedingungen' }
+    - { von: soziale-frage, nach: arbeiterbewegung, text: 'Betroffene organisieren sich' }
+    - { von: fabrik, nach: imperialismus, text: 'Bedarf an Rohstoffen und Märkten' }
+    - { von: eisenbahn, nach: imperialismus, text: 'erleichtert Eroberung und Kontrolle' }
+    - { von: fabrik, nach: klima, text: 'Verbrennung von Kohle' }
+  grenzen: 'Pfeile zeigen wichtige Einflüsse, keine Zwangsläufigkeit. Fachleute gewichten Kohle, Kolonien, Wissen und Institutionen verschieden.'
+  quellen: [os2-6-3, os2-10-1, os2-9-2, allen-industrie, osterhammel-verwandlung]
+- id: weg-erster-weltkrieg
+  titel: 'Der Weg in den Ersten Weltkrieg'
+  kurz: 'Warum aus einem Attentat binnen Wochen ein großer Krieg wurde.'
+  knoten:
+    - id: nationalismus
+      titel: 'Nationalismus'
+      zeit: '19. Jahrhundert'
+      text: 'Völker fordern eigene Staaten, Regierungen nutzen nationale Gefühle.'
+    - id: balkan
+      titel: 'Krisen auf dem Balkan'
+      zeit: '1908–1913'
+      text: 'Annexion Bosniens und zwei Kriege verschärfen den Gegensatz zwischen Österreich-Ungarn und Serbien.'
+      link: 'reich:oesterreich-ungarn'
+    - id: buendnisse
+      titel: 'Bündnisse'
+      zeit: '1879–1907'
+      text: 'Zwei Gruppen von Großmächten sichern sich gegenseitig Hilfe zu.'
+    - id: ruesten
+      titel: 'Wettrüsten'
+      zeit: 'ab 1898'
+      text: 'Vor allem der Bau der deutschen Flotte belastet das Verhältnis zu Großbritannien.'
+      link: 'reich:deutsches-kaiserreich'
+    - id: plaene
+      titel: 'Starre Militärpläne'
+      zeit: 'bis 1914'
+      text: 'Der deutsche Plan verlangt einen schnellen Angriff auf Frankreich durch Belgien.'
+    - id: attentat
+      titel: 'Attentat von Sarajevo'
+      zeit: '28. Juni 1914'
+      text: 'Der Thronfolger Franz Ferdinand wird erschossen.'
+      link: 'ereignis:attentat-sarajewo'
+    - id: julikrise
+      titel: 'Julikrise'
+      zeit: 'Juli 1914'
+      text: 'Berlin stützt Wien bedingungslos, Vermittlung scheitert.'
+    - id: krieg
+      titel: 'Weltkrieg'
+      zeit: 'August 1914'
+      text: 'Fast alle Großmächte Europas stehen im Krieg.'
+      link: 'konflikt:erster-weltkrieg'
+  kanten:
+    - { von: nationalismus, nach: balkan, text: 'nährt Konflikte' }
+    - { von: balkan, nach: attentat, text: 'macht Bosnien zum Streitpunkt' }
+    - { von: attentat, nach: julikrise, text: 'löst die Krise aus' }
+    - { von: buendnisse, nach: julikrise, text: 'ziehen weitere Staaten hinein' }
+    - { von: ruesten, nach: buendnisse, text: 'Misstrauen festigt die Lager' }
+    - { von: plaene, nach: krieg, text: 'setzen Regierungen unter Zeitdruck' }
+    - { von: julikrise, nach: krieg, text: 'Entscheidungen weniger Tage' }
+  grenzen: 'Langfristige Spannungen machten einen Krieg möglich, nicht unvermeidlich. Entscheidungen einzelner Menschen im Juli 1914 bleiben wesentlich.'
+  quellen: [lemo-juli, lemo-sarajewo, clark-schlafwandler, os2-11-1]
+- id: ende-roms
+  titel: 'Warum endete das Weströmische Reich?'
+  kurz: 'Ein Zusammenspiel vieler Ursachen über zwei Jahrhunderte.'
+  knoten:
+    - id: buergerkriege
+      titel: 'Bürgerkriege'
+      zeit: 'ab 235'
+      text: 'Heerführer kämpfen um den Thron und ziehen Truppen von den Grenzen ab.'
+    - id: klima-seuchen
+      titel: 'Seuchen und Klimaschwankungen'
+      zeit: 'ab 165'
+      text: 'Epidemien verringern Bevölkerung und Steuereinnahmen.'
+    - id: hunnen
+      titel: 'Druck der Hunnen'
+      zeit: 'ab 370'
+      text: 'Goten und andere Gruppen suchen Zuflucht im Reich.'
+    - id: adrianopel
+      titel: 'Niederlage bei Adrianopel'
+      zeit: '378'
+      text: 'Goten besiegen Kaiser Valens und bleiben als bewaffnete Verbände im Reich.'
+      link: 'ereignis:schlacht-adrianopel'
+    - id: steuern
+      titel: 'Verlust von Provinzen und Steuern'
+      zeit: 'ab 406'
+      text: 'Besonders der Verlust Nordafrikas 439 trifft den Westen schwer.'
+    - id: heer
+      titel: 'Schwaches Heer'
+      zeit: '5. Jahrhundert'
+      text: 'Der Staat kann eigene Truppen kaum noch bezahlen.'
+    - id: heerfuehrer
+      titel: 'Macht der Heerführer'
+      zeit: '5. Jahrhundert'
+      text: 'Generäle setzen Kaiser ein und ab.'
+    - id: ende
+      titel: 'Absetzung des letzten Kaisers'
+      zeit: '476'
+      text: 'Odoaker regiert Italien ohne eigenen Westkaiser.'
+      link: 'ereignis:ende-westroms'
+  kanten:
+    - { von: klima-seuchen, nach: steuern, text: 'weniger Menschen, weniger Abgaben' }
+    - { von: buergerkriege, nach: heer, text: 'schwächen die Verteidigung' }
+    - { von: hunnen, nach: adrianopel, text: 'lösen Flucht und Konflikte aus' }
+    - { von: adrianopel, nach: heer, text: 'schwere Verluste' }
+    - { von: steuern, nach: heer, text: 'fehlendes Geld' }
+    - { von: buergerkriege, nach: steuern, text: 'Provinzen gehen verloren' }
+    - { von: heer, nach: heerfuehrer, text: 'Abhängigkeit von Verbänden' }
+    - { von: heerfuehrer, nach: ende, text: 'Kaiser wird überflüssig' }
+  grenzen: 'Schon im 20. Jahrhundert zählte ein Historiker über 200 vorgeschlagene Gründe. Der Osten hatte ähnliche Probleme und bestand weiter, das mahnt zur Vorsicht.'
+  quellen: [os1-10-1, os1-10-4, beard-spqr]
+- id: kolumbischer-austausch
+  titel: 'Der Austausch nach 1492'
+  kurz: 'Pflanzen, Tiere, Menschen und Krankheiten überqueren den Atlantik.'
+  knoten:
+    - id: ueberfahrt
+      titel: 'Dauerhafte Verbindung'
+      zeit: 'ab 1492'
+      text: 'Schiffe verkehren regelmäßig zwischen Europa, Afrika und Amerika.'
+      link: 'ereignis:kolumbus-1492'
+    - id: seuchen
+      titel: 'Pocken und andere Seuchen'
+      zeit: 'ab 1518'
+      text: 'In Amerika fehlt die Abwehrkraft. Dazu kommen Krieg und Zwangsarbeit.'
+      link: 'ereignis:fall-tenochtitlans'
+    - id: bevoelkerung
+      titel: 'Zusammenbruch der indigenen Bevölkerung'
+      zeit: '16. Jahrhundert'
+      text: 'Vielerorts sterben bis zu neun von zehn Menschen.'
+    - id: pflanzen
+      titel: 'Mais, Kartoffel und Maniok'
+      zeit: 'ab 1500'
+      text: 'Neue Pflanzen ernähren Menschen in Europa, Asien und Afrika.'
+      link: 'alltag:landwirtschaft'
+    - id: tiere
+      titel: 'Pferde, Rinder und Weizen'
+      zeit: 'ab 1493'
+      text: 'Europäische Tiere und Pflanzen verändern Landschaften und Lebensweisen in Amerika.'
+    - id: zucker
+      titel: 'Zuckerplantagen'
+      zeit: 'ab 1520'
+      text: 'Der Anbau verlangt sehr viele Arbeitskräfte.'
+    - id: sklaverei
+      titel: 'Atlantischer Sklavenhandel'
+      zeit: '1520–1867'
+      text: 'Über zwölf Millionen Menschen werden aus Afrika verschleppt.'
+      link: 'ereignis:sklavenhandel'
+    - id: wachstum
+      titel: 'Bevölkerungswachstum in der Alten Welt'
+      zeit: 'ab 1700'
+      text: 'Mehr Kalorien pro Feld unterstützen das Wachstum.'
+  kanten:
+    - { von: ueberfahrt, nach: seuchen, text: 'bringt Erreger' }
+    - { von: seuchen, nach: bevoelkerung, text: 'töten Millionen' }
+    - { von: ueberfahrt, nach: pflanzen, text: 'nach Osten' }
+    - { von: ueberfahrt, nach: tiere, text: 'nach Westen' }
+    - { von: tiere, nach: zucker, text: 'auch Zuckerrohr wird eingeführt' }
+    - { von: bevoelkerung, nach: sklaverei, text: 'Plantagen suchen andere Arbeitskräfte' }
+    - { von: zucker, nach: sklaverei, text: 'treibt die Nachfrage' }
+    - { von: pflanzen, nach: wachstum, text: 'mehr Nahrung' }
+  grenzen: 'Die Größe der Bevölkerung Amerikas vor 1492 ist unbekannt, Schätzungen reichen von etwa 40 bis über 100 Millionen. Seuchen wirkten zusammen mit Gewalt, nicht unabhängig davon.'
+  quellen: [crosby-austausch, os2-5-2, os2-5-4, restall-mythen]
+- id: ns-herrschaft
+  titel: 'Wie wurde die Weimarer Demokratie zerstört?'
+  kurz: 'Belastungen, Entscheidungen und Verantwortliche bis 1933.'
+  knoten:
+    - id: niederlage
+      titel: 'Kriegsniederlage und Versailles'
+      zeit: '1918–1919'
+      text: 'Viele geben der Republik die Schuld, obwohl das Militär die Niederlage kannte.'
+      link: 'ereignis:versailler-vertrag'
+    - id: gegner
+      titel: 'Gegner der Demokratie'
+      zeit: 'ab 1919'
+      text: 'In Verwaltung, Justiz, Heer und Adel bleiben viele der Republik fern.'
+    - id: krise
+      titel: 'Weltwirtschaftskrise'
+      zeit: 'ab 1929'
+      text: 'Millionen verlieren Arbeit und Vertrauen.'
+      link: 'ereignis:weltwirtschaftskrise'
+    - id: praesidial
+      titel: 'Regieren ohne Mehrheit'
+      zeit: 'ab 1930'
+      text: 'Notverordnungen ersetzen Gesetze des Parlaments.'
+      link: 'ereignis:weimarer-verfassung'
+    - id: nsdap
+      titel: 'Aufstieg der NSDAP'
+      zeit: '1930–1932'
+      text: 'Die Partei verbindet Judenhass, Nationalismus und Versprechen an alle.'
+      link: 'person:hitler'
+    - id: intrige
+      titel: 'Absprachen um Hindenburg'
+      zeit: 'Januar 1933'
+      text: 'Konservative glauben, Hitler kontrollieren zu können.'
+    - id: kanzler
+      titel: 'Hitler wird Kanzler'
+      zeit: '30. Januar 1933'
+      text: 'Die Macht wird ihm übertragen, nicht im Kampf erobert.'
+      link: 'ereignis:machtuebertragung'
+    - id: diktatur
+      titel: 'Diktatur'
+      zeit: '1933–1934'
+      text: 'Terror, Ermächtigungsgesetz und Gleichschaltung beenden den Rechtsstaat.'
+  kanten:
+    - { von: niederlage, nach: gegner, text: 'Lüge vom Dolchstoß' }
+    - { von: krise, nach: nsdap, text: 'Verzweiflung und Protest' }
+    - { von: krise, nach: praesidial, text: 'keine tragfähige Mehrheit' }
+    - { von: gegner, nach: praesidial, text: 'nutzen die Krise gegen das Parlament' }
+    - { von: nsdap, nach: intrige, text: 'stärkste Partei' }
+    - { von: praesidial, nach: intrige, text: 'kleiner Kreis entscheidet' }
+    - { von: intrige, nach: kanzler, text: 'Ernennung durch Hindenburg' }
+    - { von: kanzler, nach: diktatur, text: 'Zerstörung binnen Monaten' }
+  grenzen: 'Keine dieser Ursachen führte zwangsläufig zu Hitler. In freien Wahlen erhielt die NSDAP nie eine absolute Mehrheit der Stimmen.'
+  quellen: [lemo-weimar, lemo-ermaechtigung, kershaw-hitler, winkler-westen]
+- id: ende-kalter-krieg
+  titel: 'Das Ende des Kalten Krieges'
+  kurz: 'Warum das sowjetische Bündnis zwischen 1985 und 1991 zerfiel.'
+  knoten:
+    - id: wirtschaft
+      titel: 'Wirtschaftliche Schwäche'
+      zeit: '1970er–1980er'
+      text: 'Planwirtschaft und Rüstung überfordern den Staat.'
+      link: 'reich:sowjetunion'
+    - id: afghanistan
+      titel: 'Krieg in Afghanistan'
+      zeit: '1979–1989'
+      text: 'Hohe Verluste und Kosten.'
+      link: 'ereignis:afghanistan-1979'
+    - id: gorbatschow
+      titel: 'Reformen Gorbatschows'
+      zeit: 'ab 1985'
+      text: 'Offenheit und Umbau sollen den Sozialismus erneuern.'
+      link: 'person:gorbatschow'
+    - id: solidarnosc
+      titel: 'Solidarność in Polen'
+      zeit: 'ab 1980'
+      text: 'Eine freie Gewerkschaft stellt die Partei infrage.'
+      link: 'ereignis:solidarnosc'
+    - id: verzicht
+      titel: 'Verzicht auf Gewalt'
+      zeit: '1989'
+      text: 'Moskau greift in Osteuropa nicht mehr ein.'
+    - id: revolutionen
+      titel: 'Revolutionen von 1989'
+      zeit: '1989'
+      text: 'Demonstrationen stürzen Regierungen.'
+      link: 'ereignis:mauerfall'
+    - id: nationen
+      titel: 'Unabhängigkeitsbewegungen'
+      zeit: '1988–1991'
+      text: 'Baltische Staaten, Ukraine und andere verlangen Selbstbestimmung.'
+    - id: aufloesung
+      titel: 'Auflösung der Sowjetunion'
+      zeit: '1991'
+      text: '15 Staaten entstehen.'
+      link: 'ereignis:ende-sowjetunion'
+  kanten:
+    - { von: wirtschaft, nach: gorbatschow, text: 'macht Reformen dringlich' }
+    - { von: afghanistan, nach: gorbatschow, text: 'verstärkt den Druck' }
+    - { von: gorbatschow, nach: verzicht, text: 'neue Außenpolitik' }
+    - { von: solidarnosc, nach: revolutionen, text: 'Vorbild' }
+    - { von: verzicht, nach: revolutionen, text: 'macht Wandel möglich' }
+    - { von: gorbatschow, nach: nationen, text: 'Offenheit lässt Forderungen laut werden' }
+    - { von: revolutionen, nach: nationen, text: 'ermutigen' }
+    - { von: nationen, nach: aufloesung, text: 'Republiken treten aus' }
+    - { von: wirtschaft, nach: aufloesung, text: 'Vertrauen schwindet' }
+  grenzen: 'Welche Rolle westliche Aufrüstung und Politik spielten, wird unterschiedlich beurteilt.'
+  quellen: [os2-14-5, us-1989, us-sowjetunion, westad-kalter-krieg]

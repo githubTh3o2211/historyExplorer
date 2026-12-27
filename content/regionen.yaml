@@ -1,0 +1,12 @@
+- { id: europa, titel: Europa, gruppe: europa, mitte: [14, 49], kurz: 'Vom Mittelmeer bis Skandinavien, vom Atlantik bis zum Ural.' }
+- { id: nordafrika, titel: Nordafrika, gruppe: afrika, mitte: [12, 29], kurz: 'Ägypten, der Maghreb und die Sahara, eng mit dem Mittelmeer und Vorderasien verbunden.' }
+- { id: subsahara, titel: Subsahara-Afrika, gruppe: afrika, mitte: [20, 0], kurz: 'Sahel, Westafrika, Äthiopien, die Swahili-Küste und der Süden.' }
+- { id: vorderasien, titel: Vorderasien und Naher Osten, gruppe: vorderasien, mitte: [44, 32], kurz: 'Von Anatolien über Mesopotamien und Arabien bis Iran.' }
+- { id: zentralasien, titel: Zentralasien, gruppe: vorderasien, mitte: [70, 45], kurz: 'Steppe, Oasenstädte und die Wege zwischen China, Indien und dem Westen.' }
+- { id: suedasien, titel: Südasien, gruppe: suedasien, mitte: [78, 22], kurz: 'Der indische Subkontinent mit Sri Lanka und dem Himalaya.' }
+- { id: ostasien, titel: Ostasien, gruppe: ostasien, mitte: [112, 36], kurz: 'China, Korea, Japan und die Mongolei.' }
+- { id: suedostasien, titel: Südostasien, gruppe: ostasien, mitte: [108, 8], kurz: 'Festland und Inselwelt zwischen Indischem und Pazifischem Ozean.' }
+- { id: nordamerika, titel: Nordamerika, gruppe: amerika, mitte: [-100, 45], kurz: 'Von der Arktis bis zum Rio Grande.' }
+- { id: mittelamerika, titel: Mittelamerika und Karibik, gruppe: amerika, mitte: [-92, 18], kurz: 'Mexiko, die Landbrücke und die karibischen Inseln.' }
+- { id: suedamerika, titel: Südamerika, gruppe: amerika, mitte: [-62, -15], kurz: 'Anden, Amazonien und der Süden.' }
+- { id: ozeanien, titel: Ozeanien, gruppe: ozeanien, mitte: [145, -22], kurz: 'Australien, Neuseeland und die Inseln des Pazifiks.' }

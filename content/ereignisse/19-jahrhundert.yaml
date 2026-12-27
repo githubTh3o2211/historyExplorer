@@ -1,0 +1,432 @@
+- id: code-civil
+  titel: Napoleon wird Kaiser, der Code civil erscheint
+  zeit: '1804'
+  typ: wandel
+  themen: [politik, gesellschaft]
+  regionen: [europa]
+  orte: [paris]
+  gewicht: 2
+  kurz: Napoleon Bonaparte krönt sich zum Kaiser der Franzosen. Sein Gesetzbuch sichert Gleichheit vor dem Gesetz und Eigentum, ordnet Frauen aber den Männern unter.
+  ursachen:
+    - Wunsch nach Ordnung nach zehn Jahren Revolution
+    - Militärische Erfolge Napoleons
+  folgen:
+    - Feldzüge und abhängige Königreiche in großen Teilen Europas
+    - 1806 endet das Heilige Römische Reich
+  langfristig: Der Code civil beeinflusst das Recht in Europa, Lateinamerika und darüber hinaus.
+  einordnung:
+    - { art: umstritten, text: 'Vollendete Napoleon die Revolution oder beendete er sie? 1802 führte er die Sklaverei in den Kolonien wieder ein.' }
+  personen: [napoleon]
+  reiche: [frankreich-napoleon, heiliges-roemisches-reich]
+  quellen: [os2-7-4, os2-7-3]
+- id: verbot-sklavenhandel
+  titel: Großbritannien verbietet den Sklavenhandel
+  zeit: '1807'
+  typ: vertrag
+  themen: [gesellschaft, wirtschaft, politik]
+  regionen: [europa, subsahara, mittelamerika]
+  orte: [london]
+  gewicht: 2
+  kurz: Das britische Parlament verbietet den Handel mit versklavten Menschen. Die Sklaverei selbst endet in den meisten britischen Kolonien erst ab 1834.
+  ursachen:
+    - Widerstand und Aufstände der Versklavten
+    - Öffentliche Kampagnen, an denen auch Befreite wie Olaudah Equiano mitwirkten
+  folgen:
+    - Die britische Marine verfolgt Sklavenschiffe
+    - Der Handel nach Brasilien und Kuba geht illegal weiter
+  langfristig: Entschädigt wurden die Sklavenhalter, nicht die Versklavten. Brasilien schaffte die Sklaverei 1888 als letzter Staat Amerikas ab.
+  reiche: [britisches-empire]
+  quellen: [os2-10-3, os2-8-1]
+- id: unabhaengigkeit-lateinamerika
+  titel: Unabhängigkeitskriege in Lateinamerika
+  zeit: 1810–1826
+  typ: revolution
+  themen: [politik, krieg]
+  regionen: [suedamerika, mittelamerika]
+  orte: [caracas, ayacucho, lima, tenochtitlan]
+  gewicht: 1
+  kurz: Von Mexiko bis Argentinien lösen sich die spanischen Kolonien von Spanien. Simón Bolívar und José de San Martín führen Heere über die Anden.
+  vorgeschichte: In Amerika Geborene spanischer Herkunft, die Kreolen, sind reich, aber von hohen Ämtern oft ausgeschlossen. 1808 besetzt Napoleon Spanien.
+  ursachen:
+    - Machtvakuum durch Napoleons Einmarsch in Spanien
+    - Unmut über Steuern und Bevorzugung von Europäern
+    - Vorbilder in den USA und Haiti
+  verlauf: 1810 bilden sich eigene Regierungen, in Mexiko führt der Priester Hidalgo einen Aufstand von Bauern an. Nach Rückschlägen siegen die Unabhängigen 1824 bei Ayacucho in Peru.
+  folgen:
+    - Entstehung vieler Republiken
+    - Bolívars Großkolumbien zerfällt 1830
+    - Brasilien wird 1822 unter einem Kaiser aus dem portugiesischen Königshaus unabhängig
+  langfristig: Großgrundbesitz und Ungleichheit bleiben bestehen. Für Indigene und Versklavte ändert sich zunächst wenig.
+  personen: [bolivar]
+  reiche: [spanien]
+  quellen: [os2-8-3, os2-8-2, os2-8-4]
+- id: wiener-kongress
+  titel: Wiener Kongress
+  zeit: 9.1814 – 6.1815
+  typ: vertrag
+  themen: [politik]
+  regionen: [europa]
+  orte: [wien, waterloo]
+  gewicht: 1
+  kurz: Die Siegermächte und Frankreich ordnen Europa nach den Napoleonischen Kriegen neu. Ziel ist ein Gleichgewicht der Mächte.
+  vorgeschichte: Nach der Niederlage in Russland 1812 und bei Leipzig 1813 dankt Napoleon 1814 ab.
+  ursachen:
+    - Neuordnung der von Napoleon veränderten Grenzen
+    - Furcht der Fürsten vor neuen Revolutionen
+  verlauf: Unter Leitung Metternichs verhandeln Österreich, Russland, Preußen, Großbritannien und Frankreich. Während des Kongresses kehrt Napoleon zurück und wird bei Waterloo am 18. Juni 1815 endgültig geschlagen.
+  folgen:
+    - Gründung des Deutschen Bundes
+    - Preußen gewinnt das Rheinland, Russland den größten Teil Polens
+    - Zensur und Überwachung liberaler Bewegungen
+  langfristig: Fast 40 Jahre lang gibt es keinen Krieg zwischen den Großmächten. Forderungen nach Verfassung und Nation lassen sich aber nicht dauerhaft unterdrücken.
+  einordnung:
+    - { art: umstritten, text: 'Galt der Kongress lange als rückschrittlich, betonen neuere Arbeiten seine Leistung für den Frieden.' }
+  personen: [napoleon]
+  reiche: [frankreich-napoleon]
+  quellen: [lemo-wiener-kongress, os2-7-4]
+- id: industrialisierung
+  titel: Industrialisierung in Großbritannien
+  zeit: um 1760 – um 1840
+  typ: wandel
+  themen: [wirtschaft, wissenschaft, gesellschaft]
+  regionen: [europa]
+  orte: [manchester, london]
+  gewicht: 1
+  kurz: Maschinen, Kohle und Fabriken verändern zuerst in Großbritannien die Arbeit. Von dort breitet sich die Industrie nach Europa, Nordamerika und Japan aus.
+  vorgeschichte: Großbritannien verfügt über Kohle, Kapital aus dem Handel, eine ertragreiche Landwirtschaft und ein großes Kolonialreich. Baumwollstoffe aus Indien sind beliebt.
+  ursachen:
+    - Hohe Löhne und billige Kohle machen Maschinen lohnend
+    - Erfindungen für Spinnerei und Weberei
+    - Absatzmärkte und Rohstoffe aus Kolonien, darunter Baumwolle aus Sklavenarbeit
+  verlauf: James Watt verbessert ab 1769 die Dampfmaschine. Spinnmaschinen werden erst mit Wasser, dann mit Dampf betrieben. 1830 verbindet eine Eisenbahn Liverpool und Manchester.
+  folgen:
+    - Städte wachsen schneller als Wohnungen und Kanalisation
+    - Kinderarbeit und lange Arbeitstage
+    - Arbeiter organisieren sich, erste Schutzgesetze folgen
+  langfristig: Wohlstand und Lebenserwartung steigen auf lange Sicht stark. Zugleich beginnt der massenhafte Ausstoß von Kohlendioxid.
+  global: Die indische Textilherstellung verliert ihre Märkte. Der Abstand zwischen reichen und armen Weltregionen wächst.
+  einordnung:
+    - { art: umstritten, text: 'Warum Großbritannien und nicht das ebenfalls hoch entwickelte Jangtse-Delta voranging, ist eine der großen Debatten der Wirtschaftsgeschichte.' }
+  quellen: [universalis-industrie, os2-6-3, os2-10-1, os2-10-2, allen-industrie]
+- id: opiumkrieg
+  titel: Erster Opiumkrieg
+  zeit: 1839–1842
+  typ: krieg
+  themen: [krieg, wirtschaft, politik]
+  regionen: [ostasien, europa]
+  orte: [kanton, nanjing, hongkong]
+  gewicht: 1
+  kurz: China geht gegen den Opiumschmuggel britischer Händler vor. Großbritannien antwortet mit Krieg und erzwingt die Öffnung chinesischer Häfen.
+  vorgeschichte: Britische Händler kaufen Tee und Seide, China nimmt dafür fast nur Silber. Die Ostindien-Kompanie lässt in Indien Opium anbauen, das nach China geschmuggelt wird.
+  ursachen:
+    - Abfluss von Silber und wachsende Sucht in China
+    - Beschlagnahme und Vernichtung von über 1000 Tonnen Opium durch Kommissar Lin Zexu
+    - Britische Forderung nach freiem Handel
+  verlauf: Dampfschiffe und moderne Geschütze sind der chinesischen Küstenverteidigung überlegen. 1842 unterzeichnet China den Vertrag von Nanjing.
+  folgen:
+    - Öffnung von fünf Häfen, Entschädigung und Abtretung Hongkongs
+    - Weitere ungleiche Verträge mit anderen Mächten
+  langfristig: In China gilt der Krieg als Beginn eines „Jahrhunderts der Demütigung“. Hongkong kehrt 1997 zu China zurück.
+  einordnung:
+    - { art: gesichert, text: 'Der Krieg war auch im britischen Parlament umstritten. Der spätere Premierminister Gladstone verurteilte ihn scharf.' }
+  reiche: [qing, britisches-empire]
+  quellen: [us-opium1, fordham-lin, os2-9-3, rowe-qing]
+- id: waitangi
+  titel: Vertrag von Waitangi
+  zeit: 6.2.1840
+  typ: vertrag
+  themen: [politik, gesellschaft]
+  regionen: [ozeanien]
+  orte: [waitangi]
+  gewicht: 2
+  kurz: Māori-Oberhäupter und Vertreter der britischen Krone schließen einen Vertrag. Neuseeland wird britische Kolonie.
+  ursachen:
+    - Zunahme europäischer Siedler und Landkäufe
+    - Wunsch vieler Oberhäupter nach Ordnung und Schutz
+  folgen:
+    - Landverluste der Māori und Kriege in den folgenden Jahrzehnten
+  langfristig: Seit 1975 untersucht ein Tribunal Verstöße gegen den Vertrag. Er gilt heute als Gründungsdokument des Staates.
+  einordnung:
+    - { art: gesichert, text: 'Die beiden Sprachfassungen unterscheiden sich. Im englischen Text treten die Māori die Souveränität ab, im Māori-Text nur eine Form der Regierung.' }
+  reiche: [britisches-empire]
+  quellen: [os2-9-3, osterhammel-verwandlung]
+- id: revolution-1848
+  titel: Revolutionen von 1848
+  zeit: 1848–1849
+  typ: revolution
+  themen: [politik, gesellschaft]
+  regionen: [europa]
+  orte: [paris, wien, berlin, frankfurt, budapest]
+  gewicht: 1
+  kurz: In vielen Ländern Europas fordern Menschen Verfassungen, Freiheitsrechte und Nationalstaaten. In Frankfurt tagt das erste gesamtdeutsche Parlament.
+  vorgeschichte: 1845 bis 1847 verursachen Kartoffelfäule und Missernten Hunger und hohe Preise. Zensur und Polizei unterdrücken politische Debatten.
+  ursachen:
+    - Hunger und Arbeitslosigkeit
+    - Forderung nach Mitbestimmung
+    - Nationale Bewegungen in Deutschland, Italien, Ungarn und Polen
+  verlauf: Im Februar stürzt in Paris der König. Im März erreichen Aufstände Wien und Berlin. Die Nationalversammlung in der Paulskirche beschließt eine Verfassung mit Grundrechten und bietet dem preußischen König die Kaiserkrone an. Er lehnt ab.
+  folgen:
+    - Truppen schlagen die Bewegungen bis Sommer 1849 nieder
+    - Viele Beteiligte fliehen, oft nach Amerika
+    - In Österreich endet die bäuerliche Untertänigkeit
+  langfristig: Die Grundrechte der Paulskirche beeinflussen die Weimarer Verfassung und das Grundgesetz.
+  einordnung:
+    - { art: umstritten, text: 'Lange galt 1848 als gescheiterte Revolution. Heute werden auch bleibende Erfolge gesehen, etwa Vereine, Parteien und politische Presse.' }
+  personen: [marx]
+  quellen: [lemo-1848, os2-7-4, winkler-westen]
+- id: kommunistisches-manifest
+  titel: Manifest der Kommunistischen Partei
+  zeit: 2.1848
+  typ: kultur
+  themen: [politik, wirtschaft, gesellschaft]
+  regionen: [europa]
+  orte: [london]
+  gewicht: 2
+  kurz: Karl Marx und Friedrich Engels deuten die Geschichte als Abfolge von Klassenkämpfen und rufen die Arbeiter aller Länder zur Vereinigung auf.
+  ursachen:
+    - Elend vieler Arbeiter in der frühen Industrie
+    - Auseinandersetzung mit Philosophie, Ökonomie und Frühsozialismus
+  folgen:
+    - Zunächst geringe Wirkung
+    - Später Grundlage sozialistischer Parteien
+  langfristig: Im 20. Jahrhundert berufen sich Parteien mit sehr verschiedenen Zielen darauf, von demokratischen Sozialisten bis zu Diktaturen.
+  personen: [marx]
+  quellen: [sep-marx, os2-10-5, lemo-marx]
+- id: taiping
+  titel: Taiping-Aufstand
+  zeit: 1850–1864
+  typ: revolution
+  themen: [krieg, religion, gesellschaft]
+  regionen: [ostasien]
+  orte: [nanjing]
+  gewicht: 1
+  kurz: Hong Xiuquan, der sich für den jüngeren Bruder Jesu hält, gründet in Südchina ein „Himmlisches Reich“. Der Bürgerkrieg wird zu einem der opferreichsten der Geschichte.
+  vorgeschichte: Bevölkerungswachstum, Landmangel und die Niederlage im Opiumkrieg haben das Vertrauen in die Qing erschüttert.
+  ursachen:
+    - Armut und lokale Konflikte
+    - Schwäche des Staates
+    - Religiöse Heilserwartung und Versprechen von Landverteilung
+  verlauf: 1853 erobern die Taiping Nanjing und machen es zur Hauptstadt. Regionale Heere und ausländische Söldner helfen den Qing, die Stadt 1864 zurückzunehmen.
+  folgen:
+    - Schätzungen reichen von 20 bis 30 Millionen Toten, die meisten durch Hunger und Seuchen
+    - Regionale Machthaber gewinnen an Gewicht
+  langfristig: Die Regierung beginnt mit einer Politik der Selbststärkung durch westliche Technik.
+  global: Zur selben Zeit führen die USA ihren Bürgerkrieg. In China starben vermutlich ein Vielfaches an Menschen, in Europa ist der Krieg trotzdem wenig bekannt.
+  reiche: [qing]
+  quellen: [os2-9-4, rowe-qing, afe-taiping]
+- id: krimkrieg
+  titel: Krimkrieg
+  zeit: 1853–1856
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [europa, vorderasien]
+  orte: [konstantinopel]
+  gewicht: 3
+  kurz: Russland kämpft gegen das Osmanische Reich, Großbritannien, Frankreich und Sardinien und verliert.
+  ursachen:
+    - Russlands Streben nach Einfluss auf dem Balkan und an den Meerengen
+    - Streit um den Schutz heiliger Stätten in Palästina
+  folgen:
+    - Ende der 1815 geschaffenen Einigkeit der Großmächte
+    - Reformdruck in Russland
+  langfristig: Zeitungen berichten erstmals mit Telegrafie und Fotografien aus einem Krieg. Florence Nightingale und Mary Seacole machen die Verwundetenpflege bekannt.
+  reiche: [osmanen, russland]
+  quellen: [ebsco-krimkrieg, os2-11-1, os2-7-4, nam-krim]
+- id: indischer-aufstand
+  titel: Indischer Aufstand
+  zeit: 1857–1858
+  typ: revolution
+  themen: [krieg, politik]
+  regionen: [suedasien]
+  orte: [meerut, delhi]
+  gewicht: 1
+  kurz: Indische Soldaten der Ostindien-Kompanie erheben sich, viele Fürsten und Bauern schließen sich an. Großbritannien schlägt den Aufstand brutal nieder.
+  vorgeschichte: Die Kompanie hat Fürstentümer eingezogen, Steuern erhöht und in Traditionen eingegriffen.
+  ursachen:
+    - Empörung über Patronen, die mit Rinder- und Schweinefett eingerieben sein sollten
+    - Enteignung von Herrschern und Grundbesitzern
+    - Schlechtere Bedingungen für indische Soldaten
+  verlauf: Der Aufstand beginnt im Mai 1857 in Meerut. Die Aufständischen rufen den letzten Mogul Bahadur Schah zum Oberhaupt aus. Beide Seiten verüben Massaker.
+  folgen:
+    - Auflösung der Kompanieherrschaft, die britische Krone regiert direkt
+    - Ende der Moguldynastie
+  langfristig: 1885 wird der Indische Nationalkongress gegründet, der später die Unabhängigkeitsbewegung anführt.
+  einordnung:
+    - { art: deutung, text: 'Britische Darstellungen sprachen von „Meuterei“, indische vom „Ersten Unabhängigkeitskrieg“. Beide Namen enthalten ein Urteil.' }
+  reiche: [britisches-empire, mogul]
+  quellen: [os2-9-4, os2-9-3]
+- id: einigung-italiens
+  titel: Gründung des Königreichs Italien
+  zeit: 17.3.1861
+  typ: gruendung
+  themen: [politik, krieg]
+  regionen: [europa]
+  orte: [rom]
+  gewicht: 2
+  kurz: Aus sieben Staaten entsteht unter dem König von Sardinien-Piemont ein Nationalstaat.
+  ursachen:
+    - Diplomatie des Ministerpräsidenten Cavour
+    - Bündnis mit Frankreich gegen Österreich
+    - Zug Giuseppe Garibaldis durch Süditalien
+  folgen:
+    - 1866 kommt Venetien, 1870 Rom hinzu
+    - Im Süden kämpfen Truppen jahrelang gegen Aufständische
+  langfristig: Der Gegensatz zwischen Nord und Süd bleibt ein Dauerthema.
+  quellen: [os2-7-4]
+- id: aufhebung-leibeigenschaft
+  titel: Russland hebt die Leibeigenschaft auf
+  zeit: '1861'
+  typ: vertrag
+  themen: [gesellschaft, wirtschaft, politik]
+  regionen: [europa, zentralasien]
+  orte: [petersburg]
+  gewicht: 2
+  kurz: Zar Alexander II. entlässt über 20 Millionen Leibeigene in die persönliche Freiheit. Das Land müssen sie über Jahrzehnte abzahlen.
+  ursachen:
+    - Niederlage im Krimkrieg
+    - Angst vor Bauernaufständen
+  folgen:
+    - Viele Bauern bleiben arm und verschuldet
+    - Weitere Reformen bei Justiz, Heer und Verwaltung
+  langfristig: Unzufriedenheit auf dem Land trägt zu den Revolutionen von 1905 und 1917 bei.
+  reiche: [russland]
+  quellen: [os2-10-3]
+- id: amerikanischer-buergerkrieg
+  titel: Amerikanischer Bürgerkrieg
+  zeit: 12.4.1861 – 9.4.1865
+  datierung: Am 9. April 1865 kapituliert das wichtigste Heer des Südens. Die letzten Einheiten geben erst Wochen später auf.
+  typ: krieg
+  themen: [krieg, politik, gesellschaft]
+  regionen: [nordamerika]
+  orte: [washington]
+  gewicht: 1
+  kurz: Elf Südstaaten verlassen die Union, um die Sklaverei zu bewahren. Nach vier Jahren Krieg siegt der Norden, die Sklaverei wird abgeschafft.
+  vorgeschichte: Vier Millionen Menschen leben in Sklaverei. Um ihre Ausdehnung nach Westen wird seit Jahrzehnten gestritten.
+  ursachen:
+    - Streit um die Ausweitung der Sklaverei
+    - Wahl Abraham Lincolns 1860
+    - Vorstellung vom Recht der Einzelstaaten, die Union zu verlassen
+  verlauf: 1863 erklärt Lincoln die Versklavten in den aufständischen Gebieten für frei. Fast 200.000 Schwarze Soldaten und Matrosen kämpfen für die Union. 1865 kapituliert General Lee.
+  folgen:
+    - Mindestens 620.000 tote Soldaten
+    - Der 13. Zusatzartikel verbietet 1865 die Sklaverei
+    - Ermordung Lincolns wenige Tage nach Kriegsende
+  langfristig: Nach einer kurzen Zeit gleicher Rechte setzen die Südstaaten Rassentrennung und Wahlrechtsbeschränkungen durch. Erst die Bürgerrechtsbewegung bricht sie.
+  einordnung:
+    - { art: gesichert, text: 'Die Erklärungen der abtrünnigen Staaten nennen die Bewahrung der Sklaverei ausdrücklich als Grund. Die Behauptung, es sei nicht um Sklaverei gegangen, ist eine spätere Rechtfertigung.' }
+  personen: [lincoln]
+  reiche: [usa]
+  quellen: [na-emanzipation, na-13, whha-lincoln, mcpherson-buergerkrieg, nps-buergerkrieg]
+- id: meiji-restauration
+  titel: Meiji-Restauration
+  zeit: '1868'
+  typ: wandel
+  themen: [politik, wirtschaft, wissenschaft]
+  regionen: [ostasien]
+  orte: [kyoto, edo]
+  gewicht: 1
+  kurz: Reformer stürzen das Shogunat und setzen den jungen Kaiser Meiji an die Spitze des Staates. Japan wird in wenigen Jahrzehnten zur Industriemacht.
+  vorgeschichte: 1853 erzwingt der amerikanische Kommodore Perry mit Kriegsschiffen die Öffnung japanischer Häfen. Ungleiche Verträge folgen.
+  ursachen:
+    - Druck westlicher Mächte
+    - Unzufriedenheit in den Fürstentümern Satsuma und Chōshū
+    - Beispiel Chinas nach dem Opiumkrieg
+  verlauf: Nach kurzem Bürgerkrieg verlegt der Kaiser seinen Sitz nach Edo, das nun Tokio heißt. Stände und Fürstentümer werden abgeschafft, Schulpflicht und Wehrpflicht eingeführt.
+  folgen:
+    - Staat und Unternehmer bauen Eisenbahnen und Fabriken
+    - Verfassung von 1889 nach preußischem Vorbild
+    - Kriege gegen China und Russland
+  langfristig: Japan wird selbst Kolonialmacht in Taiwan und Korea.
+  global: Fast gleichzeitig entstehen mit Italien und dem Deutschen Reich neue Nationalstaaten in Europa.
+  einordnung:
+    - { art: deutung, text: 'Japan übernahm Vorbilder nicht einfach, sondern wählte aus und passte an. Die hohe Bildung der Edo-Zeit war eine wichtige Voraussetzung.' }
+  reiche: [japan]
+  quellen: [us-japan, os2-9-1, jansen-japan]
+- id: suezkanal
+  titel: Eröffnung des Suezkanals
+  zeit: 17.11.1869
+  typ: erfindung
+  themen: [wirtschaft, wissenschaft]
+  regionen: [nordafrika, vorderasien]
+  orte: [suez]
+  gewicht: 2
+  kurz: Eine Wasserstraße verbindet Mittelmeer und Rotes Meer. Der Seeweg zwischen Europa und Asien verkürzt sich um Tausende Kilometer.
+  ursachen:
+    - Interesse Frankreichs und Ägyptens am Welthandel
+    - Dampfschiffe brauchen kurze Wege und Kohlestationen
+  folgen:
+    - Zehntausende Ägypter wurden beim Bau zunächst zur Arbeit gezwungen, viele starben
+    - Hohe Schulden Ägyptens, 1882 besetzt Großbritannien das Land
+  langfristig: 1956 verstaatlicht Präsident Nasser den Kanal und löst die Suezkrise aus.
+  quellen: [os2-9-2, os2-9-3]
+- id: reichsgruendung
+  titel: Gründung des Deutschen Reiches
+  zeit: 18.1.1871
+  datierung: An diesem Tag wurde Wilhelm I. in Versailles zum Kaiser ausgerufen. Die Verträge galten bereits seit dem 1. Januar.
+  typ: gruendung
+  themen: [politik, krieg]
+  regionen: [europa]
+  orte: [versailles, berlin]
+  gewicht: 1
+  kurz: Nach drei Kriegen eint Preußen unter Otto von Bismarck die deutschen Staaten ohne Österreich. Wilhelm I. wird Kaiser.
+  vorgeschichte: Der Versuch einer Einigung von unten ist 1849 gescheitert. Preußen und Österreich konkurrieren um die Führung im Deutschen Bund.
+  ursachen:
+    - Wirtschaftliche Verflechtung im Zollverein
+    - Kriege gegen Dänemark 1864 und Österreich 1866
+    - Nationalbewegung
+    - Krieg gegen Frankreich 1870
+  verlauf: Eine von Bismarck gekürzte Depesche verschärft den Streit mit Frankreich. Süddeutsche Staaten kämpfen an Preußens Seite. Im Spiegelsaal von Versailles rufen Fürsten den Kaiser aus.
+  folgen:
+    - Frankreich verliert Elsass-Lothringen und zahlt Entschädigung
+    - Der Reichstag wird von Männern ab 25 Jahren gewählt, der Kanzler ist aber dem Kaiser verantwortlich
+  langfristig: Bismarck sichert das Reich durch Bündnisse. Nach seiner Entlassung 1890 wächst die Isolation Deutschlands.
+  einordnung:
+    - { art: umstritten, text: 'Ob das Kaiserreich einen „Sonderweg“ in die Diktatur ging, ist seit Jahrzehnten umstritten. Viele verweisen auf ähnliche Entwicklungen in anderen Ländern.' }
+  personen: [bismarck]
+  reiche: [deutsches-kaiserreich]
+  quellen: [lemo-reichsgruendung, lemo-bismarck, winkler-westen]
+- id: berliner-konferenz
+  titel: Berliner Afrika-Konferenz
+  zeit: 15.11.1884 – 26.2.1885
+  typ: vertrag
+  themen: [politik, wirtschaft]
+  regionen: [europa, subsahara]
+  orte: [berlin]
+  gewicht: 1
+  kurz: Europäische Mächte, das Osmanische Reich und die USA vereinbaren Regeln für die Aneignung Afrikas. Afrikaner sind nicht eingeladen.
+  vorgeschichte: Bis 1880 beschränken sich europäische Besitzungen meist auf Küstenorte. Chinin, Dampfschiffe und Schnellfeuerwaffen machen Vorstöße ins Innere möglich.
+  ursachen:
+    - Konkurrenz der europäischen Staaten
+    - Suche nach Rohstoffen und Absatzmärkten
+    - Rassistische Vorstellungen einer „Zivilisierungsmission“
+  verlauf: Auf Einladung Bismarcks verhandeln 14 Staaten über Handel am Kongo und Niger und über die Anerkennung neuer Besitzansprüche.
+  folgen:
+    - Beschleunigung der Eroberungen, um 1914 sind nur Äthiopien und Liberia unabhängig
+    - König Leopold II. erhält den Kongo als Privatbesitz, dort sterben durch Zwangsarbeit und Gewalt vermutlich Millionen
+  langfristig: Viele Kolonialgrenzen werden 1960 zu Staatsgrenzen, oft ohne Rücksicht auf gewachsene Zusammenhänge.
+  einordnung:
+    - { art: gesichert, text: 'Dass in Berlin Afrika mit dem Lineal aufgeteilt wurde, ist ein Mythos. Die meisten Grenzen entstanden in einzelnen Verträgen davor und danach.' }
+  personen: [bismarck]
+  reiche: [deutsches-kaiserreich, britisches-empire]
+  quellen: [os2-9-2, os2-9-3, osterhammel-kolonialismus, hochschild-kongo]
+- id: adua
+  titel: Schlacht von Adua
+  zeit: 1.3.1896
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [subsahara, europa]
+  orte: [adua]
+  gewicht: 1
+  kurz: Das äthiopische Heer unter Kaiser Menelik II. besiegt Italien. Äthiopien bleibt unabhängig.
+  vorgeschichte: Italien hat Eritrea besetzt. Im Vertrag von Wuchale steht in der italienischen Fassung etwas anderes als in der amharischen, nämlich ein Protektorat.
+  ursachen:
+    - Italiens Streben nach Kolonien
+    - Doppeldeutiger Vertrag
+    - Zusammenhalt der äthiopischen Fürsten und Einkauf moderner Waffen
+  verlauf: Etwa 100.000 Äthiopier stehen rund 17.000 Italienern und afrikanischen Hilfstruppen gegenüber. Kaiserin Taytu Betul ist an Führung und Versorgung beteiligt.
+  folgen:
+    - Italien erkennt die Unabhängigkeit Äthiopiens an
+    - Sturz der italienischen Regierung
+  langfristig: Adua wird zum Symbol des Widerstands gegen den Kolonialismus. 1935 überfällt das faschistische Italien Äthiopien erneut und setzt Giftgas ein.
+  reiche: [aethiopien]
+  quellen: [os2-9-4, os2-9-2, os2-9-3]

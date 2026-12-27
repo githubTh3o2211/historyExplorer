@@ -1,0 +1,463 @@
+- id: vasco-da-gama
+  titel: Vasco da Gama erreicht Indien
+  zeit: 5.1498
+  typ: entdeckung
+  themen: [wirtschaft, politik]
+  regionen: [europa, suedasien, subsahara]
+  orte: [lissabon, kalikut, kilwa]
+  gewicht: 2
+  kurz: Ein portugiesisches Geschwader umrundet Afrika und landet bei Kalikut. Europa hat nun einen Seeweg zu den Märkten Asiens.
+  ursachen:
+    - Wunsch nach direktem Zugang zu Gewürzen
+    - Jahrzehnte portugiesischer Fahrten entlang der afrikanischen Küste
+  folgen:
+    - Portugal besetzt mit Gewalt Häfen wie Goa, Malakka und Hormus
+    - Swahili-Städte wie Kilwa werden geplündert
+  langfristig: Der Handel im Indischen Ozean bleibt trotzdem überwiegend in den Händen asiatischer, arabischer und afrikanischer Kaufleute.
+  einordnung:
+    - { art: gesichert, text: 'Den Weg über das offene Meer von Ostafrika nach Indien wies ein ortskundiger Lotse. Der Indische Ozean war längst ein erschlossener Handelsraum.' }
+  quellen: [os2-2-1, os2-3-3]
+- id: thesen-luthers
+  titel: Luthers 95 Thesen
+  zeit: 31.10.1517
+  typ: kultur
+  themen: [religion, politik, kultur]
+  regionen: [europa]
+  orte: [wittenberg]
+  gewicht: 1
+  kurz: Der Mönch und Professor Martin Luther kritisiert den Ablasshandel. Aus dem Gelehrtenstreit wird die Reformation, die das westliche Christentum spaltet.
+  vorgeschichte: Kritik an Reichtum und Missständen der Kirche gibt es seit Langem, etwa bei Jan Hus, der 1415 verbrannt wurde.
+  ursachen:
+    - Verkauf von Ablassbriefen zur Finanzierung des Petersdoms und der Schulden des Mainzer Erzbischofs
+    - Luthers Überzeugung, dass allein der Glaube rettet
+    - Interesse von Fürsten an mehr Unabhängigkeit
+  verlauf: Luther schickt seine Thesen an den Erzbischof von Mainz. Gedruckt verbreiten sie sich in Wochen. 1521 weigert er sich auf dem Reichstag zu Worms, zu widerrufen, und übersetzt danach das Neue Testament.
+  folgen:
+    - Entstehung evangelischer Landeskirchen
+    - 1525 berufen sich aufständische Bauern auf die Bibel, Luther verurteilt sie scharf
+    - 1555 legt der Augsburger Religionsfrieden fest, dass Landesherren die Konfession bestimmen
+  langfristig: Weitere Richtungen entstehen, etwa durch Zwingli und Calvin. Die katholische Kirche antwortet mit eigenen Reformen auf dem Konzil von Trient.
+  global: Zwei Jahre später beginnt Cortés den Eroberungszug in Mexiko. Missionare tragen den Streit der Konfessionen in alle Welt.
+  einordnung:
+    - { art: umstritten, text: 'Ob Luther die Thesen wirklich an die Kirchentür schlug, ist nicht sicher. Der Brief an den Erzbischof vom selben Tag ist erhalten.' }
+    - { art: gesichert, text: 'Luther verfasste später hasserfüllte Schriften gegen Juden, auf die sich auch Nationalsozialisten beriefen.' }
+  personen: [luther]
+  reiche: [heiliges-roemisches-reich]
+  quellen: [fordham-luther, sep-luther, os2-5-1]
+- id: fall-tenochtitlans
+  titel: Eroberung des Aztekenreiches
+  zeit: 1519 – 13.8.1521
+  typ: krieg
+  themen: [krieg, politik, gesellschaft]
+  regionen: [mittelamerika]
+  orte: [veracruz, tenochtitlan]
+  gewicht: 1
+  kurz: Hernán Cortés und vor allem seine Zehntausenden indigenen Verbündeten erobern Tenochtitlan. Spanien errichtet das Vizekönigreich Neuspanien.
+  vorgeschichte: Das Aztekenreich verlangt von unterworfenen Städten Tribut und Gefangene. Tlaxcala hat sich seine Unabhängigkeit bewahrt.
+  ursachen:
+    - Spanische Gier nach Gold und Land
+    - Feindschaft indigener Staaten gegen die Azteken
+    - Pocken, gegen die in Amerika niemand immun ist
+  verlauf: Moctezuma empfängt die Spanier in der Stadt und wird gefangen gesetzt. Nach einem Massaker im Tempel müssen sie 1520 fliehen. Mit Schiffen und Verbündeten belagern sie die Stadt 75 Tage lang, während die Pocken wüten.
+  folgen:
+    - Zerstörung der Stadt und Bau von Mexiko-Stadt auf den Trümmern
+    - Zwangsarbeit und Mission
+    - Weitere Seuchen, die Bevölkerung Zentralmexikos sinkt bis 1600 vermutlich um mehr als drei Viertel
+  langfristig: Indigene Gemeinschaften behalten Sprachen und Land in Teilen, klagen vor spanischen Gerichten und prägen die Gesellschaft Mexikos bis heute.
+  einordnung:
+    - { art: gesichert, text: 'Die Mehrheit der Angreifer waren Indigene, vor allem Tlaxcalteken. Die Rede von wenigen Hundert Spaniern, die ein Reich stürzten, stimmt so nicht.' }
+    - { art: umstritten, text: 'Dass die Azteken Cortés für den zurückkehrenden Gott Quetzalcoatl hielten, steht erst in späteren Texten. Die meisten Fachleute halten es für eine nachträgliche Legende.' }
+  personen: [moctezuma]
+  reiche: [azteken, spanien]
+  quellen: [os2-5-2, os2-6-1, restall-mythen, berdan-azteken]
+- id: panipat-1526
+  titel: Babur begründet das Mogulreich
+  zeit: 21.4.1526
+  typ: gruendung
+  themen: [krieg, politik]
+  regionen: [suedasien, zentralasien]
+  orte: [panipat, delhi, agra]
+  gewicht: 1
+  kurz: Babur, ein Nachfahre Timurs und Dschingis Khans, besiegt bei Panipat den Sultan von Delhi. In Indien entsteht eines der reichsten Reiche der Welt.
+  vorgeschichte: Babur hat seine Heimat Fergana verloren und regiert von Kabul aus. Das Sultanat von Delhi ist durch Adelsstreit geschwächt.
+  ursachen:
+    - Uneinigkeit im Sultanat von Delhi
+    - Feldgeschütze und Musketen im Heer Baburs
+  verlauf: Mit einem deutlich kleineren Heer schlägt Babur Sultan Ibrahim Lodi. Sein Sohn Humayun verliert das Reich zeitweise, sein Enkel Akbar baut es ab 1556 dauerhaft auf.
+  folgen:
+    - Akbar bindet hinduistische Fürsten ein und schafft die Sondersteuer für Nichtmuslime ab
+    - Persische, zentralasiatische und indische Kultur verbinden sich
+  langfristig: Um 1700 beherrschen die Moguln fast ganz Indien. Danach gewinnen Regionalstaaten und schließlich die Britische Ostindien-Kompanie die Oberhand.
+  reiche: [mogul, delhi]
+  quellen: [os2-4-1, os2-2-1, richards-mogul]
+- id: cajamarca-1532
+  titel: Gefangennahme des Inka Atahualpa
+  zeit: 16.11.1532
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [suedamerika]
+  orte: [cajamarca, cusco, lima]
+  gewicht: 1
+  kurz: Francisco Pizarro nimmt den Inkaherrscher Atahualpa in einem Hinterhalt gefangen. Die Eroberung Perus beginnt.
+  vorgeschichte: Eine Seuche, vermutlich Pocken, tötet den Herrscher Huayna Capac. Seine Söhne Huáscar und Atahualpa führen Krieg um den Thron.
+  ursachen:
+    - Bürgerkrieg im Inkareich
+    - Goldgier und Eroberungswille der Spanier
+    - Unterstützung durch Völker, die die Inka unterworfen hatten
+  verlauf: In Cajamarca überfallen 168 Spanier das unbewaffnete Gefolge und töten Tausende. Atahualpa füllt einen Raum mit Gold als Lösegeld und wird 1533 trotzdem hingerichtet.
+  folgen:
+    - Einzug in Cusco 1533 und Gründung von Lima 1535
+    - In Vilcabamba besteht ein Inkastaat bis 1572
+  langfristig: Ab 1545 wird das Silber von Potosí unter Zwangsarbeit abgebaut. Es finanziert Spaniens Kriege und gelangt bis nach China.
+  einordnung:
+    - { art: gesichert, text: 'Das Reich zerfiel nicht an einem Tag. Der Widerstand der Inka dauerte noch 40 Jahre.' }
+  personen: [atahualpa]
+  reiche: [inka, spanien]
+  quellen: [os2-6-1, os2-5-2, altroy-inka]
+- id: kopernikus
+  titel: Kopernikus veröffentlicht sein Weltbild
+  zeit: '1543'
+  typ: erfindung
+  themen: [wissenschaft, kultur]
+  regionen: [europa]
+  orte: [nuernberg]
+  gewicht: 2
+  kurz: In „De revolutionibus“ beschreibt Nikolaus Kopernikus die Sonne statt der Erde als Mitte der Planetenbahnen.
+  ursachen:
+    - Ungenauigkeiten und Umständlichkeit des alten Weltmodells
+    - Neue Ausgaben antiker Schriften und Methoden islamischer Astronomen
+  folgen:
+    - Zunächst wenig Aufsehen außerhalb der Fachwelt
+    - 1616 setzt die katholische Kirche das Werk bis zur Korrektur auf den Index
+  langfristig: Kepler, Galilei und Newton bauen darauf auf. Die Naturwissenschaft stützt sich immer mehr auf Beobachtung und Mathematik.
+  einordnung:
+    - { art: umstritten, text: 'Ob es eine „Wissenschaftliche Revolution“ gab oder einen langen Wandel mit vielen Wurzeln, auch außerhalb Europas, wird diskutiert.' }
+  quellen: [sep-kopernikus]
+- id: konzil-trient
+  titel: Konzil von Trient
+  zeit: 1545–1563
+  typ: kultur
+  themen: [religion]
+  regionen: [europa]
+  orte: [trient]
+  gewicht: 3
+  kurz: Die katholische Kirche klärt ihre Lehre gegenüber den Protestanten und beschließt Reformen.
+  ursachen:
+    - Ausbreitung der Reformation
+    - Forderungen nach besserer Ausbildung und Amtsführung der Geistlichen
+  folgen:
+    - Priesterseminare und strengere Aufsicht
+    - Neue Orden wie die Jesuiten gründen Schulen und missionieren weltweit
+  quellen: [ebsco-trient, os2-5-1]
+- id: tondibi
+  titel: Marokko besiegt das Songhai-Reich
+  zeit: 3.1591
+  typ: krieg
+  themen: [krieg, wirtschaft]
+  regionen: [subsahara, nordafrika]
+  orte: [tondibi, gao, timbuktu]
+  gewicht: 2
+  kurz: Ein marokkanisches Heer mit Feuerwaffen durchquert die Sahara und schlägt bei Tondibi das weit größere Heer von Songhai.
+  ursachen:
+    - Marokkos Sultan will Gold und Salzhandel kontrollieren
+    - Thronstreit in Songhai
+  folgen:
+    - Zerfall des größten Reiches Westafrikas in kleinere Staaten
+    - Gelehrte aus Timbuktu werden nach Marokko verschleppt
+  langfristig: Der Fernhandel verlagert sich teilweise an die Atlantikküste, wo auch der Sklavenhandel wächst.
+  reiche: [songhai]
+  quellen: [os2-3-2, gomez-westafrika]
+- id: tokugawa-shogunat
+  titel: Tokugawa Ieyasu wird Shogun
+  zeit: '1603'
+  typ: wandel
+  themen: [politik, gesellschaft]
+  regionen: [ostasien]
+  orte: [edo, kyoto]
+  gewicht: 2
+  kurz: Nach über hundert Jahren Bürgerkrieg eint Tokugawa Ieyasu Japan. Seine Familie regiert bis 1868 von Edo aus.
+  ursachen:
+    - Vorarbeit der Einiger Oda Nobunaga und Toyotomi Hideyoshi
+    - Sieg Ieyasus bei Sekigahara 1600
+  folgen:
+    - Fürsten müssen regelmäßig in Edo leben und ihre Familien dort lassen
+    - Das Christentum wird verboten, Kontakte zu Europa beschränken sich auf Niederländer in Nagasaki
+  langfristig: Frieden, Städte und Bildung wachsen. Edo zählt im 18. Jahrhundert rund eine Million Einwohner.
+  einordnung:
+    - { art: deutung, text: 'Japan war nicht völlig „abgeschlossen“. Der Handel mit China, Korea und Ryūkyū lief kontrolliert weiter.' }
+  reiche: [japan]
+  quellen: [os2-2-3, jansen-japan]
+- id: jamestown-1619
+  titel: Verschleppte Afrikaner in Virginia
+  zeit: 8.1619
+  typ: verbrechen
+  themen: [gesellschaft, wirtschaft]
+  regionen: [nordamerika, subsahara]
+  orte: [jamestown]
+  gewicht: 2
+  kurz: Ein englisches Kaperschiff bringt gut zwanzig verschleppte Menschen aus Angola in die Kolonie Virginia. Sie werden gegen Lebensmittel eingetauscht.
+  ursachen:
+    - Bedarf an Arbeitskräften für den Tabakanbau
+    - Bereits bestehender Sklavenhandel der Portugiesen
+  folgen:
+    - Gesetze machen Sklaverei im Lauf des 17. Jahrhunderts erblich und an Hautfarbe gebunden
+  langfristig: Bis 1865 bleibt die Sklaverei in Teilen der USA erlaubt. Ihre Folgen prägen das Land bis heute.
+  einordnung:
+    - { art: gesichert, text: 'Schon im 16. Jahrhundert lebten versklavte Afrikaner in spanischen Kolonien Nordamerikas. 1619 markiert den Beginn in den englischen Kolonien.' }
+  quellen: [os2-6-1, os2-5-4]
+- id: sklavenhandel
+  titel: Transatlantischer Sklavenhandel
+  zeit: um 1501 – 1866
+  datierung: Die Datenbank der Sklavenfahrten reicht bis 1866. Die letzte Ankunft auf Kuba wird auch auf 1867 datiert.
+  typ: verbrechen
+  themen: [wirtschaft, gesellschaft]
+  regionen: [subsahara, suedamerika, mittelamerika, nordamerika, europa]
+  orte: [elmina, goree, salvador, lissabon]
+  gewicht: 1
+  kurz: Rund 12,5 Millionen Menschen aus Afrika werden auf Schiffe nach Amerika gezwungen. Fast zwei Millionen sterben schon auf der Überfahrt.
+  vorgeschichte: Sklaverei gibt es in vielen Gesellschaften, auch im Handel durch die Sahara und über den Indischen Ozean. Neu sind Ausmaß, Plantagenwirtschaft und die rassistische Begründung.
+  ursachen:
+    - Gewinne aus Zucker, Tabak, Baumwolle und Bergbau
+    - Zusammenbruch der indigenen Bevölkerung Amerikas
+    - Beteiligung afrikanischer Händler und Herrscher, die Gefangene gegen Waffen, Stoffe und Metall verkaufen
+  verlauf: Portugal beginnt, später folgen Spanien, England, Frankreich, die Niederlande, Dänemark und andere. Der Höhepunkt liegt im 18. Jahrhundert. Die meisten Verschleppten kommen nach Brasilien und in die Karibik.
+  folgen:
+    - Kriege und Entvölkerung in Teilen Afrikas
+    - Reichtum für Hafenstädte, Banken und Plantagenbesitzer
+    - Widerstand durch Flucht, Aufstände und eigene Gemeinschaften
+  langfristig: Rassistische Vorstellungen, die den Handel rechtfertigen sollten, überdauern seine Abschaffung. Die Kulturen Amerikas sind ohne die Nachfahren der Verschleppten nicht zu denken.
+  einordnung:
+    - { art: gesichert, text: 'Die Zahlen beruhen auf einer Datenbank mit über 36.000 dokumentierten Fahrten.' }
+    - { art: umstritten, text: 'Wie viel der Sklavenhandel zur Industrialisierung Großbritanniens beitrug, wird seit den 1940er-Jahren diskutiert.' }
+  quellen: [gale-sklavenhandel, pbs-slavevoyages, os2-5-4, os2-3-4, patterson-sklaverei]
+- id: westfaelischer-frieden
+  titel: Westfälischer Frieden
+  zeit: 24.10.1648
+  typ: vertrag
+  themen: [politik, religion]
+  regionen: [europa]
+  orte: [muenster]
+  gewicht: 1
+  kurz: Verträge in Münster und Osnabrück beenden den Dreißigjährigen Krieg.
+  vorgeschichte: Der Krieg hat Teile Mitteleuropas verwüstet. Über Jahre verhandeln Gesandte fast aller europäischen Mächte, während weitergekämpft wird.
+  ursachen:
+    - Erschöpfung aller Kriegsparteien
+    - Einsicht, dass keine Seite einen vollständigen Sieg erreichen kann
+  verlauf: Katholiken und Protestanten verhandeln wegen Rang- und Glaubensfragen in zwei Städten. Am 24. Oktober 1648 werden die Verträge unterzeichnet.
+  folgen:
+    - Auch Reformierte werden im Reich anerkannt
+    - Reichsstände dürfen Bündnisse schließen, aber nicht gegen Kaiser und Reich
+    - Schweiz und Niederlande sind unabhängig
+  langfristig: Der Friedenskongress wird Vorbild für spätere Verhandlungen zwischen vielen Staaten.
+  einordnung:
+    - { art: umstritten, text: 'In der Politikwissenschaft gilt 1648 als Geburtsstunde souveräner Staaten. Historiker halten das für überzeichnet, denn das Reich mit seinen gestuften Rechten bestand weiter.' }
+  reiche: [heiliges-roemisches-reich]
+  quellen: [avalon-westfalen, os2-5-1, wilson-hrr]
+- id: qing-gruendung
+  titel: Mandschu erobern Peking
+  zeit: '1644'
+  typ: wandel
+  themen: [politik, krieg]
+  regionen: [ostasien]
+  orte: [peking]
+  gewicht: 2
+  kurz: Rebellen stürzen die Ming-Dynastie. Mandschu aus dem Nordosten vertreiben sie und begründen die Qing-Dynastie.
+  ursachen:
+    - Kältewellen, Missernten und leere Staatskassen
+    - Aufstände im Inneren
+    - Bündnis eines Ming-Generals mit den Mandschu
+  folgen:
+    - Jahrzehnte blutiger Kämpfe im Süden
+    - Männer müssen als Zeichen der Unterwerfung den Zopf tragen
+  langfristig: Unter Kangxi, Yongzheng und Qianlong wächst China auf seine größte Ausdehnung. Die Bevölkerung steigt bis 1800 auf rund 300 Millionen.
+  global: Die Krisen des 17. Jahrhunderts treffen viele Länder zugleich. Fachleute sehen einen Zusammenhang mit einer Kaltphase des Klimas.
+  reiche: [ming, qing]
+  quellen: [afe-china, os2-2-3, rowe-qing]
+- id: wien-1683
+  titel: Zweite Belagerung Wiens
+  zeit: 7.1683 – 12.9.1683
+  typ: krieg
+  themen: [krieg]
+  regionen: [europa]
+  orte: [wien]
+  gewicht: 3
+  kurz: Ein osmanisches Heer belagert Wien zwei Monate lang. Ein Entsatzheer unter dem polnischen König Jan Sobieski schlägt es zurück.
+  ursachen:
+    - Konkurrenz zwischen Habsburgern und Osmanen um Ungarn
+  folgen:
+    - Habsburg erobert bis 1699 Ungarn und Siebenbürgen
+  einordnung:
+    - { art: deutung, text: 'Das Ereignis wurde oft als Rettung des Abendlands gedeutet. Tatsächlich kämpften auch Christen auf osmanischer Seite, und Frankreich hielt sich bewusst heraus.' }
+  reiche: [osmanen]
+  quellen: [os2-4-2, finkel-osmanen]
+- id: newton-principia
+  titel: Newtons „Principia“
+  zeit: '1687'
+  typ: erfindung
+  themen: [wissenschaft]
+  regionen: [europa]
+  orte: [london]
+  gewicht: 2
+  kurz: Isaac Newton erklärt den Fall eines Apfels und die Bahn des Mondes mit demselben Gesetz der Schwerkraft.
+  ursachen:
+    - Vorarbeiten von Kepler, Galilei und Descartes
+    - Austausch der Gelehrten in der Royal Society
+  folgen:
+    - Vorhersagen über Planeten, Kometen und Gezeiten werden möglich
+    - Vorbild für eine Wissenschaft aus Messung und Mathematik
+  langfristig: Aufklärer übertragen die Idee von allgemeinen Gesetzen auf Gesellschaft und Staat.
+  personen: [newton]
+  quellen: [sep-newton]
+- id: glorious-revolution
+  titel: Glorious Revolution
+  zeit: 1688–1689
+  typ: revolution
+  themen: [politik, religion]
+  regionen: [europa]
+  orte: [london]
+  gewicht: 2
+  kurz: Das englische Parlament ersetzt Jakob II. durch Wilhelm und Maria. Die Bill of Rights begrenzt die Macht der Krone.
+  ursachen:
+    - Furcht vor einer katholischen und absolutistischen Monarchie
+    - Lange Konflikte zwischen König und Parlament seit dem Bürgerkrieg
+  folgen:
+    - Ohne Parlament keine Steuern und kein stehendes Heer im Frieden
+    - Krieg in Irland und Benachteiligung der Katholiken
+  langfristig: Großbritannien wird Vorbild einer parlamentarischen Monarchie. Wählen dürfen aber lange nur wenige Männer mit Besitz.
+  quellen: [os2-7-1, royal-wilhelm-maria]
+- id: encyclopedie
+  titel: Beginn der Encyclopédie
+  zeit: '1751'
+  typ: kultur
+  themen: [kultur, wissenschaft]
+  regionen: [europa]
+  orte: [paris]
+  gewicht: 2
+  kurz: Denis Diderot und Jean d’Alembert beginnen ein Werk, das alles Wissen der Zeit sammeln und kritisch prüfen soll. Es wird zum Symbol der Aufklärung.
+  ursachen:
+    - Vertrauen auf Vernunft statt Überlieferung
+    - Wachsende Leserschaft in Städten und Salons
+  folgen:
+    - Zensur und zeitweiliges Verbot
+    - Verbreitung in ganz Europa
+  langfristig: Aufklärer fordern Toleranz, Bildung und Gewaltenteilung. Viele schließen Frauen und Kolonisierte davon aus. Mary Wollstonecraft und andere widersprechen.
+  einordnung:
+    - { art: umstritten, text: 'Die Aufklärung brachte Ideen von Menschenrechten hervor und zugleich frühe Rassentheorien. Wie beides zusammenhängt, wird intensiv diskutiert.' }
+  quellen: [sep-aufklaerung, os2-7-1]
+- id: plassey
+  titel: Schlacht bei Plassey
+  zeit: 23.6.1757
+  typ: krieg
+  themen: [krieg, wirtschaft, politik]
+  regionen: [suedasien, europa]
+  orte: [plassey, kalkutta]
+  gewicht: 2
+  kurz: Truppen der Britischen Ostindien-Kompanie besiegen den Nawab von Bengalen, weil dessen Heerführer zuvor zum Gegner übergelaufen ist.
+  ursachen:
+    - Handelsprivilegien und Befestigungen der Kompanie
+    - Rivalität zwischen Großbritannien und Frankreich
+    - Absprachen mit bengalischen Bankiers und Adligen
+  folgen:
+    - 1765 erhält die Kompanie das Recht, in Bengalen Steuern einzutreiben
+    - 1769 bis 1770 sterben bei einer Hungersnot vermutlich Millionen Menschen
+  langfristig: Ein Handelsunternehmen wird zur Territorialmacht. Bis Mitte des 19. Jahrhunderts beherrscht es große Teile Indiens.
+  reiche: [mogul, britisches-empire]
+  quellen: [os2-6-2, darwin-tamerlan]
+- id: cook-australien
+  titel: Britische Kolonie in Australien
+  zeit: 26.1.1788
+  typ: gruendung
+  themen: [politik, gesellschaft]
+  regionen: [ozeanien, europa]
+  orte: [botany-bay]
+  gewicht: 2
+  kurz: Die Erste Flotte bringt Sträflinge und Soldaten an die Bucht von Sydney. James Cook hatte die Ostküste 1770 für Großbritannien beansprucht.
+  vorgeschichte: Aboriginal-Gesellschaften leben seit mindestens 50.000 Jahren auf dem Kontinent, mit Hunderten Sprachen und engen Bindungen an ihr Land.
+  ursachen:
+    - Überfüllte britische Gefängnisse nach dem Verlust der Kolonien in Nordamerika
+    - Strategische Interessen im Pazifik
+  folgen:
+    - Vertreibung, Gewalt und eingeschleppte Krankheiten
+    - Entstehung einer Siedlergesellschaft
+  langfristig: Großbritannien behandelte das Land rechtlich wie unbewohnt. Erst 1992 verwarf das höchste Gericht Australiens diese Lehre im Fall Mabo.
+  einordnung:
+    - { art: deutung, text: 'Der 26. Januar ist Australiens Nationalfeiertag. Viele Aboriginal People begehen ihn als Tag der Trauer oder „Invasion Day“.' }
+  reiche: [britisches-empire]
+  quellen: [os2-9-2, os2-9-3]
+- id: unabhaengigkeit-usa
+  titel: Unabhängigkeitserklärung der USA
+  zeit: 4.7.1776
+  typ: revolution
+  themen: [politik]
+  regionen: [nordamerika, europa]
+  orte: [philadelphia]
+  gewicht: 1
+  kurz: Dreizehn britische Kolonien erklären sich für unabhängig und begründen das mit unveräußerlichen Rechten der Menschen.
+  vorgeschichte: Nach dem Siebenjährigen Krieg verlangt London von den Kolonien neue Steuern. Dort sind sie nicht im Parlament vertreten.
+  ursachen:
+    - Steuern und Handelsverbote ohne Mitsprache
+    - Selbstverwaltung und Ideen der Aufklärung
+    - Verbot, westlich der Appalachen zu siedeln
+  verlauf: 1775 beginnen Kämpfe bei Lexington. Der Kongress nimmt am 4. Juli 1776 die vor allem von Thomas Jefferson verfasste Erklärung an. Mit französischer Hilfe gewinnen die Kolonien den Krieg, 1783 erkennt Großbritannien sie an.
+  folgen:
+    - 1787 entsteht die Verfassung mit Gewaltenteilung
+    - Indigene Nationen verlieren Land und Schutz
+    - Die Sklaverei bleibt in vielen Staaten bestehen
+  langfristig: Die Erklärung wird Vorbild für Bewegungen in aller Welt, auch für Frauenrechtlerinnen und Gegner der Sklaverei.
+  einordnung:
+    - { art: gesichert, text: 'Jefferson, der „alle Menschen sind gleich geschaffen“ schrieb, hielt im Lauf seines Lebens über 600 Menschen als Sklaven.' }
+  reiche: [britisches-empire]
+  quellen: [na-unabhaengigkeit, os2-7-3]
+- id: franzoesische-revolution
+  titel: Französische Revolution
+  zeit: 1789–1799
+  typ: revolution
+  themen: [politik, gesellschaft]
+  regionen: [europa]
+  orte: [paris, versailles]
+  gewicht: 1
+  kurz: Die Bevölkerung Frankreichs stürzt die alte Ordnung aus König, Adel und Kirche. Die Revolution verkündet Menschenrechte und endet nach Terror und Krieg in der Herrschaft Napoleons.
+  vorgeschichte: Der Staat ist bankrott, unter anderem durch die Hilfe für die amerikanischen Kolonien. Adel und Kirche zahlen kaum Steuern. 1788 fällt die Ernte schlecht aus.
+  ursachen:
+    - Staatsschulden und ungerechte Steuern
+    - Hohe Brotpreise
+    - Kritik der Aufklärung an Vorrechten der Geburt
+    - Unentschlossenheit des Königs
+  verlauf: Im Juni 1789 erklären sich Vertreter des Dritten Standes zur Nationalversammlung. Am 14. Juli stürmen Pariser die Bastille. Im August folgt die Erklärung der Menschen- und Bürgerrechte. 1792 wird Frankreich Republik, 1793 der König hingerichtet. In der Zeit des Terrors sterben Zehntausende.
+  folgen:
+    - Abschaffung der Feudalrechte
+    - Kriege gegen die Monarchien Europas
+    - 1799 übernimmt Napoleon durch einen Staatsstreich die Macht
+  langfristig: 'Begriffe wie links und rechts, Nation und Bürger erhalten ihre politische Bedeutung. Revolutionäre in aller Welt berufen sich auf 1789.'
+  global: In der Kolonie Saint-Domingue nehmen versklavte Menschen die Freiheitsversprechen beim Wort und erkämpfen Haitis Unabhängigkeit.
+  einordnung:
+    - { art: umstritten, text: 'Ältere Deutungen sahen eine Revolution des Bürgertums gegen den Adel. Andere betonen politische Kultur, Finanzkrise oder Zufälle.' }
+    - { art: gesichert, text: 'Frauen spielten eine wichtige Rolle, erhielten aber kein Wahlrecht. Olympe de Gouges forderte 1791 gleiche Rechte und wurde 1793 hingerichtet.' }
+  personen: [napoleon]
+  reiche: [frankreich-napoleon]
+  quellen: [avalon-menschenrechte, os2-7-3, us-frankreich]
+- id: haitianische-revolution
+  titel: Haitianische Revolution
+  zeit: 22.8.1791 – 1.1.1804
+  typ: revolution
+  themen: [politik, gesellschaft, krieg]
+  regionen: [mittelamerika]
+  orte: [cap-francais]
+  gewicht: 1
+  kurz: Versklavte Menschen in Saint-Domingue erheben sich, besiegen Frankreich und gründen Haiti, den ersten von ehemals Versklavten geschaffenen Staat Amerikas.
+  vorgeschichte: Saint-Domingue ist Frankreichs reichste Kolonie. Rund 500.000 Versklavte arbeiten unter mörderischen Bedingungen für Zucker und Kaffee.
+  ursachen:
+    - Brutalität der Sklaverei
+    - Rechtlosigkeit freier Farbiger
+    - Ideen und Machtkämpfe der Französischen Revolution
+  verlauf: Der Aufstand beginnt im August 1791. 1794 schafft Frankreich die Sklaverei ab. Toussaint Louverture wird zum führenden General, 1802 von Napoleon gefangen genommen und stirbt in Haft. Dessalines besiegt das französische Heer.
+  folgen:
+    - Unabhängigkeit am 1. Januar 1804
+    - Tötung vieler verbliebener Weißer
+    - Isolation durch Staaten mit Sklaverei
+  langfristig: 1825 zwingt Frankreich Haiti zu einer riesigen Entschädigung für die ehemaligen Sklavenhalter. Die Schulden belasten das Land bis ins 20. Jahrhundert.
+  global: Napoleon gibt seine Pläne in Amerika auf und verkauft 1803 Louisiana an die USA.
+  einordnung:
+    - { art: deutung, text: 'Der Historiker Michel-Rolph Trouillot zeigte, wie die Revolution in europäischen Darstellungen lange verschwiegen wurde.' }
+  personen: [toussaint, napoleon]
+  quellen: [us-haiti, os2-7-3, dubois-haiti]

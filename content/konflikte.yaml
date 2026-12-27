@@ -1,0 +1,643 @@
+- id: perserkriege
+  titel: Perserkriege
+  zeit: 499–449 v. Chr.
+  art: krieg
+  regionen: [europa, vorderasien]
+  kurz: Griechische Stadtstaaten wehren zwei Angriffe des Perserreichs ab.
+  ausgangslage: Die Griechenstädte in Kleinasien stehen unter persischer Herrschaft. 499 v. Chr. erheben sie sich, Athen schickt Hilfe.
+  ursachen:
+    - Aufstand der ionischen Städte
+    - Persische Ausdehnung in der Ägäis
+    - Strafe für Athens Einmischung
+  parteien:
+    - { name: 'Perserreich', interesse: 'Sicherung der Westgrenze und der Ägäis' }
+    - { name: 'Athen, Sparta und Verbündete', interesse: 'Wahrung der Selbstständigkeit' }
+    - { name: 'Griechische Städte auf persischer Seite, etwa Theben', interesse: 'Schutz und Vorteile gegenüber Nachbarn' }
+  phasen:
+    - { zeit: '499–494 v. Chr.', titel: 'Ionischer Aufstand', text: 'Der Aufstand scheitert, Milet wird zerstört.' }
+    - { zeit: '490 v. Chr.', titel: 'Schlacht bei Marathon', text: 'Die Athener schlagen ein persisches Landungsheer zurück.', ereignis: schlacht-marathon }
+    - { zeit: '480 v. Chr.', titel: 'Thermopylen und Salamis', text: 'Xerxes nimmt Athen ein, verliert aber in der Meerenge von Salamis seine Flotte.', wende: true }
+    - { zeit: '479 v. Chr.', titel: 'Plataiai', text: 'Ein gemeinsames griechisches Heer besiegt die Perser an Land.' }
+  frieden: Ob um 449 v. Chr. ein förmlicher Friede geschlossen wurde, der Kallias-Friede, ist umstritten.
+  folgen:
+    - Athen gründet den Attischen Seebund
+    - Der Gegensatz zu Sparta wächst
+  langfristig: Die Vorstellung eines Gegensatzes zwischen freiem Westen und despotischem Osten geht auch auf diese Kriege zurück und verzerrt den Blick bis heute.
+  zivil: Athen wurde geräumt und niedergebrannt. Bewohner Milets wurden getötet oder umgesiedelt.
+  karten: [-500, -400]
+  einordnung:
+    - { art: gesichert, text: 'Fast alle Berichte stammen von Griechen, vor allem von Herodot. Seine Zahl von Millionen persischer Soldaten ist unmöglich.' }
+  personen: [dareios]
+  reiche: [achaemeniden]
+  quellen: [os1-6-2, livius-marathon, briant-persien]
+- id: punische-kriege
+  titel: Punische Kriege
+  zeit: 264–146 v. Chr.
+  art: krieg
+  regionen: [europa, nordafrika]
+  kurz: In drei Kriegen verdrängt Rom Karthago als stärkste Macht im westlichen Mittelmeer.
+  ausgangslage: Rom beherrscht Italien, Karthago die Seewege und Teile Siziliens.
+  ursachen:
+    - Streit um Messina und Sizilien
+    - Karthagische Ausdehnung in Spanien
+    - Furcht und Machtstreben in Rom
+  parteien:
+    - { name: 'Rom', interesse: 'Kontrolle über Sizilien und später das westliche Mittelmeer' }
+    - { name: 'Karthago', interesse: 'Schutz von Handel und Besitzungen' }
+    - { name: 'Numidien', interesse: 'Gewinn von Land auf Kosten Karthagos' }
+  phasen:
+    - { zeit: '264–241 v. Chr.', titel: 'Erster Punischer Krieg', text: 'Rom baut eine Flotte und gewinnt Sizilien, seine erste Provinz.' }
+    - { zeit: '218–216 v. Chr.', titel: 'Hannibals Siege', text: 'Hannibal zieht über die Alpen und vernichtet bei Cannae ein römisches Heer.' }
+    - { zeit: '202 v. Chr.', titel: 'Schlacht bei Zama', text: 'Scipio greift Afrika an und besiegt Hannibal.', wende: true }
+    - { zeit: '149–146 v. Chr.', titel: 'Zerstörung Karthagos', text: 'Rom belagert die Stadt drei Jahre und zerstört sie.', ereignis: zerstoerung-karthagos }
+  frieden: 201 v. Chr. verliert Karthago Flotte, Spanien und das Recht, ohne Erlaubnis Krieg zu führen. 146 v. Chr. gibt es keinen Partner für einen Frieden mehr.
+  folgen:
+    - Rom wird Vormacht am Mittelmeer
+    - Sklaven und Reichtum verändern die römische Gesellschaft
+  langfristig: Der Aufstieg Roms prägt die Geschichte Europas und Nordafrikas.
+  zivil: Süditalien wird jahrelang verwüstet. Die Überlebenden Karthagos werden versklavt.
+  karten: [-300, -200, -100]
+  personen: [hannibal]
+  reiche: [rom-republik, karthago]
+  quellen: [os1-6-4, livius-hannibal, beard-spqr]
+- id: kreuzzuege
+  titel: Kreuzzüge in den Nahen Osten
+  zeit: 1096–1291
+  art: krieg
+  regionen: [europa, vorderasien, nordafrika]
+  kurz: Bewaffnete Züge aus Westeuropa gründen und verlieren christliche Herrschaften in Syrien und Palästina.
+  ausgangslage: Die Seldschuken haben Byzanz geschlagen, muslimische Herrscher sind untereinander zerstritten.
+  ursachen:
+    - Hilferuf aus Byzanz
+    - Glaube und Versprechen eines Ablasses
+    - Streben nach Land und Ansehen
+  parteien:
+    - { name: 'Päpste und Kreuzfahrer', interesse: 'Kontrolle heiliger Stätten und Führungsanspruch der Kirche' }
+    - { name: 'Muslimische Herrscher in Syrien und Ägypten', interesse: 'Verteidigung und Ausbau eigener Macht' }
+    - { name: 'Byzanz', interesse: 'Rückgewinnung verlorener Gebiete' }
+    - { name: 'Italienische Seestädte', interesse: 'Handelsrechte' }
+  phasen:
+    - { zeit: '1096–1099', titel: 'Erster Kreuzzug', text: 'Eroberung Jerusalems mit einem Massaker und Gründung von vier Kreuzfahrerstaaten.', ereignis: aufruf-kreuzzug }
+    - { zeit: '1187', titel: 'Schlacht bei Hattin', text: 'Saladin besiegt die Kreuzfahrer und nimmt Jerusalem ein.', ereignis: hattin, wende: true }
+    - { zeit: '1189–1192', titel: 'Dritter Kreuzzug', text: 'Richard Löwenherz gewinnt Akkon, aber nicht Jerusalem.' }
+    - { zeit: '1202–1204', titel: 'Vierter Kreuzzug', text: 'Statt nach Ägypten zieht das Heer nach Konstantinopel und plündert die christliche Stadt.' }
+    - { zeit: '1291', titel: 'Fall Akkons', text: 'Die Mamluken erobern den letzten wichtigen Stützpunkt.' }
+  frieden: Mehrere Waffenstillstände, etwa 1192 und 1229. Einen umfassenden Frieden gab es nicht.
+  folgen:
+    - Schwächung von Byzanz
+    - Ausbau des Mittelmeerhandels durch Venedig und Genua
+  langfristig: Die Erinnerung an die Kreuzzüge wird bis heute politisch benutzt, oft mit stark vereinfachten Bildern.
+  zivil: Schon 1096 ermordeten Kreuzfahrer jüdische Gemeinden im Rheinland. Zwischen den Kriegen lebten Christen, Muslime und Juden in vielen Städten nebeneinander und trieben Handel.
+  karten: [1000, 1100, 1200, 1300]
+  einordnung:
+    - { art: umstritten, text: 'Wie wichtig Glaube, Gewinn und Politik jeweils waren, wird diskutiert. Heute betonen viele die religiösen Beweggründe, weil die Teilnahme meist teurer war als der Ertrag.' }
+  personen: [saladin]
+  reiche: [byzanz, seldschuken]
+  quellen: [gale-kreuzzuege, os1-13-4, asbridge-kreuzzuege, fordham-urban]
+- id: mongolische-eroberungen
+  titel: Eroberungen der Mongolen
+  zeit: 1206–1279
+  art: krieg
+  regionen: [zentralasien, ostasien, vorderasien, europa]
+  kurz: Von der Steppe aus unterwerfen die Mongolen in drei Generationen den größten Teil Eurasiens.
+  ausgangslage: Die Völker der Steppe sind zerstritten. China ist in drei Staaten geteilt.
+  ursachen:
+    - Einigung der Stämme unter Dschingis Khan
+    - Bedarf an Beute, um Gefolgsleute zu belohnen
+    - Vorstellung einer vom Himmel verliehenen Weltherrschaft
+  parteien:
+    - { name: 'Mongolen', interesse: 'Unterwerfung und Tribut' }
+    - { name: 'Jin und Song in China', interesse: 'Verteidigung ihrer Staaten' }
+    - { name: 'Choresm-Reich und Kalifat', interesse: 'Wahrung der Unabhängigkeit' }
+    - { name: 'Fürstentümer der Rus, Polen und Ungarn', interesse: 'Abwehr des Einfalls' }
+  phasen:
+    - { zeit: '1206', titel: Einigung der Steppe, text: 'Temüdschin wird als Dschingis Khan Oberhaupt aller Mongolen.', ereignis: dschingis-khan-1206 }
+    - { zeit: '1219–1221', titel: 'Krieg gegen Choresm', text: 'Nach der Ermordung mongolischer Gesandter werden Samarkand, Merw und andere Städte zerstört.' }
+    - { zeit: '1236–1242', titel: 'Zug nach Europa', text: 'Kiew fällt, in Polen und Ungarn siegen die Mongolen. Dann ziehen sie sich zurück.' }
+    - { zeit: '1258', titel: Eroberung Bagdads, text: 'Hülegü lässt den letzten Kalifen töten.', ereignis: fall-bagdads }
+    - { zeit: '1260', titel: ʿAin Dschālūt, text: 'Die Mamluken besiegen ein mongolisches Heer in Palästina.', wende: true }
+    - { zeit: '1279', titel: Ende der Song, text: 'Kublai Khan beherrscht ganz China.' }
+  frieden: Unterworfene Gebiete zahlten Tribut. Einen gemeinsamen Friedensschluss gab es nicht.
+  folgen:
+    - Entstehung von vier Teilreichen
+    - Zerstörung alter Städte und Bewässerungsanlagen
+  langfristig: Reisen und Handel zwischen Europa und Ostasien wurden für etwa ein Jahrhundert einfacher.
+  zivil: Millionen Menschen starben durch Gewalt, Hunger und Vertreibung. Genaue Zahlen gibt es nicht. Handwerker wurden oft verschont und verschleppt.
+  karten: [1200, 1279, 1300, 1400]
+  personen: [dschingis-khan]
+  reiche: [mongolen, song, kalifat]
+  quellen: [os1-14-2, os1-14-3, morgan-mongolen]
+- id: hundertjaehriger-krieg-konflikt
+  titel: Hundertjähriger Krieg
+  zeit: 1337–1453
+  art: krieg
+  regionen: [europa]
+  kurz: England und Frankreich kämpfen mit langen Pausen um Land und die französische Krone.
+  ausgangslage: Englische Könige besitzen Land in Frankreich und sind dafür Lehnsleute des französischen Königs.
+  ursachen:
+    - Erbstreit nach dem Aussterben der Kapetinger in direkter Linie
+    - Streit um Aquitanien
+    - Interessen in Flandern
+  parteien:
+    - { name: 'England', interesse: 'Anspruch auf Thron und Land in Frankreich' }
+    - { name: 'Frankreich', interesse: 'Herrschaft über das ganze Königreich' }
+    - { name: 'Burgund', interesse: 'Eigene Machtbildung zwischen beiden' }
+  phasen:
+    - { zeit: '1337–1360', titel: 'Englische Siege', text: 'Bei Crécy und Poitiers besiegen englische Bogenschützen Ritterheere.', ereignis: hundertjaehriger-krieg }
+    - { zeit: '1415', titel: Azincourt, text: 'Heinrich V. siegt und wird 1420 als Erbe Frankreichs anerkannt.' }
+    - { zeit: '1429', titel: Jeanne d’Arc in Orléans, text: 'Eine junge Bäuerin führt Truppen an und ermöglicht die Krönung Karls VII. 1431 wird sie verbrannt.', wende: true }
+    - { zeit: '1453', titel: Schlacht bei Castillon, text: 'Französische Artillerie entscheidet den Krieg.' }
+  frieden: Ein förmlicher Vertrag folgte erst 1475 in Picquigny.
+  folgen:
+    - England behält nur Calais
+    - Stärkung der Könige in Frankreich
+  langfristig: In beiden Ländern wuchs ein Gefühl der Zusammengehörigkeit. Stehende Heere und Steuern machten Staaten mächtiger.
+  zivil: Plünderungen, Hunger und die Pest halbierten in manchen Gegenden die Bevölkerung.
+  karten: [1300, 1400, 1500]
+  quellen: [os1-16-2, os1-16-4, os1-16-1]
+- id: dreissigjaehriger-krieg
+  titel: Dreißigjähriger Krieg
+  zeit: 1618–1648
+  art: krieg
+  regionen: [europa]
+  kurz: Ein Konflikt um Religion und Macht im Heiligen Römischen Reich wird zum europäischen Krieg.
+  ausgangslage: Seit 1555 bestehen katholische und lutherische Gebiete nebeneinander. Beide Seiten haben Bündnisse geschlossen.
+  ursachen:
+    - Streit um die Rechte der Protestanten in Böhmen
+    - Machtkampf zwischen Kaiser und Fürsten
+    - Gegensatz zwischen Habsburg und Frankreich
+  parteien:
+    - { name: 'Kaiser, Bayern und Spanien', interesse: 'Stärkung des katholischen Glaubens und der kaiserlichen Macht' }
+    - { name: 'Protestantische Fürsten', interesse: 'Sicherung von Glauben und Selbstständigkeit' }
+    - { name: 'Schweden', interesse: 'Einfluss an der Ostsee und Schutz der Protestanten' }
+    - { name: 'Frankreich', interesse: 'Schwächung der Habsburger' }
+  phasen:
+    - { zeit: '23.5.1618', titel: 'Prager Fenstersturz', text: 'Böhmische Adlige werfen kaiserliche Beamte aus dem Fenster und wählen später einen protestantischen König.' }
+    - { zeit: '1630–1632', titel: 'Eingreifen Schwedens', text: 'Gustav Adolf rettet die protestantische Seite und fällt bei Lützen.', wende: true }
+    - { zeit: '1631', titel: Zerstörung Magdeburgs, text: 'Kaiserliche Truppen töten etwa 20.000 Einwohner.' }
+    - { zeit: '1635–1648', titel: 'Französischer Krieg', text: 'Das katholische Frankreich kämpft offen aufseiten Schwedens.' }
+    - { zeit: '1648', titel: Westfälischer Friede, text: 'Nach fünf Jahren Verhandlung enden die Kämpfe.', ereignis: westfaelischer-frieden }
+  frieden: Verträge von Münster und Osnabrück. Religion wird im Reich durch Regeln und Ausgleich geordnet.
+  folgen:
+    - Bevölkerungsverlust im Reich von vermutlich 20 bis 35 Prozent
+    - Schweden und Frankreich gewinnen Gebiete
+  langfristig: Der Friede wurde Vorbild für große Kongresse, auf denen Staaten gemeinsam verhandeln.
+  zivil: Mehr Menschen starben an Seuchen und Hunger als in Schlachten. Söldner lebten vom Land, das sie durchzogen.
+  karten: [1600, 1650]
+  einordnung:
+    - { art: umstritten, text: 'War es ein Religionskrieg oder ein Kampf um die Verfassung des Reiches? Beides griff ineinander, das Gewicht wird verschieden beurteilt.' }
+  reiche: [heiliges-roemisches-reich]
+  quellen: [avalon-westfalen, wilson-hrr, os2-5-1]
+- id: amerikanische-revolution
+  titel: Amerikanische Revolution
+  zeit: 1765–1783
+  art: unabhaengigkeit
+  regionen: [nordamerika, europa]
+  kurz: 13 britische Kolonien erkämpfen ihre Unabhängigkeit und gründen eine Republik.
+  ausgangslage: Nach dem teuren Siebenjährigen Krieg will Großbritannien die Kolonien stärker besteuern.
+  ursachen:
+    - Steuern ohne Vertretung im Parlament
+    - Tradition eigener Versammlungen
+    - Streit um Land im Westen
+  parteien:
+    - { name: 'Aufständische Kolonisten', interesse: 'Selbstregierung' }
+    - { name: 'Großbritannien', interesse: 'Erhalt seiner Herrschaft und Einnahmen' }
+    - { name: 'Loyalisten', interesse: 'Verbleib beim Königreich' }
+    - { name: 'Frankreich', interesse: 'Schwächung Großbritanniens' }
+    - { name: 'Indigene Nationen', interesse: 'Schutz ihres Landes, meist auf britischer Seite' }
+  phasen:
+    - { zeit: '16.12.1773', titel: 'Boston Tea Party', text: 'Kolonisten werfen Tee ins Hafenbecken. London reagiert mit Strafgesetzen.' }
+    - { zeit: '19.4.1775', titel: 'Lexington und Concord', text: 'Erste Gefechte zwischen Milizen und britischen Soldaten.' }
+    - { zeit: '4.7.1776', titel: 'Unabhängigkeitserklärung', text: 'Der Kongress erklärt die Trennung.', ereignis: unabhaengigkeit-usa }
+    - { zeit: '1777', titel: Saratoga, text: 'Der Sieg überzeugt Frankreich, in den Krieg einzutreten.', wende: true }
+    - { zeit: '1781', titel: Yorktown, text: 'Das britische Hauptheer kapituliert.' }
+  frieden: Im Frieden von Paris erkennt Großbritannien 1783 die USA an.
+  folgen:
+    - Verfassung von 1787
+    - Flucht von etwa 60.000 Loyalisten
+  langfristig: Vorbild für Revolutionen in Frankreich, Haiti und Lateinamerika.
+  zivil: Für Indigene war der Ausgang verheerend. Tausende Versklavte flohen zu den Briten, die ihnen Freiheit versprachen.
+  karten: [1715, 1783, 1800]
+  reiche: [britisches-empire, usa]
+  quellen: [os2-7-3, na-unabhaengigkeit]
+- id: revolution-und-napoleon
+  titel: Französische Revolution und Napoleonische Kriege
+  zeit: 1789–1815
+  art: revolution
+  regionen: [europa, mittelamerika]
+  kurz: Der Umsturz in Frankreich führt zu mehr als zwanzig Jahren Krieg in ganz Europa.
+  ausgangslage: Der König ist bankrott, die Ständeordnung wird infrage gestellt.
+  ursachen:
+    - Finanzkrise und Hunger
+    - Ideen der Aufklärung
+    - Furcht der Monarchien vor einer Ausbreitung der Revolution
+  parteien:
+    - { name: 'Revolutionäres und napoleonisches Frankreich', interesse: 'Verteidigung, dann Vorherrschaft' }
+    - { name: 'Österreich, Preußen und Russland', interesse: 'Bewahrung ihrer Ordnung und Gebiete' }
+    - { name: 'Großbritannien', interesse: 'Gleichgewicht auf dem Festland und Herrschaft zur See' }
+  phasen:
+    - { zeit: '1789–1791', titel: 'Beginn der Revolution', text: 'Sturm auf die Bastille, Ende der Vorrechte, Erklärung der Menschenrechte.', ereignis: franzoesische-revolution }
+    - { zeit: '1793–1794', titel: 'Schreckensherrschaft', text: 'Unter Robespierre werden Tausende hingerichtet, darunter zuvor der König.' }
+    - { zeit: '1799–1804', titel: 'Aufstieg Napoleons', text: 'Staatsstreich, Gesetzbuch und Kaiserkrönung.', ereignis: code-civil }
+    - { zeit: '1812', titel: Russlandfeldzug, text: 'Von über 500.000 Soldaten kehren nur Zehntausende zurück.', wende: true }
+    - { zeit: '1813–1815', titel: 'Leipzig und Waterloo', text: 'Verbündete Heere besiegen Napoleon.', ereignis: wiener-kongress }
+  frieden: Der Wiener Kongress ordnet Europa neu.
+  folgen:
+    - Drei bis sechs Millionen Tote nach verschiedenen Schätzungen
+    - Ende des Heiligen Römischen Reiches
+  langfristig: Bürgerliche Rechte, Verfassungen und Nationalismus prägen das 19. Jahrhundert.
+  zivil: Plünderungen, Zwangsaushebungen und ein grausamer Kleinkrieg in Spanien trafen die Bevölkerung.
+  karten: [1783, 1800, 1815]
+  personen: [napoleon]
+  reiche: [frankreich-napoleon, heiliges-roemisches-reich, russland]
+  quellen: [os2-7-3, os2-7-4, us-frankreich]
+- id: haiti-revolution
+  titel: Haitianische Revolution
+  zeit: 1791–1804
+  art: revolution
+  regionen: [mittelamerika]
+  kurz: Versklavte erkämpfen in der reichsten Kolonie der Karibik Freiheit und einen eigenen Staat.
+  ausgangslage: Etwa 500.000 Versklavte stehen rund 40.000 Weißen und ebenso vielen freien Farbigen gegenüber.
+  ursachen:
+    - Extreme Gewalt auf den Zuckerplantagen
+    - Forderung freier Farbiger nach Gleichberechtigung
+    - Schwächung der Kolonialmacht durch die Revolution in Paris
+  parteien:
+    - { name: 'Aufständische Versklavte', interesse: 'Freiheit' }
+    - { name: 'Freie Farbige', interesse: 'Gleiche Rechte' }
+    - { name: 'Weiße Pflanzer', interesse: 'Erhalt der Sklaverei' }
+    - { name: 'Frankreich, Spanien und Großbritannien', interesse: 'Kontrolle der reichen Insel' }
+  phasen:
+    - { zeit: '8.1791', titel: 'Aufstand im Norden', text: 'Plantagen brennen, Zehntausende schließen sich an.', ereignis: haitianische-revolution }
+    - { zeit: '1793–1794', titel: 'Abschaffung der Sklaverei', text: 'Frankreich hebt die Sklaverei auf, um die Kolonie zu halten.', wende: true }
+    - { zeit: '1802–1803', titel: 'Krieg gegen Napoleons Heer', text: 'Gelbfieber und Widerstand besiegen die Franzosen.' }
+    - { zeit: '1.1.1804', titel: 'Unabhängigkeit', text: 'Jean-Jacques Dessalines ruft den Staat Haiti aus.' }
+  frieden: Frankreich erkannte Haiti erst 1825 an und verlangte dafür eine riesige Entschädigung für die früheren Sklavenhalter.
+  folgen:
+    - Zerstörung der Plantagenwirtschaft
+    - Angst vor Aufständen in allen Sklavenhaltergesellschaften
+  langfristig: Die Zahlungen an Frankreich belasteten das Land bis ins 20. Jahrhundert.
+  zivil: Vermutlich über 200.000 Menschen starben. Alle Seiten verübten Massaker.
+  karten: [1783, 1815]
+  personen: [toussaint, napoleon]
+  quellen: [dubois-haiti, us-haiti, os2-7-3]
+- id: lateinamerika-unabhaengigkeit
+  titel: Unabhängigkeitskriege in Spanisch-Amerika
+  zeit: 1808–1826
+  art: unabhaengigkeit
+  regionen: [suedamerika, mittelamerika]
+  kurz: Nach fast drei Jahrhunderten endet die spanische Herrschaft auf dem amerikanischen Festland.
+  ausgangslage: Napoleon setzt 1808 den spanischen König ab. In den Kolonien ist unklar, wer regieren darf.
+  ursachen:
+    - Machtvakuum in Spanien
+    - Benachteiligung der Kreolen
+    - Soziale Spannungen und Vorbilder in den USA und Haiti
+  parteien:
+    - { name: 'Kreolische Patrioten', interesse: 'Selbstregierung und freier Handel' }
+    - { name: 'Königstreue', interesse: 'Verbindung mit Spanien' }
+    - { name: 'Indigene, Mestizen und Versklavte', interesse: 'Freiheit und Land, auf beiden Seiten' }
+  phasen:
+    - { zeit: '1810', titel: Erste Regierungen und Aufstand Hidalgos, text: 'In mehreren Städten übernehmen Räte die Macht, in Mexiko erheben sich Bauern.', ereignis: unabhaengigkeit-lateinamerika }
+    - { zeit: '1814–1816', titel: 'Rückeroberung', text: 'Spanien gewinnt große Teile zurück, Bolívar flieht.' }
+    - { zeit: '1817–1819', titel: 'Züge über die Anden', text: 'San Martín befreit Chile, Bolívar siegt bei Boyacá.', wende: true }
+    - { zeit: '1824', titel: Schlacht bei Ayacucho, text: 'Die letzte große spanische Armee ergibt sich.' }
+  frieden: Spanien erkannte die neuen Staaten erst ab 1836 nach und nach an.
+  folgen:
+    - Gründung zahlreicher Republiken
+    - Machtkämpfe zwischen Militärführern
+  langfristig: Großgrundbesitz und Abhängigkeit vom Export blieben bestehen.
+  zivil: Städte wechselten mehrfach den Besitzer, besonders in Venezuela waren die Verluste sehr hoch.
+  karten: [1800, 1815, 1871]
+  personen: [bolivar]
+  reiche: [spanien]
+  quellen: [os2-8-2, os2-8-3]
+- id: opiumkriege
+  titel: Opiumkriege
+  zeit: 1839–1860
+  art: krieg
+  regionen: [ostasien, europa]
+  kurz: Westliche Mächte erzwingen mit Waffen den Zugang zum chinesischen Markt.
+  ausgangslage: China erlaubt Handel nur in Kanton. Britische Händler schmuggeln Opium aus Indien.
+  ursachen:
+    - Opiumhandel und Silberabfluss
+    - Britischer Wunsch nach freiem Handel
+    - Vernichtung des Opiums durch Lin Zexu
+  parteien:
+    - { name: 'Qing-China', interesse: 'Verbot des Opiums und Kontrolle des Handels' }
+    - { name: 'Großbritannien', interesse: 'Öffnung des Marktes und Schutz der Händler' }
+    - { name: 'Frankreich, USA und Russland', interesse: 'Gleiche Vorrechte' }
+  phasen:
+    - { zeit: '1839–1842', titel: 'Erster Opiumkrieg', text: 'Britische Dampfschiffe dringen bis Nanjing vor.', ereignis: opiumkrieg }
+    - { zeit: '1842', titel: 'Vertrag von Nanjing', text: 'China tritt Hongkong ab und öffnet fünf Häfen.', wende: true }
+    - { zeit: '1856–1860', titel: 'Zweiter Opiumkrieg', text: 'Britische und französische Truppen nehmen Peking ein und zerstören den Alten Sommerpalast.' }
+  frieden: Verträge von Nanjing 1842, Tianjin 1858 und Peking 1860, in China „ungleiche Verträge“ genannt.
+  folgen:
+    - Duldung des Opiumhandels
+    - Ansehensverlust der Qing
+  langfristig: Die Erfahrung prägt das Verhältnis Chinas zum Westen bis heute.
+  zivil: Küstenstädte wurden geplündert. Millionen Menschen waren opiumsüchtig.
+  karten: [1815, 1871]
+  reiche: [qing, britisches-empire]
+  quellen: [us-opium1, fordham-lin, os2-9-3]
+- id: us-buergerkrieg
+  titel: Amerikanischer Bürgerkrieg
+  zeit: 1861–1865
+  art: buergerkrieg
+  regionen: [nordamerika]
+  kurz: Der Kampf um Sklaverei und Einheit wird zum verlustreichsten Krieg der USA.
+  ausgangslage: Der Norden wird industriell, der Süden lebt vom Baumwollanbau mit Sklavenarbeit.
+  ursachen:
+    - Streit um die Ausbreitung der Sklaverei
+    - Wahl Lincolns
+    - Austritt der Südstaaten
+  parteien:
+    - { name: 'Union', interesse: 'Erhalt des Staates, ab 1863 auch Ende der Sklaverei' }
+    - { name: 'Konföderation', interesse: 'Unabhängigkeit und Erhalt der Sklaverei' }
+    - { name: 'Versklavte', interesse: 'Freiheit durch Flucht und Militärdienst' }
+  phasen:
+    - { zeit: '12.4.1861', titel: 'Beschuss von Fort Sumter', text: 'Truppen des Südens eröffnen den Krieg.', ereignis: amerikanischer-buergerkrieg }
+    - { zeit: '1.1.1863', titel: 'Emanzipationserklärung', text: 'Der Krieg wird zum Kampf gegen die Sklaverei.' }
+    - { zeit: '7.1863', titel: 'Gettysburg und Vicksburg', text: 'Zwei Niederlagen des Südens innerhalb weniger Tage.', wende: true }
+    - { zeit: '9.4.1865', titel: 'Kapitulation Lees', text: 'Bei Appomattox ergibt sich das wichtigste Heer des Südens.' }
+  frieden: Kein Friedensvertrag, da die Union die Konföderation nie als Staat anerkannte.
+  folgen:
+    - Ende der Sklaverei
+    - Staatsbürgerschaft und Wahlrecht für Schwarze Männer, die bald wieder ausgehöhlt werden
+  langfristig: Denkmäler und Deutungen des Krieges sind in den USA bis heute umkämpft.
+  zivil: Teile des Südens wurden verwüstet. Etwa vier Millionen Menschen wurden frei, viele ohne Land und Schutz.
+  karten: [1815, 1871]
+  personen: [lincoln]
+  reiche: [usa]
+  quellen: [mcpherson-buergerkrieg, na-emanzipation, na-13, nps-buergerkrieg]
+- id: erster-weltkrieg
+  titel: Erster Weltkrieg
+  zeit: 28.7.1914 – 11.11.1918
+  art: krieg
+  regionen: [europa, vorderasien, subsahara, ostasien, nordamerika]
+  kurz: Ein Konflikt auf dem Balkan wird durch Bündnisse und Fehlentscheidungen zum ersten industriell geführten Weltkrieg.
+  ausgangslage: Zwei Bündnisse stehen einander gegenüber. Wettrüsten, Kolonialstreit und Nationalismus belasten Europa.
+  ursachen:
+    - Attentat von Sarajevo und Julikrise
+    - Bündnisse und starre Militärpläne
+    - Streben nach Vorherrschaft
+    - Nationalismus auf dem Balkan
+  parteien:
+    - { name: 'Deutschland und Österreich-Ungarn mit Osmanischem Reich und Bulgarien', interesse: 'Sicherung und Ausbau ihrer Macht' }
+    - { name: 'Frankreich, Großbritannien und Russland', interesse: 'Abwehr und eigene Kriegsziele' }
+    - { name: 'USA ab 1917', interesse: 'Schutz der Schifffahrt und neue Friedensordnung' }
+    - { name: 'Kolonien', interesse: 'Zum Kriegsdienst herangezogen, oft in der Hoffnung auf mehr Rechte' }
+  phasen:
+    - { zeit: '28.6.1914', titel: 'Attentat und Julikrise', text: 'Aus einem Mordanschlag wird binnen fünf Wochen ein Weltkrieg.', ereignis: attentat-sarajewo }
+    - { zeit: '9.1914', titel: 'Schlacht an der Marne', text: 'Der deutsche Vormarsch scheitert, der Stellungskrieg beginnt.', wende: true }
+    - { zeit: '1916', titel: 'Verdun und Somme', text: 'Über eine Million Soldaten werden getötet oder verwundet, ohne dass sich die Front stark bewegt.' }
+    - { zeit: '1917', titel: 'Kriegseintritt der USA und Revolution in Russland', text: 'Der uneingeschränkte U-Boot-Krieg bringt die USA in den Krieg, Russland scheidet aus.', ereignis: oktoberrevolution }
+    - { zeit: '11.11.1918', titel: 'Waffenstillstand', text: 'Nach gescheiterten Offensiven und Revolution unterzeichnet Deutschland in Compiègne.' }
+  frieden: Verträge von Versailles, Saint-Germain, Trianon, Neuilly, Sèvres und Lausanne.
+  folgen:
+    - Etwa 17 bis 20 Millionen Tote
+    - Zerfall von vier Reichen
+    - Neue Staaten in Europa und Mandate im Nahen Osten
+  langfristig: Ungelöste Konflikte, Wirtschaftsprobleme und Gewaltkultur begünstigten Diktaturen.
+  zivil: Hunger durch Blockaden, Vertreibungen und der Völkermord an den Armeniern. Frauen übernahmen in großer Zahl Arbeit in Fabriken und Büros.
+  karten: [1914, 1920]
+  einordnung:
+    - { art: umstritten, text: 'Die Frage nach der Verantwortung ist bis heute offen. Weitgehend einig ist man sich, dass Berlin und Wien im Juli 1914 einen großen Krieg bewusst riskierten.' }
+  personen: [lenin, churchill]
+  reiche: [deutsches-kaiserreich, oesterreich-ungarn, russland, osmanen, britisches-empire]
+  quellen: [lemo-erster-weltkrieg, lemo-juli, lemo-verdun, os2-11-3, clark-schlafwandler]
+- id: russische-revolution
+  titel: Russische Revolution und Bürgerkrieg
+  zeit: 1917–1922
+  art: revolution
+  regionen: [europa, zentralasien]
+  kurz: Das Zarenreich bricht zusammen, die Bolschewiki setzen sich in einem grausamen Bürgerkrieg durch.
+  ausgangslage: Drei Kriegsjahre haben Heer und Versorgung zerrüttet.
+  ursachen:
+    - Hunger und Kriegsverluste
+    - Landnot der Bauern
+    - Unfähigkeit des Zaren zu Reformen
+  parteien:
+    - { name: 'Bolschewiki (Rote)', interesse: 'Sozialistische Alleinherrschaft' }
+    - { name: 'Weiße', interesse: 'Sturz der Bolschewiki, von Monarchisten bis Demokraten' }
+    - { name: 'Bauernbewegungen (Grüne)', interesse: 'Land und Ruhe vor beiden Seiten' }
+    - { name: 'Nationale Bewegungen', interesse: 'Unabhängigkeit' }
+    - { name: 'Ausländische Mächte', interesse: 'Eindämmung der Revolution' }
+  phasen:
+    - { zeit: '3.1917', titel: 'Februarrevolution', text: 'Streikende Frauen und meuternde Soldaten stürzen den Zaren.' }
+    - { zeit: '7.11.1917', titel: 'Oktoberrevolution', text: 'Die Bolschewiki übernehmen die Macht.', ereignis: oktoberrevolution, wende: true }
+    - { zeit: '1918–1920', titel: 'Bürgerkrieg', text: 'Trotzki baut die Rote Armee auf. Beide Seiten üben Terror.' }
+    - { zeit: '1921–1922', titel: 'Hunger und Neuordnung', text: 'Etwa fünf Millionen Menschen verhungern. 1922 wird die Sowjetunion gegründet.' }
+  frieden: Keine Einigung, sondern Sieg der Bolschewiki. 1921 regelt der Friede von Riga die Grenze zu Polen.
+  folgen:
+    - Einparteienstaat
+    - Flucht von über einer Million Menschen
+  langfristig: Der Gegensatz zwischen kommunistischen und kapitalistischen Staaten prägt das 20. Jahrhundert.
+  zivil: Acht bis zehn Millionen Tote, vor allem durch Hunger und Typhus. Bei Pogromen in der Ukraine wurden Zehntausende Juden ermordet.
+  karten: [1914, 1920, 1930]
+  personen: [lenin, stalin]
+  reiche: [russland, sowjetunion]
+  quellen: [os2-12-2, os2-11-5, kotkin-stalin]
+- id: zweiter-weltkrieg
+  titel: Zweiter Weltkrieg
+  zeit: 1.9.1939 – 2.9.1945
+  art: krieg
+  regionen: [europa, ostasien, suedostasien, nordafrika, ozeanien, nordamerika]
+  kurz: Der verlustreichste Krieg der Geschichte geht von Deutschland und Japan aus. Er wird zum Rahmen für beispiellose Verbrechen.
+  ausgangslage: Diktaturen in Deutschland, Italien und Japan wollen die Nachkriegsordnung mit Gewalt ändern. In Ostasien herrscht bereits seit 1937 Krieg.
+  ursachen:
+    - Rassenideologie und Eroberungspläne Hitlers
+    - Expansion Japans in Asien
+    - Schwäche des Völkerbunds und Beschwichtigungspolitik
+    - Folgen der Weltwirtschaftskrise
+  parteien:
+    - { name: 'Deutschland, Italien und Japan', interesse: 'Eroberung und neue Herrschaft in Europa und Asien' }
+    - { name: 'Großbritannien und Commonwealth', interesse: 'Abwehr der deutschen Vorherrschaft' }
+    - { name: 'Sowjetunion', interesse: 'Zunächst Pakt mit Hitler, ab 1941 Verteidigung und Ausdehnung' }
+    - { name: 'USA', interesse: 'Sieg über die Achsenmächte und neue Weltordnung' }
+    - { name: 'China', interesse: 'Befreiung von japanischer Besatzung' }
+  phasen:
+    - { zeit: '1.9.1939', titel: 'Überfall auf Polen', text: 'Deutschland und kurz darauf die Sowjetunion teilen Polen auf.', ereignis: ueberfall-polen }
+    - { zeit: '1940', titel: 'Niederlage Frankreichs', text: 'Deutschland besetzt Westeuropa, scheitert aber in der Luftschlacht um England.' }
+    - { zeit: '22.6.1941', titel: 'Überfall auf die Sowjetunion', text: 'Beginn des Vernichtungskriegs und des systematischen Mordes an den Juden.', ereignis: ueberfall-sowjetunion }
+    - { zeit: '7.12.1941', titel: 'Pearl Harbor', text: 'Der Krieg wird endgültig zum Weltkrieg.', ereignis: pearl-harbor }
+    - { zeit: '1942–1943', titel: 'Midway und Stalingrad', text: 'In Asien und Europa verlieren die Angreifer die Initiative.', ereignis: stalingrad, wende: true }
+    - { zeit: '6.6.1944', titel: 'Landung in der Normandie', text: 'Die Westalliierten eröffnen eine neue Front.' }
+    - { zeit: '8.5.1945', titel: 'Kriegsende in Europa', text: 'Deutschland kapituliert bedingungslos.', ereignis: kriegsende-europa }
+    - { zeit: '8.1945', titel: 'Atombomben und Kapitulation Japans', text: 'Nach Hiroshima, Nagasaki und dem sowjetischen Angriff gibt Japan auf.', ereignis: hiroshima }
+  frieden: Bedingungslose Kapitulationen. Mit Japan folgte 1951 ein Friedensvertrag, für Deutschland regelte erst der Zwei-plus-Vier-Vertrag von 1990 die offenen Fragen.
+  folgen:
+    - Schätzungen von 60 bis 80 Millionen Toten, die Mehrheit Zivilisten
+    - Teilung Europas
+    - Gründung der Vereinten Nationen
+  langfristig: Die USA und die Sowjetunion werden Supermächte, die Kolonialreiche zerfallen.
+  zivil: Holocaust, Massaker in China, Hunger, Bombenkrieg, Zwangsarbeit und Vertreibungen trafen vor allem Menschen ohne Waffen.
+  karten: [1938, 1945, 1960]
+  einordnung:
+    - { art: gesichert, text: 'Der Krieg in Europa wurde von Deutschland geplant und begonnen. In Asien gilt der 7. Juli 1937 als möglicher Kriegsbeginn.' }
+  personen: [hitler, stalin, churchill, roosevelt]
+  reiche: [sowjetunion, britisches-empire, japan, usa]
+  quellen: [beevor-weltkrieg, lemo-ns, os2-13-2, os2-13-4, ushmm-holocaust]
+- id: kalter-krieg-konflikt
+  titel: Kalter Krieg
+  zeit: 1947–1991
+  art: blockkonflikt
+  regionen: [europa, nordamerika, ostasien, suedostasien, mittelamerika, subsahara, zentralasien]
+  kurz: Die USA und die Sowjetunion kämpfen um Einfluss, ohne einander direkt militärisch anzugreifen. In anderen Ländern führt der Konflikt zu blutigen Kriegen.
+  ausgangslage: Nach 1945 stehen sich zwei Siegermächte mit unvereinbaren Vorstellungen gegenüber.
+  ursachen:
+    - Gegensatz von Demokratie und Marktwirtschaft zu Einparteienstaat und Planwirtschaft
+    - Sowjetische Kontrolle Osteuropas
+    - Misstrauen und Atomwaffen
+  parteien:
+    - { name: 'USA und NATO', interesse: 'Eindämmung des Kommunismus und offene Märkte' }
+    - { name: 'Sowjetunion und Warschauer Pakt', interesse: 'Sicherung des Machtbereichs und Ausbreitung des Sozialismus' }
+    - { name: 'Blockfreie Staaten', interesse: 'Unabhängigkeit von beiden Lagern' }
+    - { name: 'China', interesse: 'Eigener Weg, ab etwa 1960 Gegner Moskaus' }
+  phasen:
+    - { zeit: '1947–1949', titel: 'Teilung Europas', text: 'Marshallplan, Berlin-Blockade und zwei deutsche Staaten.', ereignis: berliner-luftbruecke }
+    - { zeit: '1950–1953', titel: 'Koreakrieg', text: 'Der erste heiße Krieg im Kalten Krieg.', ereignis: koreakrieg }
+    - { zeit: '1961–1962', titel: 'Mauerbau und Kubakrise', text: 'Nie war ein Atomkrieg näher.', ereignis: kubakrise, wende: true }
+    - { zeit: '1969–1979', titel: 'Entspannung', text: 'Verträge begrenzen Waffen und regeln Grenzen.', ereignis: helsinki }
+    - { zeit: '1979–1985', titel: 'Neue Eiszeit', text: 'Einmarsch in Afghanistan und neue Raketen in Europa.', ereignis: afghanistan-1979 }
+    - { zeit: '1985–1991', titel: 'Ende des Kalten Krieges', text: 'Reformen in Moskau, Revolutionen in Osteuropa und Auflösung der Sowjetunion.', ereignis: mauerfall }
+  frieden: Die Charta von Paris erklärte 1990 die Teilung Europas für beendet.
+  folgen:
+    - Ende der kommunistischen Regierungen in Osteuropa
+    - USA als einzige verbliebene Supermacht
+  langfristig: Atomwaffen, Bündnisse und zerstörte Länder sind bis heute Teil der Weltpolitik.
+  zivil: Stellvertreterkriege und von beiden Seiten gestützte Diktaturen kosteten Millionen Menschen das Leben, etwa in Korea, Vietnam, Angola, Guatemala und Indonesien.
+  karten: [1945, 1960, 1994]
+  einordnung:
+    - { art: umstritten, text: 'Wer die Hauptverantwortung für den Beginn trägt, wurde je nach Zeit und Standpunkt verschieden beantwortet. Heute werden wechselseitige Fehlwahrnehmungen betont.' }
+  personen: [stalin, mao, gorbatschow, adenauer]
+  reiche: [sowjetunion, usa]
+  quellen: [os2-14-1, os2-14-2, os2-14-5, westad-kalter-krieg]
+- id: vietnamkriege
+  titel: Indochina- und Vietnamkrieg
+  zeit: 1946–1975
+  art: unabhaengigkeit
+  regionen: [suedostasien]
+  kurz: Aus einem Befreiungskrieg gegen Frankreich wird ein Stellvertreterkrieg der Supermächte.
+  ausgangslage: Ho Chi Minh erklärt 1945 die Unabhängigkeit. Frankreich will seine Kolonie zurück.
+  ursachen:
+    - Wille zur Unabhängigkeit
+    - Rückkehr der Kolonialmacht
+    - Eindämmungspolitik der USA
+  parteien:
+    - { name: 'Việt Minh, Nordvietnam und Vietcong', interesse: 'Einheit und Sozialismus' }
+    - { name: 'Frankreich', interesse: 'Erhalt der Kolonie' }
+    - { name: 'Südvietnam', interesse: 'Eigener nichtkommunistischer Staat' }
+    - { name: 'USA', interesse: 'Verhinderung einer kommunistischen Ausbreitung' }
+    - { name: 'Sowjetunion und China', interesse: 'Unterstützung des Nordens' }
+  phasen:
+    - { zeit: '1954', titel: Điện Biên Phủ, text: 'Frankreich wird besiegt, Vietnam vorläufig geteilt.' }
+    - { zeit: '1964–1965', titel: 'Eintritt der USA', text: 'Nach dem Zwischenfall im Golf von Tonkin landen Kampftruppen.', ereignis: vietnamkrieg }
+    - { zeit: '1968', titel: Tet-Offensive, text: 'Der Angriff scheitert militärisch, überzeugt aber viele Amerikaner, dass der Krieg nicht zu gewinnen ist.', wende: true }
+    - { zeit: '30.4.1975', titel: 'Fall Saigons', text: 'Der Norden siegt und vereinigt das Land.' }
+  frieden: Pariser Abkommen von 1973 über den Abzug der USA, kurz darauf gingen die Kämpfe weiter.
+  folgen:
+    - Ein bis über drei Millionen tote Vietnamesen
+    - Zerstörung von Wäldern und Feldern durch Gifte
+  langfristig: Vertrauensverlust in die Regierung der USA und langes Misstrauen gegenüber Auslandseinsätzen.
+  zivil: Dörfer wurden bombardiert und umgesiedelt. Kommunistische Kräfte ermordeten 1968 in Huế Tausende, US-Soldaten in My Lai mehrere Hundert Menschen.
+  karten: [1945, 1960, 1994]
+  reiche: [usa]
+  quellen: [ebsco-indochina, us-vietnam, us-tonkin, os2-14-2]
+- id: nahostkonflikt
+  titel: Israelisch-arabischer und israelisch-palästinensischer Konflikt
+  zeit: seit 1948
+  art: krieg
+  regionen: [vorderasien]
+  kurz: Zwei nationale Bewegungen beanspruchen dasselbe Land. Kriege, Besatzung und Terror wechseln mit Verhandlungen.
+  ausgangslage: Unter britischem Mandat wächst die jüdische Einwanderung, auch wegen der Verfolgung in Europa. Die arabische Mehrheit fordert Unabhängigkeit.
+  ursachen:
+    - Gegensätzliche nationale Ansprüche
+    - Widersprüchliche Zusagen Großbritanniens
+    - Flucht und Vertreibung 1948
+    - Besatzung und Siedlungsbau seit 1967
+    - Terror und Ablehnung des Existenzrechts Israels durch militante Gruppen
+  parteien:
+    - { name: 'Israel', interesse: 'Sicherheit und Anerkennung als jüdischer und demokratischer Staat' }
+    - { name: 'Palästinenser', interesse: 'Eigener Staat, Ende der Besatzung, Rechte der Flüchtlinge' }
+    - { name: 'Hamas', interesse: 'Islamischer Staat, Kampf gegen Israel' }
+    - { name: 'Arabische Staaten', interesse: 'Anfangs Verhinderung Israels, später teils Friedensverträge' }
+    - { name: 'USA, Iran und andere', interesse: 'Einfluss in der Region' }
+  phasen:
+    - { zeit: '1948–1949', titel: 'Erster Krieg', text: 'Staatsgründung Israels, Nakba der Palästinenser.', ereignis: gruendung-israel }
+    - { zeit: '6.1967', titel: 'Sechstagekrieg', text: 'Israel besetzt Westjordanland, Gazastreifen, Ost-Jerusalem, Golan und Sinai.', ereignis: sechstagekrieg, wende: true }
+    - { zeit: '1978–1979', titel: 'Frieden mit Ägypten', text: 'Camp David zeigt, dass Verhandlungen möglich sind.' }
+    - { zeit: '1993', titel: Oslo-Abkommen, text: 'Gegenseitige Anerkennung und begrenzte Selbstverwaltung.', ereignis: oslo-abkommen }
+    - { zeit: 'seit 7.10.2023', titel: 'Angriff der Hamas und Gazakrieg', text: 'Der schwerste Gewaltausbruch seit Jahrzehnten. Seit Oktober 2025 gilt eine brüchige Waffenruhe.', ereignis: siebter-oktober }
+  frieden: Friedensverträge mit Ägypten 1979 und Jordanien 1994. Mit den Palästinensern gibt es keine endgültige Einigung. Stand ist der 27. Dezember 2026.
+  folgen:
+    - Millionen Menschen mit Flüchtlingsstatus
+    - Zersplitterte palästinensische Gebiete
+    - Dauernde Bedrohung der israelischen Bevölkerung durch Raketen und Anschläge
+  langfristig: Der Konflikt beeinflusst Politik weit über die Region hinaus.
+  zivil: Menschen auf beiden Seiten leben mit Verlust und Angst. Die Zahl der zivilen Opfer ist auf palästinensischer Seite insgesamt deutlich höher.
+  karten: [1945, 1960, 1994, 2012]
+  einordnung:
+    - { art: umstritten, text: 'Schon Wörter wie „Besatzung“, „Terror“ oder „Apartheid“ sind Teil des Streits. Wer sich informiert, sollte israelische, palästinensische und internationale Stimmen vergleichen.' }
+  quellen: [us-israel, us-1967, us-campdavid, us-oslo, cfr-nahost, un-2803]
+- id: jugoslawien-konflikt
+  titel: Jugoslawienkriege
+  zeit: 1991–2001
+  art: buergerkrieg
+  regionen: [europa]
+  kurz: Der Zerfall des Vielvölkerstaats bringt den Krieg nach Europa zurück.
+  ausgangslage: Nach Titos Tod und einer Wirtschaftskrise nutzen Politiker nationale Gefühle.
+  ursachen:
+    - Nationalistische Mobilisierung
+    - Unabhängigkeit von Teilrepubliken
+    - Streit um Gebiete mit gemischter Bevölkerung
+  parteien:
+    - { name: 'Serbien und bosnische Serben', interesse: 'Möglichst viele Serben in einem Staat' }
+    - { name: 'Kroatien', interesse: 'Unabhängigkeit und Einfluss in Bosnien' }
+    - { name: 'Bosnien und Herzegowina', interesse: 'Erhalt des Gesamtstaats' }
+    - { name: 'Kosovo-Albaner', interesse: 'Unabhängigkeit' }
+    - { name: 'NATO und Vereinte Nationen', interesse: 'Eindämmung und Beendigung der Kriege' }
+  phasen:
+    - { zeit: '1991', titel: 'Slowenien und Kroatien', text: 'Kurzer Krieg in Slowenien, Zerstörung von Vukovar in Kroatien.', ereignis: jugoslawienkriege }
+    - { zeit: '1992–1995', titel: 'Bosnienkrieg', text: 'Belagerung Sarajevos, Vertreibungen und Lager.' }
+    - { zeit: '7.1995', titel: 'Srebrenica', text: 'Völkermord in einer UN-Schutzzone. Danach greift die NATO ein.', wende: true }
+    - { zeit: '1998–1999', titel: 'Kosovokrieg', text: 'Vertreibungen und Luftangriffe der NATO ohne UN-Mandat.' }
+  frieden: Abkommen von Dayton 1995, Resolution 1244 für das Kosovo 1999.
+  folgen:
+    - Etwa 130.000 Tote
+    - Sieben neue Staaten
+  langfristig: Das Tribunal in Den Haag entwickelte das Völkerstrafrecht weiter.
+  zivil: Systematische Vergewaltigungen wurden erstmals als Verbrechen gegen die Menschlichkeit verurteilt.
+  karten: [1960, 1994, 2010]
+  quellen: [un-jugoslawien, us-jugoslawien]
+- id: afghanistan-konflikt
+  titel: Kriege in Afghanistan
+  zeit: 1979–2021
+  art: krieg
+  regionen: [zentralasien]
+  kurz: Mehr als vierzig Jahre Krieg mit sowjetischer, afghanischer und westlicher Beteiligung.
+  ausgangslage: 1978 übernehmen Kommunisten die Macht, ihre Reformen stoßen auf Widerstand.
+  ursachen:
+    - Bürgerkrieg nach dem Umsturz von 1978
+    - Sowjetischer Einmarsch
+    - Machtvakuum nach 1992
+    - Schutz al-Qaidas durch die Taliban
+  parteien:
+    - { name: 'Sowjetunion', interesse: 'Erhalt einer verbündeten Regierung' }
+    - { name: 'Mudschahedin', interesse: 'Vertreibung der Besatzer' }
+    - { name: 'Taliban', interesse: 'Strenge islamische Herrschaft' }
+    - { name: 'USA und NATO', interesse: 'Bekämpfung des Terrors und Aufbau eines neuen Staates' }
+    - { name: 'Pakistan', interesse: 'Einfluss im Nachbarland' }
+  phasen:
+    - { zeit: '1979–1989', titel: 'Sowjetische Besatzung', text: 'Ein Krieg mit rund einer Million Toten endet mit dem Abzug.', ereignis: afghanistan-1979 }
+    - { zeit: '1992–1996', titel: 'Bürgerkrieg und Aufstieg der Taliban', text: 'Kabul wird zerstört, 1996 übernehmen die Taliban die Macht.' }
+    - { zeit: '10.2001', titel: 'Intervention nach dem 11. September', text: 'Eine Koalition unter Führung der USA stürzt die Taliban.', ereignis: elfter-september, wende: true }
+    - { zeit: '8.2021', titel: 'Rückkehr der Taliban', text: 'Beim Abzug der Truppen bricht die Regierung zusammen.', ereignis: taliban-2021 }
+  frieden: Das Abkommen von Doha 2020 regelte nur den Abzug der USA, nicht den Frieden im Land.
+  folgen:
+    - Über 170.000 Tote allein zwischen 2001 und 2021 nach Schätzungen
+    - Millionen Flüchtlinge
+  langfristig: Frauen und Mädchen verlieren erneut grundlegende Rechte.
+  zivil: Minen, Luftangriffe, Anschläge und Armut trafen Generationen von Menschen.
+  karten: [1960, 1994, 2012]
+  reiche: [sowjetunion, usa]
+  quellen: [us-afghanistan, os2-14-2, os2-15-4]

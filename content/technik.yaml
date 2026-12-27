@@ -1,0 +1,254 @@
+- id: alphabet
+  titel: 'Alphabet'
+  zeit: 'um 1000 v. Chr.'
+  feld: schrift
+  regionen: [vorderasien, europa]
+  kurz: 'Schreiben mit rund zwei Dutzend Zeichen statt Hunderten.'
+  entwicklung: 'Phönizische Händler nutzten 22 Zeichen für Konsonanten. Die Griechen ergänzten im 8. Jahrhundert v. Chr. Vokale. Daraus entstanden das lateinische und das kyrillische Alphabet, auf anderem Weg die hebräische und arabische Schrift.'
+  wirkung: 'Schreiben wurde leichter erlernbar und verbreitete sich über Händler und Städte.'
+  schatten: 'Lesen blieb trotzdem lange ein Vorrecht. In vielen Kulturen verdrängten Alphabete eigene Schriften.'
+  quellen: [norman-alphabet, os1-6-1]
+- id: eisen
+  titel: 'Eisenverarbeitung'
+  zeit: 'um 1000 v. Chr.'
+  feld: bau
+  regionen: [vorderasien, europa, subsahara, suedasien]
+  kurz: 'Eisen war häufiger als Kupfer und Zinn und machte Werkzeuge breiter verfügbar.'
+  entwicklung: 'Nach 1200 v. Chr. verbreitete sich die Technik im östlichen Mittelmeerraum und in Indien. In Afrika südlich der Sahara wurde spätestens um 500 v. Chr. Eisen verhüttet, vielleicht unabhängig.'
+  wirkung: 'Äxte und Pflüge erschlossen neue Ackerflächen.'
+  schatten: 'Mehr Waffen und große Mengen Holzkohle, für die Wälder verschwanden.'
+  quellen: [os1-9-2, os1-4-1]
+- id: papier
+  titel: 'Papier'
+  zeit: '105'
+  feld: schrift
+  regionen: [ostasien]
+  kurz: 'Aus Pflanzenfasern und Lumpen entstand ein leichter, billiger Schreibstoff.'
+  entwicklung: 'Der Hofbeamte Cai Lun verbesserte 105 das Verfahren, ältere Funde sind bekannt. Im 8. Jahrhundert gelangte es nach Zentralasien und Bagdad, im 11. nach Spanien und um 1390 nach Nürnberg.'
+  wirkung: 'Verwaltung, Handel und Wissenschaft konnten viel mehr aufschreiben.'
+  schatten: 'Auch Überwachung und Steuern wurden wirksamer.'
+  quellen: [ebsco-papier, os1-5-1, os1-11-3]
+- id: aquaedukte
+  titel: 'Aquädukte und Beton'
+  zeit: '312 v. Chr. – um 226'
+  feld: bau
+  regionen: [europa, nordafrika, vorderasien]
+  kurz: 'Römische Ingenieure leiteten Wasser über weite Strecken und bauten mit wasserfestem Beton.'
+  entwicklung: 'Der erste Aquädukt Roms entstand 312 v. Chr. Um 226 kam mit der Aqua Alexandrina die letzte Leitung für die Stadt hinzu. Die Kuppel des Pantheons aus unbewehrtem Beton steht seit fast 1900 Jahren.'
+  wirkung: 'Bäder, Brunnen und Abwasserkanäle verbesserten das Leben in Städten.'
+  schatten: 'Bleirohre und große Bauvorhaben beruhten auch auf Sklavenarbeit.'
+  quellen: [matthews-aquaedukte, os1-7-3, beard-spqr]
+- id: zehnersystem
+  titel: 'Zehnersystem und Null'
+  zeit: 'um 500'
+  feld: mathematik
+  regionen: [suedasien, vorderasien, europa]
+  kurz: 'Neun Ziffern und eine Null genügen, um jede Zahl zu schreiben.'
+  entwicklung: 'Indische Gelehrte rechneten mit Stellenwerten, Brahmagupta beschrieb 628 Regeln für die Null. Al-Chwarizmi machte das System um 820 bekannt. In Europa setzte es sich erst nach 1200 langsam durch.'
+  wirkung: 'Rechnen wurde schneller. Ohne die Null gäbe es weder moderne Mathematik noch Computer.'
+  schatten: 'Einige Städte verboten Kaufleuten die neuen Ziffern, weil sie Fälschungen fürchteten.'
+  quellen: [os1-12-1, os1-11-3]
+- id: kompass
+  titel: 'Kompass'
+  zeit: 'um 1100'
+  feld: verkehr
+  regionen: [ostasien, europa, vorderasien]
+  kurz: 'Eine magnetische Nadel zeigt auch bei bedecktem Himmel die Richtung.'
+  entwicklung: 'In China beschrieb Shen Kuo 1088 die Magnetnadel, kurz darauf wurde sie auf Schiffen genutzt. In Europa ist sie um 1190 erwähnt.'
+  wirkung: 'Seefahrer konnten offenes Meer sicherer überqueren.'
+  schatten: 'Die besseren Seewege dienten auch Eroberung und Sklavenhandel.'
+  quellen: [os1-14-1, kuhn-song]
+- id: schiesspulver
+  titel: 'Schießpulver'
+  zeit: 'um 850'
+  feld: krieg
+  regionen: [ostasien, vorderasien, europa]
+  kurz: 'Ein Gemisch aus Salpeter, Schwefel und Holzkohle veränderte Kriege weltweit.'
+  entwicklung: 'Chinesische Alchemisten entdeckten es, die Song setzten es in Bomben und Feuerlanzen ein. Durch die mongolischen Eroberungen kam das Wissen nach Westen. Ab dem 14. Jahrhundert gab es Kanonen.'
+  wirkung: 'Burgen verloren ihren Wert. Auch Bergbau und Tunnelbau nutzten Sprengstoff.'
+  schatten: 'Kriege wurden teurer und verlustreicher und stärkten große Staaten.'
+  quellen: [gale-schiesspulver, kuhn-song, os1-17-3]
+- id: buchdruck
+  titel: 'Buchdruck'
+  zeit: 'um 1450'
+  feld: kommunikation
+  regionen: [ostasien, europa]
+  kurz: 'Bewegliche Lettern machten Bücher zur Massenware.'
+  entwicklung: 'In China gab es seit der Tang-Zeit Holzdruck und um 1040 Lettern aus Ton, in Korea im 14. Jahrhundert Lettern aus Metall. Johannes Gutenberg entwickelte in Mainz um 1450 Gießgerät, Farbe und Presse zu einem schnellen Verfahren.'
+  wirkung: 'Bis 1500 erschienen in Europa Millionen Bücher. Reformation und Wissenschaft nutzten den Druck.'
+  schatten: 'Auch Hetzschriften und Anleitungen zur Hexenverfolgung verbreiteten sich.'
+  quellen: [eisenstein-druck, os2-7-2, db-gutenberg]
+- id: fernrohr
+  titel: 'Fernrohr und neues Weltbild'
+  zeit: '1608–1687'
+  feld: weltraum
+  regionen: [europa]
+  kurz: 'Von der ersten Linsenröhre bis zum Gesetz der Schwerkraft.'
+  entwicklung: 'In den Niederlanden wurde 1608 ein Fernrohr angemeldet. Galilei beobachtete damit Jupitermonde, Kepler beschrieb die Bahnen der Planeten, Newton erklärte sie.'
+  wirkung: 'Beobachtung und Mathematik wurden Maßstab für Wissen über die Natur.'
+  schatten: 'Galilei wurde verurteilt. Karten und Messungen dienten auch der Kolonialherrschaft.'
+  personen: [galilei, newton]
+  quellen: [ebsco-fernrohr, sep-galilei, sep-newton, sep-kopernikus]
+- id: dampfmaschine
+  titel: 'Dampfmaschine'
+  zeit: '1712'
+  feld: energie
+  regionen: [europa]
+  kurz: 'Aus Wärme wurde Bewegung, unabhängig von Wind, Wasser und Muskeln.'
+  entwicklung: 'Thomas Newcomen baute 1712 Maschinen, die Wasser aus Bergwerken pumpten. James Watts getrennter Kondensator sparte ab 1769 viel Kohle. Bald trieben sie Fabriken, Schiffe und Bahnen an.'
+  wirkung: 'Grundlage der ersten Industrialisierung.'
+  schatten: 'Kohlebergbau, Unfälle und der Beginn hoher Kohlendioxid-Ausstöße.'
+  quellen: [ebsco-dampfmaschine, os2-6-3, allen-industrie]
+- id: impfung
+  titel: 'Impfung'
+  zeit: '1796'
+  feld: medizin
+  regionen: [europa, ostasien, vorderasien]
+  kurz: 'Der Körper lernt, eine Krankheit abzuwehren.'
+  entwicklung: 'In China, Indien, Afrika und dem Osmanischen Reich wurden Menschen absichtlich leicht mit Pocken angesteckt. Jenner nutzte 1796 die ungefährlicheren Kuhpocken. 1980 galten die Pocken weltweit als ausgerottet.'
+  wirkung: 'Impfungen verhindern Millionen Todesfälle im Jahr.'
+  schatten: 'Medizinische Versuche an Versklavten und Kolonisierten gehören ebenfalls zu dieser Geschichte.'
+  quellen: [os2-9-1, os2-15-3, who-pocken]
+- id: eisenbahn
+  titel: 'Eisenbahn'
+  zeit: '1825'
+  feld: verkehr
+  regionen: [europa, nordamerika, suedasien]
+  kurz: 'Züge verkürzten Reisen von Wochen auf Tage.'
+  entwicklung: '1825 fuhr zwischen Stockton und Darlington die erste öffentliche Bahn mit Dampflokomotiven. 1835 folgte die Strecke Nürnberg–Fürth. Um 1900 umspannten Schienen alle bewohnten Kontinente.'
+  wirkung: 'Märkte, Städte und Zeitungen wuchsen, Uhren wurden landesweit abgestimmt.'
+  schatten: 'Bahnen dienten Truppentransport, Kolonialherrschaft und im Zweiten Weltkrieg den Deportationen.'
+  quellen: [ebsco-stockton, os2-9-1, os2-10-1]
+- id: telegraf
+  titel: 'Telegraf'
+  zeit: '1837'
+  feld: kommunikation
+  regionen: [europa, nordamerika]
+  kurz: 'Nachrichten reisten erstmals schneller als Menschen.'
+  entwicklung: '1837 entstanden in Großbritannien und den USA elektrische Telegrafen. Seit 1866 verband ein dauerhaftes Kabel Europa und Amerika.'
+  wirkung: 'Börsen, Zeitungen und Regierungen handelten in Stunden statt Wochen.'
+  schatten: 'Weltreiche konnten ihre Kolonien straffer kontrollieren.'
+  quellen: [os2-9-1, osterhammel-verwandlung]
+- id: keime
+  titel: 'Keimtheorie und Hygiene'
+  zeit: '1857–1882'
+  feld: medizin
+  regionen: [europa]
+  kurz: 'Unsichtbare Lebewesen verursachen Krankheiten.'
+  entwicklung: 'Louis Pasteur wies nach, dass Gärung und Fäulnis auf Mikroorganismen beruhen. Robert Koch fand 1882 den Erreger der Tuberkulose.'
+  wirkung: 'Sauberes Wasser, Kanalisation und Desinfektion erhöhten die Lebenserwartung stark.'
+  schatten: 'Koch erprobte in Ostafrika giftige Mittel an Kranken, von denen viele erblindeten.'
+  quellen: [gale-keimtheorie, os2-9-1, osterhammel-verwandlung, nobel-koch]
+- id: elektrizitaet
+  titel: 'Elektrisches Licht und Strom'
+  zeit: '1866–1900'
+  feld: energie
+  regionen: [europa, nordamerika]
+  kurz: 'Strom brachte Licht, Motoren und neue Industrien.'
+  entwicklung: 'Werner von Siemens beschrieb 1866 das dynamoelektrische Prinzip. Thomas Edison entwickelte 1879 eine haltbarere Glühlampe, 1882 leuchteten in New York die ersten Straßenzüge.'
+  wirkung: 'Arbeit und Freizeit wurden vom Tageslicht unabhängig.'
+  schatten: 'Etwa 700 Millionen Menschen hatten noch 2022 keinen Stromanschluss.'
+  quellen: [dm-starkstrom, nps-edison, os2-9-1]
+- id: auto
+  titel: 'Automobil'
+  zeit: '1886'
+  feld: verkehr
+  regionen: [europa, nordamerika]
+  kurz: 'Der Verbrennungsmotor machte Menschen beweglich.'
+  entwicklung: 'Carl Benz meldete 1886 ein Motorfahrzeug zum Patent an. Bertha Benz bewies 1888 mit einer Fernfahrt den Nutzen. Fließbänder machten Autos ab 1913 erschwinglich.'
+  wirkung: 'Vororte, Tourismus und neue Industrien entstanden.'
+  schatten: 'Über eine Million Verkehrstote im Jahr, Abhängigkeit vom Öl und Klimafolgen.'
+  quellen: [os2-9-1, os2-15-2]
+- id: radioaktivitaet
+  titel: 'Entdeckung der Radioaktivität'
+  zeit: '1896–1898'
+  feld: energie
+  regionen: [europa]
+  kurz: 'Atome sind nicht unveränderlich.'
+  entwicklung: 'Henri Becquerel bemerkte 1896 die Strahlung von Uran. Marie und Pierre Curie fanden 1898 Polonium und Radium.'
+  wirkung: 'Neue Physik und Strahlentherapie gegen Krebs.'
+  schatten: 'Verstrahlte Arbeiterinnen und später Atomwaffen.'
+  personen: [marie-curie]
+  quellen: [nobel-curie, nobel-radium]
+- id: flugzeug
+  titel: 'Motorflug'
+  zeit: '17.12.1903'
+  feld: verkehr
+  regionen: [nordamerika, europa]
+  kurz: 'Orville und Wilbur Wright flogen mit einem steuerbaren Motorflugzeug.'
+  entwicklung: 'Otto Lilienthal hatte ab 1891 Gleitflüge erforscht. Der erste Flug der Brüder Wright dauerte zwölf Sekunden. 1927 überquerte Charles Lindbergh allein den Atlantik.'
+  wirkung: 'Heute reisen jedes Jahr Milliarden Menschen mit dem Flugzeug.'
+  schatten: 'Schon 1911 fielen Bomben aus Flugzeugen. Der Luftkrieg traf im 20. Jahrhundert Millionen Zivilisten.'
+  quellen: [os2-9-1, os2-11-3]
+- id: penicillin
+  titel: 'Penicillin'
+  zeit: '1928'
+  feld: medizin
+  regionen: [europa, nordamerika]
+  kurz: 'Das erste breit genutzte Antibiotikum rettete Millionen Menschen.'
+  entwicklung: 'Alexander Fleming entdeckte 1928 die Wirkung des Schimmelpilzes. Ein Team um Florey, Chain und Norman Heatley machte ihn ab 1940 nutzbar.'
+  wirkung: 'Wundinfektionen und Lungenentzündung verloren viel von ihrem Schrecken.'
+  schatten: 'Durch zu häufigen Einsatz werden immer mehr Bakterien unempfindlich.'
+  quellen: [nobel-penicillin]
+- id: kernspaltung
+  titel: 'Kernspaltung und Atomenergie'
+  zeit: '1938–1957'
+  feld: energie
+  regionen: [europa, nordamerika]
+  kurz: 'Die Spaltung von Uran setzt gewaltige Energie frei.'
+  entwicklung: 'Otto Hahn und Fritz Straßmann beobachteten sie 1938 in Berlin, Lise Meitner und Otto Frisch lieferten im Exil die Deutung. 1942 lief in Chicago der erste Reaktor, 1945 fielen die Atombomben.'
+  wirkung: 'Strom mit geringem Kohlendioxid-Ausstoß und Anwendungen in der Medizin.'
+  schatten: 'Atomwaffen, Unfälle und ungelöste Endlagerung. Meitner ging beim Nobelpreis leer aus.'
+  quellen: [os2-13-4, os2-15-2, osti-kernspaltung, nrc-geschichte]
+- id: computer
+  titel: 'Computer'
+  zeit: '1941'
+  feld: kommunikation
+  regionen: [europa, nordamerika]
+  kurz: 'Programmierbare Maschinen wurden zum Werkzeug fast aller Bereiche.'
+  entwicklung: 'Alan Turing beschrieb 1936 das Prinzip. Konrad Zuse stellte 1941 in Berlin die Z3 fertig, in den USA folgte 1945 ENIAC, programmiert vor allem von sechs Frauen. Transistor und Mikroprozessor machten Computer klein.'
+  wirkung: 'Wissenschaft, Verwaltung und Kommunikation wurden umgestaltet.'
+  schatten: 'Überwachung, Abhängigkeit von wenigen Konzernen und Elektroschrott.'
+  personen: [turing]
+  quellen: [sep-turing, chm-computer]
+- id: dna
+  titel: 'Struktur der DNA'
+  zeit: '1953'
+  feld: medizin
+  regionen: [europa]
+  kurz: 'Die Doppelhelix erklärt, wie Erbinformation gespeichert und kopiert wird.'
+  entwicklung: 'James Watson und Francis Crick veröffentlichten 1953 das Modell. Entscheidend waren Röntgenbilder von Rosalind Franklin, die ohne ihr Wissen gezeigt wurden.'
+  wirkung: 'Gentests, neue Medikamente und Impfstoffe auf Basis von mRNA.'
+  schatten: 'Fragen zu Eingriffen in das Erbgut und zum Schutz genetischer Daten.'
+  quellen: [os2-15-3, genome-dna]
+- id: raumfahrt
+  titel: 'Raumfahrt'
+  zeit: '1957'
+  feld: weltraum
+  regionen: [europa, nordamerika, zentralasien]
+  kurz: 'Vom ersten Satelliten zum Leben auf der Raumstation.'
+  entwicklung: '1957 startete Sputnik, 1961 umrundete Juri Gagarin die Erde, 1969 landeten Menschen auf dem Mond. Seit 2000 ist die Internationale Raumstation ständig bewohnt. 2026 umflog Artemis II mit vier Menschen den Mond.'
+  wirkung: 'Wettervorhersage, Navigation und Klimaforschung beruhen auf Satelliten.'
+  schatten: 'Raketen stammen aus der Rüstung. Die deutsche V2 wurde von KZ-Häftlingen gebaut. Weltraumschrott nimmt zu.'
+  quellen: [us-sputnik, nasa-apollo, nasa-artemis]
+- id: internet
+  titel: 'Internet'
+  zeit: '1969'
+  feld: kommunikation
+  regionen: [nordamerika, europa]
+  kurz: 'Netze von Netzen verbinden heute Milliarden Menschen.'
+  entwicklung: '1969 verband das ARPANET vier Forschungsrechner. Vinton Cerf und Robert Kahn entwickelten in den 1970er-Jahren gemeinsame Regeln. Das World Wide Web machte das Netz ab 1991 einfach bedienbar.'
+  wirkung: 'Wissen, Handel und persönlicher Austausch wurden grenzenlos.'
+  schatten: 'Falschinformation, Überwachung, Hass und ungleicher Zugang.'
+  quellen: [chm-1969, w3c-vorschlag]
+- id: ki
+  titel: 'Künstliche Intelligenz'
+  zeit: '1956'
+  feld: kommunikation
+  regionen: [nordamerika, europa, ostasien]
+  kurz: 'Programme lösen Aufgaben, für die man Denken voraussetzte.'
+  entwicklung: '1956 prägte eine Tagung in Dartmouth den Begriff. Nach Rückschlägen brachten große Datenmengen und lernende neuronale Netze ab 2012 den Durchbruch. Seit 2022 schreiben und zeichnen Programme auf Zuruf.'
+  wirkung: 'Übersetzung, Diagnose und Forschung werden schneller.'
+  schatten: 'Fehler, Vorurteile in Daten, Stromverbrauch und Folgen für die Arbeit. Eine historische Einordnung ist noch nicht möglich.'
+  personen: [turing]
+  quellen: [sep-ki, os2-15-3]

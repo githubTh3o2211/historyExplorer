@@ -1,0 +1,278 @@
+- id: byzanz
+  name: Byzantinisches Reich
+  auch: [Oströmisches Reich]
+  zeit: 330 – 1453
+  datierung: Als Anfang wird meist die Einweihung Konstantinopels 330 oder die Teilung von 395 genannt. Die Bewohner nannten sich selbst Römer.
+  regionen: [europa, vorderasien]
+  hauptstadt: Konstantinopel
+  karte: [Oströmisches Reich, Byzantinisches Reich]
+  karteJahr: 1000
+  kurz: Der Osten des Römischen Reiches überdauerte den Westen um fast 1000 Jahre.
+  entwicklung: Justinian eroberte Teile des Westens zurück. Nach großen Verlusten an die Araber erholte sich das Reich bis zum 11. Jahrhundert.
+  herrschaft: Ein Kaiser an der Spitze von Staat und Heer, unterstützt durch eine geschulte Beamtenschaft.
+  ausdehnung: Im 6. Jahrhundert große Teile des Mittelmeerraums, später Kleinasien und der Balkan.
+  wirtschaft: Eine stabile Goldmünze, Seide und die Lage zwischen Europa und Asien.
+  gesellschaft: Städte mit griechischer Bildung. Eunuchen konnten höchste Ämter erreichen.
+  religion: Orthodoxes Christentum. 1054 wurde die Spaltung von Rom sichtbar.
+  militaer: Bezirke mit eigenen Truppen und das geheim gehaltene „Griechische Feuer“.
+  kultur: Bewahrung antiker Texte, Mosaiken, Ikonen und die Hagia Sophia.
+  niedergang: Die Niederlage bei Manzikert 1071 und die Plünderung durch Kreuzfahrer 1204 schwächten das Reich, 1453 eroberten es die Osmanen.
+  nachwirkung: Die orthodoxen Kirchen, die kyrillische Schrift und das Recht Justinians.
+  herrscher:
+    - { name: Justinian I., zeit: 527–565 }
+    - { name: Herakleios, zeit: 610–641 }
+    - { name: Irene, zeit: 797–802 }
+    - { name: Basileios II., zeit: 976–1025 }
+    - { name: Alexios I. Komnenos, zeit: 1081–1118 }
+    - { name: Konstantin XI., zeit: 1449–1453 }
+  quellen: [os1-10-2, os1-13-2, os1-10-1, os1-17-1]
+- id: kalifat
+  name: Kalifate der Umayyaden und Abbasiden
+  zeit: 632 – 1258
+  regionen: [vorderasien, nordafrika, europa, zentralasien]
+  hauptstadt: Medina, Damaskus und Bagdad
+  karte: [Kalifat der Umayyaden, Kalifat der Abbasiden]
+  karteJahr: 700
+  kurz: Die Nachfolger Mohammeds herrschten über ein Gebiet von Spanien bis an den Indus.
+  entwicklung: Auf die ersten vier Kalifen folgten ab 661 die Umayyaden in Damaskus und ab 750 die Abbasiden, die Bagdad gründeten.
+  herrschaft: Der Kalif war politisches und religiöses Oberhaupt. Später bestimmten Wesire und Militärführer.
+  ausdehnung: Um 750 etwa elf Millionen Quadratkilometer.
+  wirtschaft: Handel vom Mittelmeer bis China, neue Nutzpflanzen und Papier.
+  gesellschaft: Araber, Perser, Berber und andere bildeten eine vielfältige Bevölkerung. Sklaverei war verbreitet.
+  religion: Der Streit um die Nachfolge führte zur Trennung von Sunniten und Schiiten. Juden und Christen lebten als Schutzbefohlene mit Sondersteuer.
+  militaer: Anfangs arabische Stammeskrieger, ab dem 9. Jahrhundert türkische Militärsklaven.
+  kultur: Übersetzung griechischer Werke, Algebra, Medizin und Dichtung.
+  niedergang: Regionen wurden selbstständig, 1258 zerstörten Mongolen Bagdad.
+  nachwirkung: Arabische Wissenschaft prägte die Universitäten Europas.
+  herrscher:
+    - { name: Abu Bakr, zeit: 632–634 }
+    - { name: Umar, zeit: 634–644 }
+    - { name: Muʿawiya I., zeit: 661–680 }
+    - { name: Abd al-Malik, zeit: 685–705 }
+    - { name: al-Mansur, zeit: 754–775 }
+    - { name: Harun ar-Raschid, zeit: 786–809 }
+    - { name: al-Maʾmun, zeit: 813–833 }
+  quellen: [os1-11-2, os1-11-3, kennedy-eroberungen, os1-14-2]
+- id: frankenreich
+  name: Frankenreich
+  zeit: 482 – 843
+  datierung: Chlodwigs Herrschaft begann 481 oder 482. 843 teilte der Vertrag von Verdun das Reich unter drei Enkeln Karls des Großen auf.
+  regionen: [europa]
+  hauptstadt: keine feste Hauptstadt, wichtige Pfalz in Aachen
+  karte: [Franken, Frankenreich, Frankenreich (Karolinger)]
+  karteJahr: 800
+  kurz: Das mächtigste Nachfolgereich Roms im Westen, aus dem Frankreich und Deutschland hervorgingen.
+  entwicklung: Chlodwig einte die Franken und ließ sich taufen. Die Karolinger verdrängten 751 die Merowinger.
+  herrschaft: Der König reiste von Pfalz zu Pfalz. Grafen vertraten ihn vor Ort.
+  ausdehnung: Unter Karl dem Großen von den Pyrenäen bis zur Elbe und bis Mittelitalien.
+  wirtschaft: Überwiegend Landwirtschaft auf Grundherrschaften mit abhängigen Bauern.
+  gesellschaft: Adel, Geistliche, Freie und Unfreie, verbunden durch Treue und Abgaben.
+  religion: Enges Bündnis mit dem Papst, gewaltsame Mission in Sachsen.
+  militaer: Jährliche Feldzüge und wachsende Bedeutung gepanzerter Reiter.
+  kultur: Klosterschulen, einheitliche Schrift und Abschriften antiker Werke.
+  niedergang: Erbteilungen, Machtkämpfe und Überfälle von Wikingern.
+  nachwirkung: Die Teilung von 843 legte Grundlinien der späteren Staatenwelt Westeuropas.
+  herrscher:
+    - { name: Chlodwig I., zeit: 482–511 }
+    - { name: Pippin der Jüngere, zeit: 751–768 }
+    - { name: Karl der Große, zeit: 768–814, person: karl-der-grosse }
+    - { name: Ludwig der Fromme, zeit: 814–840 }
+  quellen: [ebsco-franken, gale-merowinger, os1-13-1, fried-karl]
+- id: tang
+  name: China unter den Tang
+  zeit: 618 – 907
+  regionen: [ostasien, zentralasien]
+  hauptstadt: Chang’an
+  karte: [Tang-China]
+  karteJahr: 700
+  kurz: Eine weltoffene Zeit, in der Chang’an vermutlich die größte Stadt der Erde war.
+  entwicklung: Auf die kurzlebigen Sui folgte die Familie Li. Bis Mitte des 8. Jahrhunderts dehnte sie ihre Macht nach Westen aus.
+  herrschaft: Kaiser, drei Zentralbehörden und sechs Ministerien. Prüfungen ergänzten den Adel als Weg in Ämter.
+  ausdehnung: Bis nach Zentralasien, zeitweise Nordvietnam und Teile Koreas.
+  wirtschaft: Zuteilung von Land an Bauern, Handel über Seidenstraße und Häfen wie Kanton.
+  gesellschaft: Händler aus Persien und Sogdien lebten in den Städten. Vornehme Frauen genossen vergleichsweise viele Freiheiten.
+  religion: Daoismus und Buddhismus wurden gefördert, 845 ließ der Staat jedoch Tausende Klöster schließen.
+  militaer: Berittene Truppen und mächtige Grenzgenerale, darunter viele Nichtchinesen.
+  kultur: Die Dichter Li Bai und Du Fu, erste Blockdrucke, darunter das Diamant-Sutra von 868.
+  niedergang: Der Aufstand An Lushans und spätere Bauernaufstände entmachteten den Hof.
+  nachwirkung: Japan, Korea und Vietnam übernahmen Schrift, Recht und Stadtplanung.
+  herrscher:
+    - { name: Gaozu, zeit: 618–626 }
+    - { name: Taizong, zeit: 626–649 }
+    - { name: Gaozong, zeit: 649–683 }
+    - { name: 'Wu Zetian (eigene Dynastie Zhou)', zeit: 690–705, person: wu-zetian }
+    - { name: Xuanzong, zeit: 712–756 }
+  quellen: [lewis-tang, os1-12-2, afe-china]
+- id: song
+  name: China unter den Song
+  zeit: 960 – 1279
+  regionen: [ostasien]
+  hauptstadt: Kaifeng, ab 1138 Hangzhou
+  karte: [Song-China]
+  karteJahr: 1100
+  kurz: Wirtschaft, Technik und Städte erreichten einen Stand, der lange einzigartig war.
+  entwicklung: Taizu einte den größten Teil Chinas. 1127 ging der Norden an die Dschurdschen verloren, die Dynastie regierte im Süden weiter.
+  herrschaft: Beamte wurden vor allem durch Prüfungen ausgewählt, das Militär unterstand Zivilisten.
+  ausdehnung: Kleiner als unter den Tang, ab 1127 nur der Süden.
+  wirtschaft: Papiergeld, Kohle- und Eisenproduktion in großem Umfang, Reis mit mehreren Ernten im Jahr.
+  gesellschaft: Die Bevölkerung wuchs auf rund 100 Millionen. Das Füßebinden verbreitete sich in wohlhabenden Familien.
+  religion: Der Neokonfuzianismus Zhu Xis verband ältere Lehren mit buddhistischen Fragen.
+  militaer: Schießpulverwaffen und eine Kriegsflotte, dennoch hohe Tribute an Nachbarstaaten.
+  kultur: Landschaftsmalerei, Porzellan und Buchdruck. Bi Sheng erfand um 1040 bewegliche Lettern aus Ton.
+  niedergang: Nach jahrzehntelangem Widerstand siegte Kublai Khan 1279 in einer Seeschlacht.
+  nachwirkung: Die Prüfungen blieben bis 1905 das Tor zum Staatsdienst.
+  herrscher:
+    - { name: Taizu, zeit: 960–976 }
+    - { name: Huizong, zeit: 1100–1126 }
+    - { name: Gaozong, zeit: 1127–1162 }
+  quellen: [kuhn-song, os1-14-1, afe-song]
+- id: seldschuken
+  name: Reich der Großseldschuken
+  zeit: 1037 – 1194
+  regionen: [vorderasien, zentralasien]
+  hauptstadt: Nischapur, Rey und Isfahan
+  karte: [Seldschukenreich]
+  karteJahr: 1100
+  kurz: Ein türkisches Reich, das den Kalifen in Bagdad schützte und Kleinasien für türkische Siedler öffnete.
+  entwicklung: Aus der Steppe kommende Oghusen eroberten Iran und zogen 1055 in Bagdad ein.
+  herrschaft: Der Sultan regierte im Namen des Kalifen, der Wesir Nizam al-Mulk ordnete die Verwaltung.
+  ausdehnung: Um 1090 von Zentralasien bis an die Ägäis.
+  wirtschaft: Offiziere erhielten Steuereinnahmen aus Land statt Sold.
+  gesellschaft: Persische Beamte, türkische Krieger und eine vielfältige Stadtbevölkerung.
+  religion: Förderung des sunnitischen Islam gegen schiitische Rivalen.
+  militaer: Bewegliche berittene Bogenschützen, Sieg über Byzanz bei Manzikert 1071.
+  kultur: Hochschulen in vielen Städten, Moscheen in Isfahan und der Gelehrte Omar Chayyam.
+  niedergang: Erbstreitigkeiten, Kreuzzüge und Angriffe aus Zentralasien.
+  nachwirkung: In Kleinasien entstand das Sultanat der Rum-Seldschuken, später das Osmanische Reich.
+  herrscher:
+    - { name: Tughril Beg, zeit: 1037–1063 }
+    - { name: Alp Arslan, zeit: 1063–1072 }
+    - { name: Malik Schah, zeit: 1072–1092 }
+  quellen: [gale-ausbreitung-islam, gale-seldschuken, os1-13-2]
+- id: heiliges-roemisches-reich
+  name: Heiliges Römisches Reich
+  zeit: 962 – 6.8.1806
+  regionen: [europa]
+  hauptstadt: keine feste Hauptstadt, ab 1663 Reichstag in Regensburg, Kaiserhof meist in Wien
+  karte: [Heiliges Römisches Reich, Ostfrankenreich]
+  karteJahr: 1200
+  kurz: Ein Verband Hunderter Fürstentümer und Städte unter einem gewählten Kaiser, der über 800 Jahre bestand.
+  entwicklung: Otto I. wurde 962 in Rom gekrönt. Ab dem 13. Jahrhundert gewannen die Landesfürsten an Macht.
+  herrschaft: Kurfürsten wählten den König. Reichstag, Reichskreise und zwei oberste Gerichte hielten den Verband zusammen.
+  ausdehnung: Deutschland, Österreich, Böhmen, Teile Italiens, Burgunds und der Niederlande.
+  wirtschaft: Bergbau, Tuchherstellung und Fernhandel in Städten wie Nürnberg und Augsburg, im Norden die Hanse.
+  gesellschaft: Ständeordnung mit Adel, Geistlichkeit, Stadtbürgern und einer großen Mehrheit abhängiger Bauern.
+  religion: Seit 1555 lebten katholische und lutherische, seit 1648 auch reformierte Gebiete anerkannt nebeneinander.
+  militaer: Kein stehendes Heer des Reiches, die Kreise stellten Truppen.
+  kultur: Zahlreiche Residenzen und über 40 Universitäten machten das Land kulturell vielfältig.
+  niedergang: Preußen und Österreich wurden zu Großmächten. Unter dem Druck Napoleons legte Franz II. die Krone nieder.
+  nachwirkung: Die föderale Tradition prägt Deutschland bis heute. Frühere Urteile sahen im Reich nur Schwäche, neuere betonen Rechtssicherheit und Ausgleich.
+  herrscher:
+    - { name: Otto I., zeit: 962–973 }
+    - { name: Heinrich IV., zeit: 1084–1105 }
+    - { name: Friedrich I. Barbarossa, zeit: 1155–1190 }
+    - { name: Friedrich II., zeit: 1220–1250 }
+    - { name: Karl IV., zeit: 1355–1378 }
+    - { name: Maximilian I., zeit: 1508–1519 }
+    - { name: Karl V., zeit: 1519–1556 }
+    - { name: Ferdinand II., zeit: 1619–1637 }
+    - { name: Franz II., zeit: 1792–1806 }
+  quellen: [wilson-hrr, os2-5-1, hls-hrr]
+- id: mongolen
+  name: Mongolisches Reich
+  zeit: 1206 – 1368
+  datierung: Ab etwa 1260 handelten vier Teilreiche weitgehend selbstständig. 1368 endete die mongolische Herrschaft in China.
+  regionen: [zentralasien, ostasien, vorderasien, europa]
+  hauptstadt: Karakorum, später Peking (Dadu)
+  karte: [Mongolen, Yuan-China (Großkhanat), Goldene Horde, Ilchanat, Tschagatai-Khanat]
+  karteJahr: 1279
+  kurz: Das größte zusammenhängende Landreich der Geschichte. Es verband Europa und Ostasien so eng wie nie zuvor.
+  entwicklung: Dschingis Khan und seine Nachfolger eroberten in rund 70 Jahren Gebiete von Korea bis Ungarn.
+  herrschaft: Der Großkhan wurde auf einer Versammlung bestimmt. In den Provinzen dienten Fachleute vieler Völker.
+  ausdehnung: Um 1279 etwa 24 Millionen Quadratkilometer.
+  wirtschaft: Schutz von Karawanen, Poststationen und Steuern auf Handel.
+  gesellschaft: Mongolen standen über den Unterworfenen. Frauen wie Töregene führten zeitweise die Regierung.
+  religion: Duldung aller Bekenntnisse, später Übertritt der westlichen Khane zum Islam.
+  militaer: Reiterheere mit zusammengesetzten Bögen, eiserner Disziplin und Belagerungstechnik aus China und Persien.
+  kultur: Austausch von Karten, Heilkunde, Drucktechnik und Kunststilen.
+  niedergang: Erbstreit, Hungersnöte, Seuchen und Aufstände in China.
+  nachwirkung: In Russland und Zentralasien wirkten die Teilreiche bis ins 15. und 16. Jahrhundert.
+  herrscher:
+    - { name: Dschingis Khan, zeit: 1206–1227, person: dschingis-khan }
+    - { name: Ögedei, zeit: 1229–1241 }
+    - { name: Möngke, zeit: 1251–1259 }
+    - { name: Kublai Khan, zeit: 1260–1294 }
+  quellen: [os1-14-2, os1-14-3, morgan-mongolen, afe-china]
+- id: delhi
+  name: Sultanat von Delhi
+  zeit: 1206 – 1526
+  regionen: [suedasien]
+  hauptstadt: Delhi
+  karte: [Sultanat von Delhi]
+  karteJahr: 1300
+  kurz: Fünf muslimische Dynastien türkischer und afghanischer Herkunft regierten Nordindien.
+  entwicklung: Der frühere Militärsklave Aibak machte sich 1206 selbstständig. Um 1330 beherrschte das Sultanat fast ganz Indien.
+  herrschaft: Sultane mit einem Hofadel verschiedener Herkunft. Von 1236 bis 1240 regierte mit Raziya eine Frau.
+  ausdehnung: Zunächst Nordindien, unter Muhammad ibn Tughluq weit in den Süden.
+  wirtschaft: Abgaben auf Ernten. Ein Versuch mit Münzen aus unedlem Metall scheiterte im 14. Jahrhundert.
+  gesellschaft: Eine muslimische Führungsschicht über einer überwiegend hinduistischen Bevölkerung.
+  religion: Tempelzerstörungen und Schutz bestanden nebeneinander. Sufis gewannen viele Anhänger.
+  militaer: Reiterei hielt im 13. und 14. Jahrhundert mehrere mongolische Angriffe auf.
+  kultur: Das Qutb Minar in Delhi und der Dichter Amir Chusrau.
+  niedergang: Timur plünderte Delhi 1398, 1526 unterlag der letzte Sultan Babur.
+  nachwirkung: Aus Kontakten der Sprachen entwickelten sich Hindi und Urdu.
+  herrscher:
+    - { name: Qutb ad-Din Aibak, zeit: 1206–1210 }
+    - { name: Raziya, zeit: 1236–1240 }
+    - { name: Ala ad-Din Chaldschi, zeit: 1296–1316 }
+    - { name: Muhammad ibn Tughluq, zeit: 1325–1351 }
+  quellen: [os1-14-4, thapar-indien, afe-suedasien]
+- id: mali
+  name: Reich von Mali
+  zeit: um 1235 – um 1600
+  regionen: [subsahara]
+  hauptstadt: vermutlich Niani, die Lage ist umstritten
+  karte: [Mali-Reich]
+  karteJahr: 1300
+  kurz: Gold und Salz machten Mali zum mächtigsten Staat Westafrikas im 14. Jahrhundert.
+  entwicklung: Nach der Überlieferung besiegte Sundiata Keita um 1235 den König der Sosso.
+  herrschaft: Der Mansa regierte mit einer Versammlung wichtiger Familien und Statthaltern.
+  ausdehnung: Vom Atlantik bis Gao am Niger.
+  wirtschaft: Gold aus Bambuk und Bure gegen Salz aus der Sahara, dazu Kupfer und Handel mit Versklavten.
+  gesellschaft: Freie, erbliche Berufsgruppen wie Schmiede und Griots sowie Unfreie.
+  religion: Der Islam am Hof und in Städten, auf dem Land ältere Glaubensformen.
+  militaer: Bogenschützen und Reiterei.
+  kultur: Lehmmoscheen und Handschriften in Timbuktu. Griots bewahren das Epos von Sundiata bis heute.
+  niedergang: Thronkämpfe und der Aufstieg Songhais ab dem 15. Jahrhundert.
+  nachwirkung: Der heutige Staat Mali trägt seit 1960 den Namen.
+  herrscher:
+    - { name: Sundiata Keita, zeit: um 1235 – um 1255 }
+    - { name: Mansa Musa, zeit: um 1312 – um 1337, person: mansa-musa }
+    - { name: Mansa Sulayman, zeit: um 1341 – um 1360 }
+  quellen: [os1-15-3, gomez-westafrika, os1-15-2]
+- id: japan
+  name: Japan
+  zeit: um 300 – 1947
+  datierung: Beginn mit den großen Hügelgräbern der Yamato-Herrscher. 1947 trat die demokratische Verfassung in Kraft, das Kaiserhaus besteht als Symbol fort.
+  regionen: [ostasien]
+  hauptstadt: Nara, Kyoto, Kamakura, Edo (Tokio)
+  karte: [Japan, Japan (Yamato), Japan (Heian-Zeit), Japan (Kamakura-Zeit), Japan (Zeit der streitenden Reiche), Japan (Tokugawa-Shogunat), Japanisches Kaiserreich]
+  karteJahr: 1914
+  kurz: Von Hofadel und Kriegern bis zur Industriemacht. Der Kaiser blieb im Amt, die Macht lag meist bei anderen.
+  entwicklung: Auf die Yamato-Könige folgten der Hof von Nara und Heian, ab 1185 Regierungen der Shogune und 1868 die Meiji-Restauration.
+  herrschaft: Lange regierten Shogune und Regionalfürsten im Namen des Kaisers, ab 1889 galt eine Verfassung.
+  ausdehnung: Von den Hauptinseln bis zu einem Kolonialreich in Taiwan, Korea und der Mandschurei bis 1945.
+  wirtschaft: Reis als Grundlage, in der Edo-Zeit große Städte und Märkte, ab 1870 schnelle Industrialisierung.
+  gesellschaft: Kriegeradel, Bauern, Handwerker und Händler, bis 1871 rechtlich getrennt.
+  religion: Shintō und Buddhismus gehören eng zusammen. Das Christentum war von 1614 bis 1873 verboten.
+  militaer: Samurai prägten das Mittelalter, ab 1873 galt Wehrpflicht.
+  kultur: Die „Geschichte vom Prinzen Genji“, Nō-Theater, Farbholzschnitte und Dichtung.
+  niedergang: Das Kaiserreich endete nach Expansion und Verbrechen in Asien mit der Kapitulation 1945.
+  nachwirkung: Japan wurde eine Demokratie und zeitweise zweitgrößte Volkswirtschaft der Welt.
+  herrscher:
+    - { name: 'Kanmu (Kaiser)', zeit: 781–806 }
+    - { name: 'Minamoto no Yoritomo (Shogun)', zeit: 1192–1199 }
+    - { name: 'Tokugawa Ieyasu (Shogun)', zeit: 1603–1605 }
+    - { name: 'Meiji (Kaiser)', zeit: 1867–1912 }
+    - { name: 'Shōwa, Hirohito (Kaiser)', zeit: 1926–1989 }
+  quellen: [os1-12-3, jansen-japan, os2-9-1, afe-japan, us-japan-besatzung]

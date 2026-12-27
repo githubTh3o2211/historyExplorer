@@ -1,0 +1,444 @@
+- id: perikles-rede
+  titel: Totenrede des Perikles
+  art: Rede in einem Geschichtswerk
+  zeit: 431 v. Chr.
+  datierung: Gehalten wurde die Rede im Winter 431/430 v. Chr., aufgeschrieben hat sie Thukydides später.
+  regionen: [europa]
+  urheber: Thukydides, der die Rede des Perikles wiedergibt
+  adressat: Bürger Athens, später Leser des Geschichtswerks
+  sprache: Altgriechisch
+  ort: Überliefert in mittelalterlichen Handschriften des „Peloponnesischen Krieges“
+  auszug:
+    text: Unsere Verfassung begünstigt die vielen statt der wenigen, deshalb heißt sie Demokratie. Vor den Gesetzen haben alle bei ihren persönlichen Streitigkeiten gleiches Recht.
+    stelle: Thukydides, Buch 2, Kapitel 37
+    bearbeitung: Eigene deutsche Übertragung nach der verlinkten englischen Übersetzung, nicht fachwissenschaftlich geprüft.
+  kontext: Athen ehrt die ersten Gefallenen des Peloponnesischen Krieges. Die Stadt führt ein Bündnis an, das viele Verbündete als Unterdrückung empfinden.
+  intention: Perikles will Trost spenden und die Bürger auf weitere Opfer einstimmen, indem er ihre Stadt als Vorbild beschreibt.
+  perspektive: Es spricht ein führender Politiker aus vornehmer Familie. Frauen, Sklaven und Verbündete kommen kaum oder gar nicht vor.
+  ueberlieferung: Thukydides schreibt selbst, dass er Reden nicht wörtlich wiedergeben konnte, sondern so, wie es zur Lage passte.
+  aussagekraft: Die Rede zeigt, wie Athen sich selbst sehen wollte und welche Werte öffentlich galten.
+  grenzen: Sie beweist nicht, dass die Demokratie tatsächlich so gerecht war. Politische Rechte hatte nur eine Minderheit der Bewohner.
+  fragen:
+    - { frage: 'Wer gehört zu den „vielen“, von denen die Rede spricht?', hinweis: 'Nur erwachsene männliche Bürger durften abstimmen. Frauen, Sklaven und zugezogene Metöken waren ausgeschlossen.' }
+    - { frage: 'Warum lobt ein Politiker im Krieg die eigene Verfassung?', hinweis: 'Der Vergleich mit Sparta gibt dem Tod der Soldaten einen Sinn und stärkt die Bereitschaft, weiterzukämpfen.' }
+  ereignisse: [peloponnesischer-krieg, kleisthenes]
+  quellen: [fordham-perikles, os1-6-2]
+- id: ashoka-edikt
+  titel: Dreizehntes Felsedikt Ashokas
+  art: Königliche Inschrift
+  zeit: um 256 v. Chr.
+  regionen: [suedasien]
+  urheber: König Ashoka
+  adressat: Untertanen, Beamte und eigene Nachkommen
+  sprache: Prakrit in Brahmi- und Kharoshthi-Schrift
+  ort: Felsen an mehreren Orten, darunter Girnar und Shahbazgarhi
+  auszug:
+    text: Hundertfünfzigtausend Menschen wurden verschleppt, hunderttausend getötet und noch viele mehr starben. […] Nun empfindet der Göttergeliebte tiefe Reue darüber, dass er die Kalinga erobert hat.
+    stelle: Großes Felsedikt XIII, gekürzt
+    bearbeitung: Eigene deutsche Übertragung nach der englischen Übersetzung von S. Dhammika (1993), nicht fachwissenschaftlich geprüft.
+  kontext: Acht Jahre nach seiner Krönung hat Ashoka das Königreich Kalinga erobert.
+  intention: Der König stellt sich als geläuterter Herrscher dar und wirbt für eine Eroberung durch gutes Beispiel statt durch Waffen.
+  perspektive: Es spricht der Sieger. Stimmen der Besiegten sind nicht erhalten.
+  ueberlieferung: Die Inschriften sind im Original erhalten. Die Schrift wurde erst 1837 von James Prinsep entziffert.
+  aussagekraft: Ein seltenes Zeugnis dafür, dass ein Herrscher eigenes Unrecht öffentlich eingesteht.
+  grenzen: Runde Zahlen sind keine Zählung. An den Felsen in Kalinga selbst fehlt dieses Edikt, dort steht ein anderer Text.
+  fragen:
+    - { frage: 'Welche Folgen hat die Reue nach dem Text und welche nicht?', hinweis: 'Ashoka verspricht Milde, gibt das eroberte Land aber nicht zurück und droht aufsässigen Waldvölkern weiter mit Strafe.' }
+    - { frage: 'Warum lässt ein König diesen Text in Fels schlagen?', hinweis: 'Die Botschaft soll dauerhaft und im ganzen Reich sichtbar sein. Beamte lasen solche Texte öffentlich vor.' }
+  ereignisse: [kalinga-krieg]
+  personen: [ashoka]
+  quellen: [ashoka-edikte, os1-5-4]
+- id: res-gestae
+  titel: Tatenbericht des Augustus
+  art: Politischer Rechenschaftsbericht, Inschrift
+  zeit: '14'
+  regionen: [europa, vorderasien]
+  urheber: Kaiser Augustus
+  adressat: Römische Öffentlichkeit und Bewohner der Provinzen
+  sprache: Latein, in Kleinasien auch griechische Übersetzung
+  ort: Tempel des Augustus in Ankara (Monumentum Ancyranum)
+  auszug:
+    text: Nachdem ich die Bürgerkriege beendet hatte und mit Zustimmung aller die volle Gewalt besaß, übertrug ich das Gemeinwesen aus meiner Macht wieder dem Senat und dem römischen Volk.
+    stelle: Res Gestae, Kapitel 34, gekürzt
+    bearbeitung: Eigene deutsche Übertragung nach der englischen Übersetzung von F. W. Shipley, nicht fachwissenschaftlich geprüft.
+  kontext: Augustus hinterließ den Text, damit er vor seinem Grabmal in Rom angebracht werde.
+  intention: Er rechtfertigt seine Alleinherrschaft als Rettung der Republik.
+  perspektive: Der Mächtigste berichtet über sich selbst. Gegner nennt er nicht mit Namen, sondern etwa „eine Partei“.
+  ueberlieferung: Die Bronzetafeln in Rom sind verloren. Der Text ist durch Abschriften in Stein aus Kleinasien fast vollständig bekannt.
+  aussagekraft: Der Bericht zeigt, wie der Kaiser gesehen werden wollte und wie wichtig republikanische Formen blieben.
+  grenzen: Gewalt und Verfolgungen vor 27 v. Chr. kommen nicht oder nur beschönigt vor.
+  fragen:
+    - { frage: 'Gab Augustus die Macht wirklich ab?', hinweis: 'Er behielt den Oberbefehl über die meisten Truppen und wichtige Provinzen. Die Rückgabe war vor allem eine Form.' }
+  ereignisse: [augustus-prinzipat]
+  personen: [augustus]
+  quellen: [livius-resgestae, os1-6-5]
+- id: prokop-pest
+  titel: Prokop über die Pest in Konstantinopel
+  art: Geschichtswerk eines Augenzeugen
+  zeit: '542'
+  regionen: [europa, vorderasien]
+  urheber: Prokop von Caesarea
+  adressat: Gebildete Leser
+  sprache: Griechisch
+  ort: Überliefert in mittelalterlichen Handschriften der „Kriegsgeschichte“
+  auszug:
+    text: In dieser Zeit gab es eine Seuche, durch die beinahe die ganze Menschheit vernichtet worden wäre.
+    stelle: Kriegsgeschichte, Buch 2, Kapitel 22
+    bearbeitung: Eigene deutsche Übertragung nach der verlinkten englischen Übersetzung, nicht fachwissenschaftlich geprüft.
+  kontext: Unter Kaiser Justinian erreicht die erste bekannte Pestwelle über Ägypten die Hauptstadt.
+  intention: Prokop will das Unfassbare beschreiben und zeigen, dass gelehrte Erklärungen versagen.
+  perspektive: Ein Beamter aus dem Umfeld des Feldherrn Belisar, der den Kaiser in einer anderen Schrift heftig angriff.
+  ueberlieferung: Das Werk wurde im Mittelalter mehrfach abgeschrieben. Prokop orientierte sich in der Form an Thukydides.
+  aussagekraft: Er beschreibt Krankheitszeichen so genau, dass die Pest erkennbar ist. Untersuchungen alter DNA haben den Erreger bestätigt.
+  grenzen: Zahlen wie zehntausend Tote am Tag lassen sich nicht überprüfen. Wie stark die Bevölkerung insgesamt sank, ist umstritten.
+  fragen:
+    - { frage: 'Wie lässt sich eine solche Beschreibung heute überprüfen?', hinweis: 'Durch Funde von Massengräbern, DNA des Erregers, Papyri, Münzen und Pollen, die Ackerbau nachweisen.' }
+  ereignisse: [justinian]
+  quellen: [fordham-prokop, os1-10-2]
+- id: urban-clermont
+  titel: Aufruf Papst Urbans II. zum Kreuzzug
+  art: Predigt in fünf späteren Berichten
+  zeit: 27.11.1095
+  regionen: [europa, vorderasien]
+  urheber: Fünf Chronisten, darunter Fulcher von Chartres und Robert der Mönch
+  adressat: Geistliche und Ritter in Clermont, später Leser in Klöstern
+  sprache: Latein
+  ort: Überliefert in Handschriften verschiedener Chroniken
+  auszug:
+    text: Aus dem Gebiet von Jerusalem und der Stadt Konstantinopel ist eine schreckliche Nachricht gekommen und uns schon oft zu Ohren gelangt.
+    stelle: Fassung Roberts des Mönchs
+    bearbeitung: Eigene deutsche Übertragung nach der verlinkten englischen Übersetzung, nicht fachwissenschaftlich geprüft.
+  kontext: Der byzantinische Kaiser hat um Hilfe gegen die Seldschuken gebeten. In Europa versucht die Kirche, Fehden einzudämmen.
+  intention: Die Rede soll Ritter für einen bewaffneten Zug in den Osten gewinnen.
+  perspektive: Muslime erscheinen nur als Feindbild. Die Schilderungen von Grausamkeiten dienen der Mobilisierung.
+  ueberlieferung: Ein Originaltext fehlt. Die meisten Berichte entstanden nach der Eroberung Jerusalems 1099 und kennen das Ergebnis.
+  aussagekraft: Die Berichte zeigen, wie der Kreuzzug nachträglich begründet wurde.
+  grenzen: Was der Papst wörtlich sagte und welche Rolle Jerusalem spielte, lässt sich nicht sicher bestimmen.
+  fragen:
+    - { frage: 'Fünf Berichte unterscheiden sich stark. Was folgt daraus?', hinweis: 'Gemeinsamkeiten sind glaubwürdiger, etwa Hilferuf und Ablass. Einzelheiten verraten mehr über den jeweiligen Verfasser.' }
+    - { frage: 'Was unterscheidet eine Rede von einem Bericht über eine Rede?', hinweis: 'Zwischen Ereignis und Text liegen Erinnerung, Absicht und Zeitabstand des Schreibers.' }
+  ereignisse: [aufruf-kreuzzug]
+  quellen: [fordham-urban, asbridge-kreuzzuege]
+- id: magna-carta-text
+  titel: Magna Carta
+  art: Urkunde
+  zeit: 15.6.1215
+  regionen: [europa]
+  urheber: König Johann, auf Druck aufständischer Barone
+  adressat: Freie Männer Englands, vor allem der Adel
+  sprache: Latein
+  ort: Vier Ausfertigungen von 1215, zwei in der British Library sowie je eine in Lincoln und Salisbury
+  auszug:
+    text: Kein freier Mann soll ergriffen, eingesperrt oder seiner Rechte und seines Besitzes beraubt werden […] außer durch das rechtmäßige Urteil von seinesgleichen oder nach dem Recht des Landes.
+    stelle: Artikel 39, gekürzt
+    bearbeitung: Eigene deutsche Übertragung nach der englischen Übersetzung von G. R. C. Davis (British Library), nicht fachwissenschaftlich geprüft.
+  kontext: Nach verlorenen Kriegen in Frankreich und hohen Abgaben besetzen Barone London.
+  intention: Die Barone wollen den König an Regeln binden und ihre eigenen Rechte sichern.
+  perspektive: Der Text spiegelt die Interessen des Adels. Unfreie Bauern, die Mehrheit der Bevölkerung, erhalten kaum Schutz.
+  ueberlieferung: Originale Ausfertigungen sind erhalten. Eine Unterschrift gab es nicht, der König ließ sein Siegel anbringen.
+  aussagekraft: Die Urkunde belegt, dass auch ein König an Recht gebunden werden konnte.
+  grenzen: Eine Verfassung oder Demokratie war sie nicht. Ihre große Bedeutung erhielt sie erst durch spätere Deutungen.
+  fragen:
+    - { frage: 'Wer ist mit „freier Mann“ gemeint?', hinweis: 'Eine Minderheit. Hörige Bauern waren nicht frei, und Frauen werden nur in einzelnen Artikeln genannt, etwa als Witwen.' }
+  ereignisse: [magna-carta]
+  quellen: [fordham-magna, na-uk-magna]
+- id: ibn-battuta-mali
+  titel: Ibn Battuta über Mali
+  art: Reisebericht
+  zeit: 1352–1353
+  regionen: [subsahara, nordafrika]
+  urheber: Ibn Battuta, aufgezeichnet von Ibn Dschuzayy
+  adressat: Sultan von Marokko und gebildete Leser
+  sprache: Arabisch
+  ort: Handschriften, unter anderem in der Nationalbibliothek in Paris
+  auszug:
+    text: Sie sind selten ungerecht und verabscheuen Unrecht mehr als jedes andere Volk. […] In ihrem Land herrscht vollkommene Sicherheit.
+    stelle: Reisen, Abschnitt über Mali, gekürzt
+    bearbeitung: Eigene deutsche Übertragung nach der verlinkten englischen Übersetzung, nicht fachwissenschaftlich geprüft.
+  kontext: Nach fast 30 Jahren Reisen besucht der Rechtsgelehrte aus Tanger das Reich von Mali unter Mansa Sulayman.
+  intention: Er berichtet seinem Auftraggeber über fremde Länder und beurteilt sie nach den Regeln des Islam.
+  perspektive: Ein arabisch gebildeter Muslim lobt Rechtspflege und Frömmigkeit und kritisiert Kleidung und freies Auftreten der Frauen.
+  ueberlieferung: Ibn Battuta diktierte aus dem Gedächtnis. Teile anderer Abschnitte sind aus älteren Büchern übernommen.
+  aussagekraft: Einer der wenigen Augenzeugenberichte über das mittelalterliche Westafrika.
+  grenzen: Er sah vor allem Hof und Handelsstädte. Die Bewohner kommen nicht selbst zu Wort.
+  fragen:
+    - { frage: 'Welche Maßstäbe legt der Reisende an?', hinweis: 'Er vergleicht mit dem, was er aus arabischen Städten kennt. Lob und Tadel sagen deshalb auch etwas über ihn.' }
+  ereignisse: [mansa-musa]
+  quellen: [fordham-battuta, os1-15-3]
+- id: boccaccio-pest
+  titel: Boccaccio über die Pest in Florenz
+  art: Einleitung eines literarischen Werks
+  zeit: um 1350
+  regionen: [europa]
+  urheber: Giovanni Boccaccio
+  adressat: Leserinnen und Leser des „Decamerone“
+  sprache: Italienisch
+  ort: Autograf der Fassung um 1370 in der Staatsbibliothek zu Berlin
+  auszug:
+    text: Der Bruder verließ den Bruder, der Onkel den Neffen, die Schwester den Bruder und oft auch die Frau ihren Mann.
+    stelle: Decamerone, Einleitung zum ersten Tag, gekürzt
+    bearbeitung: Eigene deutsche Übertragung nach der verlinkten englischen Übersetzung, nicht fachwissenschaftlich geprüft.
+  kontext: 1348 erreicht die Pest Florenz und tötet einen großen Teil der Einwohner.
+  intention: Die düstere Einleitung bildet den Gegensatz zu den heiteren Geschichten, die sich zehn junge Leute auf dem Land erzählen.
+  perspektive: Ein gebildeter Florentiner beschreibt den Zusammenbruch der Ordnung in seiner Stadt.
+  ueberlieferung: Zahlreiche Handschriften, darunter eine eigenhändige des Autors.
+  aussagekraft: Angst, Flucht und überforderte Begräbnisse werden auch in anderen Berichten beschrieben.
+  grenzen: Es ist Literatur. Einzelne Wendungen gehen auf ältere Vorbilder zurück, und viele Menschen pflegten ihre Angehörigen trotz der Gefahr.
+  fragen:
+    - { frage: 'Darf man einen literarischen Text als Geschichtsquelle nutzen?', hinweis: 'Ja, wenn Gattung und Absicht bedacht und Angaben mit anderen Quellen wie Testamenten oder Stadtakten verglichen werden.' }
+  ereignisse: [schwarzer-tod]
+  quellen: [fordham-boccaccio, benedictow-pest]
+- id: kolumbus-tagebuch
+  titel: Bordbuch des Kolumbus
+  art: Schiffstagebuch
+  zeit: 12.10.1492
+  regionen: [mittelamerika, europa]
+  urheber: Christoph Kolumbus, bearbeitet von Bartolomé de Las Casas
+  adressat: Isabella I. und Ferdinand II.
+  sprache: Spanisch
+  ort: Das Original ist verschollen. Die Abschrift liegt in der spanischen Nationalbibliothek in Madrid.
+  auszug:
+    text: Mir scheint, dass die Leute klug sind und gute Diener wären.
+    stelle: Eintrag vom 12. Oktober 1492
+    bearbeitung: Eigene deutsche Übertragung nach der verlinkten englischen Übersetzung, nicht fachwissenschaftlich geprüft.
+  kontext: Am selben Tag hat die Flotte eine Insel der Bahamas erreicht, deren Bewohner sie freundlich empfangen.
+  intention: Kolumbus will seinen Geldgebern zeigen, dass sich die Reise lohnt.
+  perspektive: Er beurteilt die Taíno danach, welchen Nutzen sie für Spanien haben könnten.
+  ueberlieferung: Las Casas fasste das Tagebuch um 1530 zusammen. Teile gibt er wörtlich wieder, andere nacherzählt.
+  aussagekraft: Schon der erste Eintrag zeigt den Blick, aus dem Unterwerfung und Zwangsarbeit folgten.
+  grenzen: Wie die Taíno die Ankunft erlebten, erfährt man nicht. Kolumbus verstand ihre Sprache nicht.
+  fragen:
+    - { frage: 'Was verrät der Satz über die Absichten des Schreibers?', hinweis: 'Menschen, die er seit Stunden kennt, betrachtet er bereits als mögliche Diener.' }
+    - { frage: 'Wessen Sicht fehlt?', hinweis: 'Die der Taíno. Sie hinterließen keine schriftlichen Berichte, archäologische Funde können nur einen Teil ergänzen.' }
+  ereignisse: [kolumbus-1492]
+  personen: [kolumbus]
+  quellen: [fordham-kolumbus, restall-mythen]
+- id: luther-albrecht
+  titel: Luthers Brief an Albrecht von Mainz
+  art: Brief
+  zeit: 31.10.1517
+  regionen: [europa]
+  urheber: Martin Luther
+  adressat: Albrecht von Brandenburg, Erzbischof von Mainz und Magdeburg
+  sprache: Latein
+  ort: Reichsarchiv in Stockholm
+  auszug:
+    text: Die unglücklichen Seelen glauben, sie seien ihrer Seligkeit sicher, wenn sie Ablassbriefe gekauft haben.
+    stelle: Brief vom 31. Oktober 1517, gekürzt
+    bearbeitung: Eigene deutsche Übertragung nach der verlinkten englischen Übersetzung, nicht fachwissenschaftlich geprüft.
+  kontext: Im Namen des Erzbischofs wird Ablass verkauft, dessen Ertrag auch seine Schulden tilgen soll.
+  intention: Luther bittet um ein Ende der irreführenden Predigten und legt seine Thesen bei.
+  perspektive: Ein Mönch und Professor schreibt sehr ehrerbietig an einen der mächtigsten Kirchenfürsten.
+  ueberlieferung: Der eigenhändige Brief ist erhalten.
+  aussagekraft: Er belegt, dass Luther zuerst eine Debatte und Abhilfe innerhalb der Kirche wollte.
+  grenzen: Vom Anschlag an die Kirchentür steht hier nichts. Er ist nur durch spätere Berichte bekannt.
+  fragen:
+    - { frage: 'Wollte Luther 1517 eine neue Kirche gründen?', hinweis: 'Der Brief spricht dagegen. Er wendet sich an seinen Vorgesetzten und kritisiert einen Missbrauch.' }
+  ereignisse: [thesen-luthers]
+  personen: [luther]
+  quellen: [fordham-luther, sep-luther]
+- id: unabhaengigkeitserklaerung
+  titel: Unabhängigkeitserklärung der USA
+  art: Politische Erklärung
+  zeit: 4.7.1776
+  regionen: [nordamerika]
+  urheber: Zweiter Kontinentalkongress, Entwurf von Thomas Jefferson
+  adressat: Öffentlichkeit in den Kolonien und in Europa
+  sprache: Englisch
+  ort: Nationalarchiv in Washington
+  auszug:
+    text: Wir halten diese Wahrheiten für offensichtlich, dass alle Menschen gleich geschaffen sind, dass sie von ihrem Schöpfer mit bestimmten unveräußerlichen Rechten ausgestattet sind und dass dazu Leben, Freiheit und das Streben nach Glück gehören.
+    stelle: Zweiter Absatz
+    bearbeitung: Eigene deutsche Übertragung des englischen Originals nach der Umschrift des Nationalarchivs.
+  kontext: Seit April 1775 kämpfen Kolonisten gegen britische Truppen.
+  intention: Der Kongress rechtfertigt die Trennung und wirbt um Unterstützung, vor allem in Frankreich.
+  perspektive: Vertreter weißer, meist wohlhabender Männer. Jefferson besaß im Lauf seines Lebens über 600 versklavte Menschen.
+  ueberlieferung: Das unterzeichnete Pergament ist erhalten, aber stark verblasst. Entwürfe zeigen Streichungen, darunter eine Kritik am Sklavenhandel.
+  aussagekraft: Zentraler Text für die Idee, dass Regierungen ihre Macht von den Regierten erhalten.
+  grenzen: Gleichheit galt praktisch nicht für Versklavte, Indigene und Frauen. Spätere Bewegungen beriefen sich genau auf diesen Widerspruch.
+  fragen:
+    - { frage: 'Wie passt „alle Menschen“ zur Sklaverei?', hinweis: 'Der Widerspruch war Zeitgenossen bewusst. Abolitionisten und Bürgerrechtler nutzten den Satz als Versprechen, das eingelöst werden muss.' }
+  ereignisse: [unabhaengigkeit-usa]
+  quellen: [na-unabhaengigkeit, os2-7-3]
+- id: menschenrechte-1789
+  titel: Erklärung der Menschen- und Bürgerrechte
+  art: Politische Erklärung
+  zeit: 26.8.1789
+  regionen: [europa]
+  urheber: Französische Nationalversammlung
+  adressat: Bürger Frankreichs und die Welt
+  sprache: Französisch
+  ort: Nationalarchiv in Paris
+  auszug:
+    text: Die Menschen werden frei und gleich an Rechten geboren und bleiben es. Gesellschaftliche Unterschiede dürfen nur im allgemeinen Nutzen begründet sein.
+    stelle: Artikel 1
+    bearbeitung: Eigene deutsche Übertragung nach der verlinkten englischen Übersetzung, nicht fachwissenschaftlich geprüft.
+  kontext: Wenige Wochen nach dem Sturm auf die Bastille hat die Versammlung die Vorrechte des Adels abgeschafft.
+  intention: Grundsätze für eine neue Verfassung festlegen, bevor diese ausgearbeitet ist.
+  perspektive: Abgeordnete aus Bürgertum, Adel und Geistlichkeit, ausschließlich Männer.
+  ueberlieferung: Gedruckt und in ganz Europa verbreitet. Heute Teil der französischen Verfassung.
+  aussagekraft: Der Text bricht mit der Vorstellung, Rechte hingen von der Geburt ab.
+  grenzen: Frauen und Versklavte blieben ausgeschlossen. Olympe de Gouges antwortete 1791 mit einer Erklärung der Rechte der Frau und wurde 1793 hingerichtet.
+  fragen:
+    - { frage: 'Was bedeutet „allgemeiner Nutzen“ und wer entscheidet darüber?', hinweis: 'Der Begriff ließ Raum für Ungleichheit, etwa beim Wahlrecht, das zunächst an Steuern gebunden war.' }
+  ereignisse: [franzoesische-revolution]
+  quellen: [avalon-menschenrechte, os2-7-3]
+- id: brief-lin-zexu
+  titel: Brief Lin Zexus an Königin Victoria
+  art: Diplomatisches Schreiben
+  zeit: '1839'
+  regionen: [ostasien, europa]
+  urheber: Kommissar Lin Zexu und zwei weitere Beamte
+  adressat: Königin Victoria von Großbritannien
+  sprache: Chinesisch, damals auch in englischer Übersetzung verbreitet
+  ort: Gedruckt in der englischsprachigen Presse in Kanton
+  auszug:
+    text: Wir fragen, was aus dem Gewissen geworden ist, das der Himmel in die Brust aller Menschen gelegt hat.
+    stelle: Aus dem mittleren Teil, gekürzt
+    bearbeitung: Eigene deutsche Übertragung nach der zeitgenössischen englischen Übersetzung von 1839, nicht fachwissenschaftlich geprüft.
+  kontext: Der Kaiser hat Lin beauftragt, den Opiumhandel in Kanton zu beenden.
+  intention: Lin appelliert an Moral und Eigeninteresse, damit der Anbau in Britisch-Indien verboten wird.
+  perspektive: Aus Sicht eines konfuzianischen Beamten, der China als Mittelpunkt einer sittlichen Ordnung versteht.
+  ueberlieferung: Es gab mehrere Fassungen. Ob die Königin den Brief je erhielt, ist nicht belegt.
+  aussagekraft: Er zeigt, dass China den Konflikt auch als moralische Frage sah.
+  grenzen: Die englische Fassung klingt fremder als das Original. Über chinesische Beteiligte am Schmuggel sagt der Brief wenig.
+  fragen:
+    - { frage: 'Mit welchen Argumenten versucht Lin zu überzeugen?', hinweis: 'Er beruft sich auf ein gemeinsames Gewissen und weist darauf hin, dass China den Briten nützliche Waren liefert.' }
+  ereignisse: [opiumkrieg]
+  quellen: [fordham-lin, us-opium1]
+- id: emanzipationserklaerung
+  titel: Emanzipationserklärung Lincolns
+  art: Erlass des Präsidenten
+  zeit: 1.1.1863
+  regionen: [nordamerika]
+  urheber: Abraham Lincoln
+  adressat: Bevölkerung, Heer und Ausland
+  sprache: Englisch
+  ort: Nationalarchiv in Washington
+  auszug:
+    text: Alle Personen, die in einem Staat als Sklaven gehalten werden, dessen Bevölkerung sich im Aufstand gegen die Vereinigten Staaten befindet, sollen von da an für immer frei sein.
+    stelle: Erster Hauptsatz, gekürzt
+    bearbeitung: Eigene deutsche Übertragung des englischen Originals nach der Umschrift des Nationalarchivs.
+  kontext: Im zweiten Kriegsjahr fliehen Tausende Versklavte zu den Truppen der Union.
+  intention: Die Wirtschaft des Südens schwächen, Schwarze Soldaten gewinnen und dem Krieg ein moralisches Ziel geben.
+  perspektive: Lincoln begründet den Schritt als militärische Notwendigkeit, weil er seine Befugnisse als Oberbefehlshaber nutzt.
+  ueberlieferung: Original erhalten. Der endgültige Text geht auf eine vorläufige Fassung vom September 1862 zurück.
+  aussagekraft: Ein Wendepunkt, der den Krieg auch zu einem Kampf gegen die Sklaverei machte.
+  grenzen: In den Sklavenstaaten, die in der Union geblieben waren, galt der Erlass nicht. Erst der 13. Zusatzartikel beendete die Sklaverei im ganzen Land.
+  fragen:
+    - { frage: 'Warum galt die Erklärung nicht überall?', hinweis: 'Lincoln stützte sich auf Kriegsrecht gegenüber Aufständischen und wollte die Grenzstaaten nicht verlieren.' }
+  ereignisse: [amerikanischer-buergerkrieg]
+  personen: [lincoln]
+  quellen: [na-emanzipation, na-13]
+- id: balfour-erklaerung
+  titel: Balfour-Erklärung
+  art: Brief eines Außenministers
+  zeit: 2.11.1917
+  regionen: [europa, vorderasien]
+  urheber: Arthur James Balfour für die britische Regierung
+  adressat: Lord Walter Rothschild und die Zionistische Föderation
+  sprache: Englisch
+  ort: British Library, London
+  auszug:
+    text: Die Regierung Seiner Majestät betrachtet die Errichtung einer nationalen Heimstätte für das jüdische Volk in Palästina mit Wohlwollen […] wobei klar verstanden wird, dass nichts geschehen soll, was die bürgerlichen und religiösen Rechte der bestehenden nichtjüdischen Gemeinschaften in Palästina beeinträchtigen könnte.
+    stelle: Hauptsatz, gekürzt
+    bearbeitung: Eigene deutsche Übertragung des englischen Originals.
+  kontext: Großbritannien kämpft im Ersten Weltkrieg gegen das Osmanische Reich und macht auch arabischen Verbündeten Zusagen.
+  intention: Unterstützung jüdischer Gemeinschaften im Krieg und Einfluss in der Nähe des Suezkanals.
+  perspektive: Eine Großmacht verfügt über ein Land, das ihr nicht gehört, ohne dessen Bewohner zu fragen.
+  ueberlieferung: Der kurze Brief ist erhalten, ebenso mehrere Entwürfe.
+  aussagekraft: Die Formulierung wurde 1922 in das Mandat des Völkerbunds übernommen.
+  grenzen: Bewusst unscharf. „Heimstätte“ war kein Rechtsbegriff, und politische Rechte der arabischen Mehrheit werden nicht erwähnt.
+  fragen:
+    - { frage: 'Welche Rechte werden den „nichtjüdischen Gemeinschaften“ zugesagt und welche fehlen?', hinweis: 'Genannt werden bürgerliche und religiöse Rechte. Politische Rechte fehlen, obwohl die Araber rund neun Zehntel der Bevölkerung stellten.' }
+  ereignisse: [gruendung-israel]
+  quellen: [avalon-balfour, os2-11-2]
+- id: versailles-231
+  titel: Artikel 231 des Versailler Vertrags
+  art: Völkerrechtlicher Vertrag
+  zeit: 28.6.1919
+  regionen: [europa]
+  urheber: Alliierte und assoziierte Mächte
+  adressat: Deutschland
+  sprache: Französisch und Englisch
+  ort: Archiv des französischen Außenministeriums
+  auszug:
+    text: Die alliierten und assoziierten Regierungen erklären, und Deutschland erkennt an, dass Deutschland und seine Verbündeten für alle Verluste und Schäden verantwortlich sind […].
+    stelle: Artikel 231, gekürzt
+    bearbeitung: Eigene deutsche Übertragung nach dem englischen Vertragstext.
+  kontext: Der Artikel leitet den Abschnitt über Reparationen ein.
+  intention: Er schafft die rechtliche Grundlage für Zahlungen und begrenzt sie zugleich, weil Artikel 232 die beschränkten Mittel Deutschlands anerkennt.
+  perspektive: Sicht der Sieger, Deutschland durfte nicht mündlich verhandeln.
+  ueberlieferung: Vertragstext vollständig erhalten und veröffentlicht.
+  aussagekraft: Wichtig, um die Empörung in Deutschland zu verstehen, wo der Artikel als Vorwurf der Alleinschuld gelesen wurde.
+  grenzen: Das Wort Schuld kommt nicht vor. Über die tatsächlichen Ursachen des Krieges sagt der Artikel wenig.
+  fragen:
+    - { frage: 'Steht hier etwas von „alleiniger Schuld“?', hinweis: 'Nein. Genannt wird die Verantwortung für Schäden. Die Deutung als „Kriegsschuldartikel“ entstand in der politischen Auseinandersetzung.' }
+  ereignisse: [versailler-vertrag]
+  quellen: [avalon-versailles, lemo-versailles]
+- id: wannsee-protokoll
+  titel: Protokoll der Wannsee-Konferenz
+  art: Besprechungsprotokoll
+  zeit: 20.1.1942
+  regionen: [europa]
+  urheber: Adolf Eichmann nach Vorgaben Reinhard Heydrichs
+  adressat: Beteiligte Ministerien und Dienststellen
+  sprache: Deutsch
+  ort: Politisches Archiv des Auswärtigen Amts, Berlin
+  kontext: Seit Sommer 1941 werden Juden in der Sowjetunion massenhaft erschossen, erste Deportationen aus dem Reich haben begonnen.
+  intention: Heydrich will seine Zuständigkeit durchsetzen und alle Behörden in den Massenmord einbinden.
+  perspektive: Sprache der Täter. Mord wird mit Wörtern wie „Evakuierung“ und „Sonderbehandlung“ verschleiert.
+  ueberlieferung: Von 30 Ausfertigungen ist eine erhalten. Sie wurde 1947 in Akten des Auswärtigen Amts gefunden.
+  aussagekraft: Das Dokument belegt die Beteiligung der Staatsverwaltung und den Umfang des Plans. Es nennt über elf Millionen Menschen in ganz Europa.
+  grenzen: Es ist kein Beschluss über den Holocaust, denn das Morden war bereits im Gang. Eichmann sagte später aus, dass offener gesprochen als protokolliert wurde.
+  fragen:
+    - { frage: 'Warum wird hier kein Auszug gezeigt?', hinweis: 'Einzelne Sätze in der Tarnsprache der Täter sind ohne Begleitung schwer einzuordnen. Der vollständige Text ist verlinkt.' }
+    - { frage: 'Was sagt die verschleiernde Sprache über das Wissen der Beteiligten?', hinweis: 'Wer verschleiert, weiß, dass das Vorhaben Unrecht ist und geheim bleiben soll.' }
+  ereignisse: [holocaust]
+  quellen: [avalon-wannsee, lemo-wannsee]
+- id: erklaerung-menschenrechte
+  titel: Allgemeine Erklärung der Menschenrechte
+  art: Erklärung der Vereinten Nationen
+  zeit: 10.12.1948
+  regionen: [europa, nordamerika]
+  urheber: Generalversammlung der Vereinten Nationen
+  adressat: Alle Menschen und Staaten
+  sprache: In sechs Amtssprachen, heute in über 500 Übersetzungen
+  ort: Vereinte Nationen, New York
+  auszug:
+    text: Alle Menschen sind frei und gleich an Würde und Rechten geboren. Sie sind mit Vernunft und Gewissen begabt und sollen einander im Geist der Brüderlichkeit begegnen.
+    stelle: Artikel 1
+    bearbeitung: Verbreitete deutsche Fassung, inhaltlich mit dem englischen Text verglichen.
+  kontext: Drei Jahre nach Krieg und Holocaust beginnt der Kalte Krieg.
+  intention: Ein gemeinsamer Maßstab, an dem sich alle Regierungen messen lassen sollen.
+  perspektive: Mitglieder aus acht Ländern entwarfen den Text. Viele Völker lebten noch unter Kolonialherrschaft und waren nicht vertreten.
+  ueberlieferung: Der Entstehungsprozess ist durch Protokolle genau dokumentiert.
+  aussagekraft: Grundlage zahlreicher Verträge und Verfassungen.
+  grenzen: Rechtlich ist eine Erklärung zunächst nicht bindend. Zwischen Anspruch und Wirklichkeit liegt oft ein großer Abstand.
+  fragen:
+    - { frage: 'Vergleiche den Satz mit der Erklärung von 1789. Was ist neu?', hinweis: 'Es heißt „alle Menschen“ ohne Bindung an eine Nation, und die Würde tritt hinzu.' }
+  ereignisse: [menschenrechte]
+  quellen: [un-menschenrechte]
+- id: grundgesetz-artikel-1
+  titel: Grundgesetz, Artikel 1
+  art: Verfassung
+  zeit: 23.5.1949
+  regionen: [europa]
+  urheber: Parlamentarischer Rat
+  adressat: Staat und Bevölkerung der Bundesrepublik
+  sprache: Deutsch
+  ort: Deutscher Bundestag, Berlin
+  auszug:
+    text: Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt.
+    stelle: Artikel 1 Absatz 1
+    bearbeitung: Wörtlich nach der amtlichen Fassung.
+  kontext: Nach Diktatur und Krieg arbeiten Vertreter der westdeutschen Länder in Bonn eine Verfassung aus.
+  intention: Der Staat soll dem Menschen dienen und nie wieder umgekehrt.
+  perspektive: Viele Mitglieder waren in der NS-Zeit verfolgt worden. Elisabeth Selbert setzte den Satz „Männer und Frauen sind gleichberechtigt“ durch.
+  ueberlieferung: Urschrift erhalten, zahlreiche Änderungen seit 1949. Artikel 1 darf nach Artikel 79 Absatz 3 nicht aufgehoben werden.
+  aussagekraft: Der Text zeigt unmittelbar, welche Lehren aus der Zeit vor 1945 gezogen wurden.
+  grenzen: Verfassungen beschreiben, was gelten soll. Homosexuelle Männer etwa wurden noch bis 1969 nach einer Vorschrift aus der NS-Zeit verurteilt.
+  fragen:
+    - { frage: 'Warum steht dieser Satz am Anfang?', hinweis: 'In der Weimarer Verfassung standen Grundrechte im zweiten Teil. Der neue Aufbau stellt den Menschen vor den Staat.' }
+  ereignisse: [zwei-deutsche-staaten]
+  quellen: [grundgesetz]

@@ -1,0 +1,117 @@
+/* Ergänzungen für die Geschichte. Grundlage ist app.css mit denselben Farben, Abständen und Schriften wie in den anderen Explorern. */
+:root[data-ruhig='true'] *, :root[data-ruhig='true'] *::before { transition: none !important; animation: none !important; }
+.breit { max-width: 1760px; }
+.seiten-kopf { display: grid; gap: 0.9rem; margin-bottom: 1.4rem; }
+.seiten-kopf h1 { font-size: clamp(2rem, 4vw, 3.2rem); }
+.reihe.eng { gap: 0.35rem; }
+.schmal { max-width: 52rem; } .schmal-seite { max-width: 60rem; }
+.lese { font: 400 1.08rem/1.55 var(--lesen); }
+.leere-liste { padding: 2rem 0; color: var(--leise); }
+.pfad a { text-underline-offset: 0.25em; }
+.abgleich { font-size: 0.93rem; margin-top: 0.8rem; max-width: 60ch; }
+.themenliste a > span { display: grid; gap: 0.15rem; }
+.themenliste a > span > span { font: 400 1.04rem/1.45 var(--lesen); }
+.filter label { display: grid; gap: 0.3rem; color: var(--leise); flex: 1 1 11rem; }
+.filter label input, .filter label select { color: var(--text); width: 100%; min-width: 0; }
+.filter label.breit { flex-basis: 20rem; }
+.stand { display: grid; gap: 1.1rem; background: var(--flaeche); border-radius: 12px; padding: clamp(1.1rem, 3vw, 1.8rem); max-width: 62rem; }
+.stufenwahl { display: inline-flex; gap: 0.5rem; align-items: center; color: var(--leise); }
+.stufenwahl select { min-height: 2.25rem; background: var(--nacht); color: var(--text); border: 1px solid var(--linie); border-radius: 6px; padding: 0.2rem 0.5rem; }
+.inhalt .stufenwahl { display: grid; justify-items: start; margin-top: 1rem; }
+.zweispaltig { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(26rem, 100%), 1fr)); gap: 2.4rem clamp(2rem, 5vw, 4.5rem); margin-top: 2.6rem; }
+.zweispaltig > section { display: grid; gap: 1.1rem; align-content: start; min-width: 0; }
+
+/* Menü Entdecken */
+.untermenue { position: relative; }
+.untermenue > button { padding: 0.5rem 0.75rem; background: none; border: 0; border-radius: 6px; cursor: pointer; }
+.untermenue > button::after { content: ' ▾'; color: var(--leise); }
+.untermenue > button:hover { background: var(--flaeche); } .untermenue > button.active { box-shadow: inset 0 -2px var(--natrium); border-radius: 0; }
+.untermenue > div { display: none; }
+.untermenue > div.offen { position: absolute; top: calc(100% + 0.6rem); left: -8rem; width: 34rem; display: grid; grid-template-columns: 1fr 1fr; padding: 0.6rem; background: var(--flaeche); border: 1px solid var(--linie); border-radius: 10px; }
+.untermenue small { display: block; color: var(--leise); }
+.kopf .untermenue a:hover { background: var(--flaeche-2); }
+@media (max-width: 1240px) { .untermenue > button { display: none; } .untermenue > div, .untermenue > div.offen { position: static; width: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); padding: 0; background: none; border: 0; } .untermenue small { display: none; } .kopf nav { max-height: 80vh; overflow: auto; } }
+
+/* Startseite */
+.halle-bild canvas { width: 100%; height: 100%; display: block; touch-action: pan-y; cursor: grab; }
+.halle::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(90deg, rgb(7 22 28 / 0.8), transparent 60%); }
+.halle-text { max-width: 44rem; } .halle-text h1 { font-size: clamp(2.3rem, 5.4vw, 4.6rem); }
+.reise { width: min(36rem, 100%); display: grid; gap: 1rem; }
+@media (max-width: 900px) { .halle-text { padding-top: 62vw; } .halle::after { background: linear-gradient(transparent 20%, rgb(7 22 28 / 0.88) 55%); } }
+.treffer ul { list-style: none; margin: 0; padding: 0; } .treffer .alle-treffer { color: var(--akzent); }
+.epochenliste { list-style: none; padding: 0; }
+.epochenliste > li { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 0.3rem 2rem; padding: 1.1rem 0; border-top: 1px solid var(--linie); }
+.epochenliste .jahre { color: var(--akzent); font-weight: 600; font-variant-numeric: tabular-nums; } .epochenliste li > div { display: grid; gap: 0.35rem; max-width: 62ch; }
+@media (max-width: 700px) { .epochenliste > li { grid-template-columns: 1fr; } }
+
+/* Jahreswahl */
+.jahrwahl { display: grid; gap: 0.5rem; }
+.jahrwahl form { display: flex; align-items: baseline; gap: 0.8rem; }
+.jahrwahl form input { width: 11rem; min-width: 0; font-size: 1.7rem; font-weight: 640; font-stretch: 112%; background: none; border: 0; border-bottom: 2px solid var(--natrium); padding: 0.1rem 0; }
+.jahrwahl input[type='range'] { width: 100%; accent-color: var(--natrium); margin: 0; height: 1.6rem; }
+.jahrwahl [role='alert'] { color: var(--rot); }
+.jahr-epochen { display: flex; gap: 2px; } .jahr-epochen i { flex: 1 1 0; height: 4px; background: var(--linie); } .jahr-epochen i.an { background: var(--natrium); }
+
+/* Karte */
+.weltkarte { position: relative; width: 100%; height: 100%; background: var(--buehne, #07161c); background: #07161c; border-radius: 10px; overflow: hidden; color: #ecf1ec; }
+.weltkarte canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+.weltkarte canvas:focus-visible { outline-offset: -4px; }
+.karten-knoepfe { position: absolute; right: 0.7rem; top: 0.7rem; display: flex; gap: 0.3rem; }
+.karten-knoepfe .knopf { background: rgb(19 48 58 / 0.92); border-color: #2f5663; color: #ecf1ec; }
+.karten-zeiger { position: absolute; width: max-content; max-width: 220px; padding: 0.45rem 0.7rem; background: rgb(7 22 28 / 0.94); border: 1px solid #2f5663; border-radius: 7px; pointer-events: none; z-index: 4; }
+.karten-zeiger strong, .karten-zeiger small { display: block; } .karten-zeiger small { color: #a9c0c2; }
+.weltkarte .meldung { pointer-events: none; color: #ecf1ec; } .karten-hinweis { background: rgb(7 22 28 / 0.6); }
+.karten-buehne { margin-top: 1rem; } .karten-buehne .weltkarte { border-radius: 0; }
+.karten-buehne .buehne-bild { height: clamp(24rem, 72vh, 48rem); } .karten-buehne .pult { max-height: clamp(24rem, 72vh, 48rem); }
+@media (max-width: 960px) { .karten-buehne .buehne-bild { height: 52vh; } .karten-buehne .pult { max-height: none; } }
+.modell a { color: inherit; }
+.auskunft { border-block: 1px solid var(--linie); padding: 0.8rem 0; display: grid; gap: 0.5rem; }
+.auskunft ul, .wegliste, .reichsliste, .ereignisliste, .karten-liste ul, .wegarten ul, .auswertung { list-style: none; padding: 0; display: grid; gap: 0.4rem; }
+.auskunft small, .ereignisliste small, .reichsliste small, .karten-liste small, .wegarten small { display: block; color: var(--leise); }
+.karten-liste small { display: inline; }
+.ebenen { border: 0; padding: 0; margin: 0; display: grid; gap: 0.45rem; } .ebenen legend { padding: 0; margin-bottom: 0.4rem; color: var(--leise); }
+.ebenen.quer { display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; margin-bottom: 1.2rem; }
+.wegliste li { display: flex; gap: 0.6rem; align-items: center; } .wegliste i, .wegarten i { flex: none; display: inline-block; width: 1.4rem; height: 3px; margin-right: 0.5rem; vertical-align: middle; }
+.karten-liste { grid-column: 1 / -1; padding: 0.9rem 1.2rem; } .karten-liste summary { cursor: pointer; } .karten-liste section { display: grid; gap: 0.6rem; align-content: start; }
+.kartenbild { margin: 0 0 1rem; } .kartenbild figcaption, .karten-notiz { color: var(--leise); padding: 0.5rem 0; display: grid; gap: 0.5rem; font-size: 0.95rem; }
+.kartenpaar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(24rem, 100%), 1fr)); gap: 1.4rem; margin-top: 1rem; } .kartenpaar > * { margin: 0; display: grid; gap: 0.6rem; min-width: 0; }
+.wegarten, .weltteile { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr)); gap: 2rem 2.6rem; } .wegarten section { display: grid; gap: 0.6rem; align-content: start; }
+.weltteile > section { border-top: 3px solid var(--ton); padding-top: 0.8rem; display: grid; gap: 0.9rem; align-content: start; } .lebende { font: 400 1.04rem/1.5 var(--lesen); }
+
+/* Zeitleiste */
+.zeitleiste { margin-top: 0.8rem; }
+.zl-flaeche { position: relative; overflow: hidden; background: var(--flaeche); border-radius: 10px; touch-action: pan-y; cursor: grab; user-select: none; }
+.zl-epochen, .zl-achse { position: relative; height: 1.9rem; }
+.zl-epochen { background: var(--flaeche-2); } .zl-epochen span { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--linie); padding: 0.3rem 0.5rem; overflow: hidden; white-space: nowrap; font-size: 0.9rem; color: var(--leise); }
+.zl-achse span { position: absolute; top: 0.3rem; padding-left: 0.35rem; border-left: 1px solid var(--leise); white-space: nowrap; font-size: 0.9rem; font-variant-numeric: tabular-nums; color: var(--leise); } .zl-achse .haupt { color: var(--text); font-weight: 600; }
+.zl-zeile { position: relative; border-top: 1px solid var(--linie); } .zl-zeile h3 { position: absolute; left: 0.6rem; top: 0.3rem; font-size: 0.88rem; color: var(--leise); }
+.zl-zeile > i { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--linie); opacity: 0.45; }
+.zl-zeile button { position: absolute; cursor: pointer; white-space: nowrap; text-align: left; font-size: 0.875rem; line-height: 1.2; }
+.zl-balken { height: 20px; padding: 0 0.4rem; border: 0; border-left: 3px solid var(--ton); border-radius: 3px; background: color-mix(in oklab, var(--ton) 26%, var(--flaeche)); overflow: hidden; text-overflow: ellipsis; }
+.zl-punkt { height: 24px; padding: 0 0.3rem 0 0; border: 0; background: none; font-weight: 520; } .zl-punkt.g1 { font-weight: 660; }
+.zl-punkt b { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--ton); margin-right: 6px; } .zl-punkt.g1 b { box-shadow: 0 0 0 2.5px color-mix(in oklab, var(--ton) 40%, transparent); }
+.zl-punkt > i { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--ton); opacity: 0.6; }
+.zl-zeile button:hover, .zl-zeile button[aria-pressed='true'] { background-color: var(--gewaehlt); z-index: 2; }
+.zl-buendel { height: 24px; padding: 0 0.6rem; border: 1px solid var(--linie); border-radius: 12px; background: var(--nacht); }
+.zl-knoepfe { margin-top: 0.6rem; } .zl-liste { padding: 1rem; background: var(--flaeche-2); border-radius: 8px; margin-top: 0.5rem; } .zl-liste button { background: none; border: 0; cursor: pointer; padding: 0.3rem 0; text-align: left; }
+.zl-karte { position: sticky; bottom: 0.8rem; z-index: 10; margin-top: 1rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; padding: 1rem 1.3rem; background: var(--flaeche-2); border: 1px solid var(--linie); border-left: 4px solid var(--ton); border-radius: 10px; } .zl-karte > div:first-child { max-width: 60ch; display: grid; gap: 0.3rem; } .zl-karte h2 { font-size: 1.3rem; }
+.uebersicht-bild { position: relative; height: 2.6rem; background: var(--flaeche); border-radius: 6px; overflow: hidden; cursor: pointer; touch-action: none; } .uebersicht svg { width: 100%; height: 100%; } .uebersicht rect { fill: var(--leise); opacity: 0.6; } .uebersicht .fenster { position: absolute; inset-block: 0; border: 2px solid var(--natrium); border-radius: 4px; }
+.uebersicht ul { list-style: none; padding: 0; margin: 0.4rem 0 0; display: flex; flex-wrap: wrap; gap: 0.3rem; } .uebersicht li { flex-grow: 0 !important; } .uebersicht button { background: none; border: 1px solid var(--linie); border-radius: 5px; padding: 0.25rem 0.6rem; cursor: pointer; font-size: 0.9rem; }
+
+/* Einzelseiten */
+.lebenslauf, .datenliste, .untersuchen { padding: 0; list-style: none; display: grid; gap: 1.2rem; } .lebenslauf li { border-left: 3px solid var(--ton); padding-left: 1.1rem; display: grid; gap: 0.25rem; } .lebenslauf small, .datenliste small { color: var(--leise); } .datenliste { gap: 0.4rem; }
+.weiter { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem; border-top: 1px solid var(--linie); padding-top: 1.2rem; } .weiter small { display: block; color: var(--leise); } .weiter .rechts { text-align: right; grid-column: 2; }
+.phasen-inhalt { display: grid; grid-template-columns: 19rem minmax(0, 1fr); gap: 2rem; margin-top: 1rem; } .phasen ol { list-style: none; padding: 0; display: grid; gap: 0.4rem; align-content: start; } .phasen li button { width: 100%; text-align: left; background: none; border: 0; border-left: 3px solid var(--linie); padding: 0.5rem 0.9rem; cursor: pointer; } .phasen li button[aria-pressed='true'] { border-color: var(--natrium); background: var(--flaeche); } .phasen small { display: block; color: var(--leise); }
+@media (max-width: 800px) { .phasen-inhalt { grid-template-columns: 1fr; } }
+.parteien { display: grid; gap: 0.9rem; margin: 0; } .parteien dt { font-weight: 640; } .parteien dd { margin: 0; font: 400 1.1rem/1.5 var(--lesen); }
+.gegenueber { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(20rem, 100%), 1fr)); gap: 2rem; } .gegenueber section { border-top: 3px solid var(--ton); padding-top: 1rem; display: grid; gap: 0.7rem; align-content: start; min-width: 0; } .gegenueber select { width: 100%; min-height: 2.6rem; background: var(--flaeche); border: 1px solid var(--linie); border-radius: 6px; margin-top: 0.3rem; }
+.auszug { margin: 0; background: var(--flaeche); border-radius: 12px; padding: clamp(1.2rem, 3vw, 2.2rem); display: grid; gap: 1rem; } .auszug blockquote { margin: 0; font: italic 400 clamp(1.2rem, 1.8vw, 1.45rem)/1.6 var(--lesen); display: grid; gap: 0.7rem; max-width: 60ch; } .auszug figcaption { color: var(--leise); display: grid; gap: 0.2rem; }
+.zitat { margin: 0.4rem 0 0.8rem; padding-left: 1rem; border-left: 3px solid var(--natrium); font: italic 400 1.2rem/1.5 var(--lesen); }
+.vergleich { width: 100%; border-collapse: collapse; } .vergleich th, .vergleich td { text-align: left; vertical-align: top; padding: 0.9rem 1.4rem 0.9rem 0; border-bottom: 1px solid var(--linie); } .vergleich tbody td { font: 400 1.08rem/1.5 var(--lesen); width: 42%; } .vergleich thead th { font-size: 1.2rem; }
+@media (max-width: 700px) { .vergleich thead { display: none; } .vergleich tr, .vergleich th, .vergleich td { display: block; } .vergleich tbody td { width: auto; } .vergleich td::before { content: attr(data-name); display: block; font: 600 0.9rem var(--schrift); color: var(--akzent); } }
+.graph path { fill: none; stroke: var(--linie); stroke-width: 1.8; } .graph path.an { stroke: var(--natrium); stroke-width: 2.6; } .graph marker path { stroke: none; fill: var(--linie); } .graph #pfa path { fill: var(--natrium); }
+.graph .knoten rect { fill: var(--flaeche); stroke: var(--linie); } .graph .gewaehlt rect { stroke: var(--natrium); stroke-width: 3; } .graph .fern { opacity: 0.55; } .graph .knoten text { stroke: none; font-size: 14px; } .graph .knoten .zeit { fill: var(--leise); font-size: 12px; } .graph aside button { background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-color: var(--natrium); text-align: left; } .graph aside li span { display: block; }
+.quizliste { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr)); gap: 0.6rem; } .quizliste a { display: block; padding: 0.9rem 1.1rem; border: 1px solid var(--linie); border-radius: 8px; text-decoration: none; } .quizliste a:hover { background: var(--flaeche); } .quizliste small, .pfadschritte small, .lernpfade summary small, .ordnen small { display: block; color: var(--leise); font-weight: 400; }
+.quiz-stand { display: grid; gap: 0.3rem; margin-bottom: 1.6rem; } .ordnen { padding: 0; list-style: none; display: grid; gap: 0.5rem; } .ordnen li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.6rem 1rem; border: 1px solid var(--linie); border-radius: 7px; } .ordnen .richtig { border-color: var(--gruen); } .ordnen .falsch { border-color: var(--rot); }
+.pfadschritte { display: grid; gap: 0.5rem; } .literatur { margin-top: 1.6rem; display: grid; gap: 0.8rem; } .quellen :target { background: var(--gewaehlt); }
+@media (max-width: 480px) { .kopf { gap: 0.3rem; } .kopf .knopf.klein { padding: 0.25rem 0.5rem; font-size: 0.87rem; } .marke { font-size: 0.9rem; font-stretch: 105%; } }

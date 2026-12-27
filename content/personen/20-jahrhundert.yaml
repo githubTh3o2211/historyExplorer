@@ -1,0 +1,235 @@
+- id: gandhi
+  name: Mohandas K. Gandhi
+  auch: [Mahatma Gandhi]
+  leben: 2.10.1869 – 30.1.1948
+  herkunft: Porbandar im heutigen Gujarat
+  rolle: Führer der indischen Unabhängigkeitsbewegung
+  regionen: [suedasien, subsahara]
+  themen: [politik, gesellschaft, religion]
+  kurz: Gandhi machte gewaltlosen Widerstand zu einer Massenbewegung gegen die britische Herrschaft.
+  biografie: Als Anwalt in Südafrika kämpfte er gegen die Diskriminierung von Indern. Ab 1915 wurde er in Indien zur prägenden Gestalt des Nationalkongresses und saß jahrelang in Haft. Ein Hindu-Nationalist erschoss ihn, weil ihm Gandhis Haltung gegenüber Muslimen missfiel.
+  entscheidungen:
+    - Boykott britischer Waren
+    - Salzmarsch 1930
+    - Fasten gegen Gewalt zwischen Hindus und Muslimen
+  bedeutung: Sein Vorbild wirkte auf Martin Luther King, Nelson Mandela und viele andere.
+  kontrovers: In frühen Schriften aus Südafrika äußerte er sich abwertend über Schwarze. Der Politiker B. R. Ambedkar warf ihm vor, das Kastenwesen nicht entschieden genug zu bekämpfen.
+  quellen: [nobel-gandhi, os2-12-5]
+- id: lenin
+  name: Wladimir Iljitsch Lenin
+  auch: [Wladimir Uljanow]
+  leben: 22.4.1870 – 21.1.1924
+  herkunft: Simbirsk an der Wolga
+  rolle: Führer der Bolschewiki und Gründer der Sowjetunion
+  regionen: [europa]
+  themen: [politik]
+  kurz: Lenin führte die Oktoberrevolution an und errichtete einen Einparteienstaat.
+  biografie: Nach der Hinrichtung seines Bruders wandte er sich der Revolution zu. Er lebte lange im Exil. Die deutsche Führung ließ ihn 1917 nach Russland reisen, um den Kriegsgegner zu schwächen.
+  entscheidungen:
+    - Machtübernahme im November 1917
+    - Friede von Brest-Litowsk
+    - Gründung der Geheimpolizei Tscheka
+    - Ab 1921 begrenzte Rückkehr zum Markt
+  bedeutung: Seine Vorstellung einer straff geführten Partei prägte kommunistische Bewegungen weltweit.
+  kontrovers: Der „Rote Terror“ kostete Zehntausende bis Hunderttausende das Leben. Ob Stalins Herrschaft zwangsläufig aus Lenins System folgte, ist umstritten.
+  quellen: [os2-12-2, kotkin-stalin, lemo-lenin]
+- id: churchill
+  name: Winston Churchill
+  leben: 30.11.1874 – 24.1.1965
+  herkunft: Blenheim Palace bei Oxford
+  rolle: Britischer Premierminister
+  regionen: [europa]
+  themen: [politik, krieg]
+  kurz: Churchill wurde 1940 Premierminister, als Großbritannien fast allein gegen das nationalsozialistische Deutschland stand.
+  biografie: Er war Offizier, Journalist und Minister. Im Ersten Weltkrieg scheiterte der von ihm geförderte Angriff auf Gallipoli. In den 1930er-Jahren warnte er vor Hitler. 1945 verlor er die Wahl, von 1951 bis 1955 regierte er erneut.
+  entscheidungen:
+    - Ablehnung von Verhandlungen mit Hitler 1940
+    - Bündnis mit den USA und der Sowjetunion
+    - Zustimmung zu Flächenangriffen auf deutsche Städte
+  bedeutung: Seine Reden stärkten den Widerstandswillen. 1953 erhielt er den Nobelpreis für Literatur.
+  kontrovers: Er war überzeugt von der Überlegenheit des Empire und äußerte sich rassistisch. Seine Rolle bei der Hungersnot in Bengalen 1943 wird stark kritisiert.
+  reiche: [britisches-empire]
+  quellen: [nobel-churchill, os2-13-2]
+- id: adenauer
+  name: Konrad Adenauer
+  leben: 5.1.1876 – 19.4.1967
+  herkunft: Köln
+  rolle: Erster Bundeskanzler
+  regionen: [europa]
+  themen: [politik]
+  kurz: Adenauer regierte die Bundesrepublik von 1949 bis 1963 und band sie an den Westen.
+  biografie: Er war bis 1933 Oberbürgermeister von Köln, die Nationalsozialisten setzten ihn ab. Nach dem Krieg gründete er die CDU mit und leitete den Parlamentarischen Rat. Mit 73 Jahren wurde er Kanzler.
+  entscheidungen:
+    - Beitritt zu NATO und Europäischer Wirtschaftsgemeinschaft
+    - Freundschaftsvertrag mit Frankreich 1963
+    - Entschädigungsabkommen mit Israel 1952
+    - Heimholung der letzten Kriegsgefangenen aus der Sowjetunion 1955
+  bedeutung: In seiner Amtszeit wurden die Demokratie und der wirtschaftliche Aufschwung gefestigt.
+  kontrovers: Kritiker warfen ihm vor, die Einheit zugunsten der Westbindung aufzugeben. Mit Hans Globke war ein Kommentator der Nürnberger Gesetze sein engster Mitarbeiter.
+  quellen: [winkler-westen, eu-geschichte, lemo-adenauer]
+- id: stalin
+  name: Josef Stalin
+  auch: [Iosseb Dschughaschwili]
+  leben: 18.12.1878 – 5.3.1953
+  datierung: Amtlich galt lange der 21. Dezember 1879.
+  herkunft: Gori in Georgien
+  rolle: Diktator der Sowjetunion
+  regionen: [europa]
+  themen: [politik, krieg]
+  kurz: Stalin beherrschte die Sowjetunion mit Terror. Er machte sie zur Industrie- und Weltmacht, Millionen Menschen kamen durch seine Politik ums Leben.
+  biografie: Als Generalsekretär der Partei verdrängte er nach Lenins Tod alle Rivalen. Ab 1928 erzwang er Industrialisierung und Kollektivierung. 1939 schloss er einen Pakt mit Hitler, ab 1941 führte er das Land im Krieg gegen Deutschland.
+  entscheidungen:
+    - Zwangskollektivierung der Landwirtschaft
+    - „Großer Terror“ 1937 und 1938 mit fast 700.000 Hinrichtungen
+    - Deportation ganzer Völker
+    - Errichtung kommunistischer Regierungen in Osteuropa
+  bedeutung: Der Sieg über das nationalsozialistische Deutschland ist ohne die Sowjetunion nicht denkbar. Zugleich steht sein Name für Massenverbrechen.
+  kontrovers: Seine Verbrechen sind durch Archive belegt. In Russland wird sein Bild heute teilweise wieder beschönigt.
+  quellen: [kotkin-stalin, snyder-bloodlands, os2-12-2, lemo-stalin]
+- id: roosevelt
+  name: Franklin D. Roosevelt
+  auch: [FDR]
+  leben: 30.1.1882 – 12.4.1945
+  herkunft: Hyde Park im Staat New York
+  rolle: 32. Präsident der USA
+  regionen: [nordamerika]
+  themen: [politik, wirtschaft, krieg]
+  kurz: Roosevelt bekämpfte die Weltwirtschaftskrise mit staatlichen Programmen und führte die USA in den Zweiten Weltkrieg.
+  biografie: Seit einer Erkrankung 1921 war er gelähmt. Er wurde viermal gewählt, öfter als jeder andere Präsident. Er starb wenige Wochen vor Kriegsende in Europa.
+  entscheidungen:
+    - New Deal mit Arbeitsprogrammen und Rentenversicherung
+    - Lieferung von Kriegsgerät an Großbritannien und die Sowjetunion
+    - Internierung japanischstämmiger Menschen 1942
+  bedeutung: Er veränderte die Rolle des Staates in den USA und plante die Vereinten Nationen mit.
+  kontrovers: Schwarze profitierten vom New Deal weniger. Ob er genug für verfolgte Juden tat, ist umstritten.
+  reiche: [usa]
+  quellen: [whha-fdr, os2-12-3]
+- id: hitler
+  name: Adolf Hitler
+  leben: 20.4.1889 – 30.4.1945
+  herkunft: Braunau am Inn in Österreich-Ungarn
+  rolle: Diktator des nationalsozialistischen Deutschlands
+  regionen: [europa]
+  themen: [politik, krieg]
+  kurz: Hitler zerstörte die deutsche Demokratie, entfesselte den Zweiten Weltkrieg in Europa und war hauptverantwortlich für den Holocaust.
+  biografie: Der erfolglose Künstler diente im Ersten Weltkrieg als Soldat. Ab 1921 führte er die NSDAP, 1923 scheiterte sein Putsch in München. Konservative Politiker verhalfen ihm am 30. Januar 1933 ins Kanzleramt. Kurz vor der Niederlage tötete er sich in Berlin.
+  entscheidungen:
+    - Abschaffung von Grundrechten und Parteien 1933
+    - Überfall auf Polen und die Sowjetunion
+    - Ermordung der europäischen Juden
+  bedeutung: Sein Regime verursachte den Tod von Abermillionen Menschen. Die Erinnerung daran ist eine Grundlage der Demokratie in Deutschland.
+  kontrovers: Umstritten ist nicht seine Verantwortung, sondern wie sein Wille und die Dynamik des Regimes zusammenwirkten. Der Historiker Ian Kershaw beschreibt, wie viele Deutsche ihm „entgegenarbeiteten“.
+  quellen: [lemo-hitler, kershaw-hitler, ushmm-holocaust]
+- id: mao
+  name: Mao Zedong
+  auch: [Mao Tse-tung]
+  leben: 26.12.1893 – 9.9.1976
+  herkunft: Shaoshan in Hunan
+  rolle: Führer der Volksrepublik China
+  regionen: [ostasien]
+  themen: [politik, gesellschaft]
+  kurz: Mao führte die Kommunisten zum Sieg im Bürgerkrieg. Seine Politik verursachte die schwerste Hungersnot des 20. Jahrhunderts.
+  biografie: Er gehörte 1921 zu den Gründern der Partei und setzte sich auf dem „Langen Marsch“ ab 1934 als Führer durch. 1949 rief er die Volksrepublik aus.
+  entscheidungen:
+    - Stützung der Revolution auf Bauern statt Arbeiter
+    - Großer Sprung nach vorn
+    - Kulturrevolution
+    - Annäherung an die USA 1972
+  bedeutung: Er einte das Land nach Jahrzehnten des Krieges. Lesefähigkeit und Lebenserwartung stiegen auf lange Sicht deutlich.
+  kontrovers: Die Zahl der Toten durch seine Politik wird auf viele Millionen geschätzt. Die Partei urteilte 1981, seine Verdienste überwögen seine Fehler.
+  quellen: [os2-14-2, afe-china, us-china1949, afe-mao]
+- id: nkrumah
+  name: Kwame Nkrumah
+  leben: 21.9.1909 – 27.4.1972
+  datierung: Das Geburtsjahr ist nicht gesichert, genannt wird auch 1912.
+  herkunft: Nkroful an der Goldküste, heute Ghana
+  rolle: Erster Präsident Ghanas
+  regionen: [subsahara]
+  themen: [politik]
+  kurz: Nkrumah führte Ghana 1957 in die Unabhängigkeit und warb für ein vereintes Afrika.
+  biografie: Er studierte in den USA und London und gründete 1949 eine eigene Partei. Aus dem Gefängnis heraus gewann er die Wahl. 1966 stürzte ihn das Militär, er starb im Exil.
+  entscheidungen:
+    - Aufruf zu Streiks und Boykott 1950
+    - Staatliche Industrialisierung und Bau des Volta-Staudamms
+    - Einparteienstaat ab 1964
+  bedeutung: Er war 1963 an der Gründung der Organisation für Afrikanische Einheit beteiligt.
+  kontrovers: Er gilt als Vorkämpfer der Befreiung, regierte aber zunehmend autoritär und ließ Gegner ohne Prozess einsperren.
+  quellen: [os2-14-4, os2-14-3]
+- id: turing
+  name: Alan Turing
+  leben: 23.6.1912 – 7.6.1954
+  herkunft: London
+  rolle: Mathematiker und Begründer der Informatik
+  regionen: [europa]
+  themen: [wissenschaft, gesellschaft]
+  kurz: Turing beschrieb das Prinzip des Computers, bevor es ihn gab, und half, deutsche Funksprüche zu entschlüsseln.
+  biografie: 1936 entwarf er ein mathematisches Modell einer Rechenmaschine. Im Krieg arbeitete er in Bletchley Park an der Entschlüsselung der Enigma. 1952 wurde er wegen Homosexualität verurteilt und mit Hormonen behandelt. Zwei Jahre später starb er an einer Zyanidvergiftung.
+  entscheidungen:
+    - Vorschlag eines Tests für maschinelle Intelligenz 1950
+  bedeutung: Auf seinen Ideen beruht die theoretische Informatik.
+  kontrovers: Die amtliche Untersuchung stellte Suizid fest, manche halten einen Unfall für möglich. 2013 wurde er nachträglich begnadigt.
+  quellen: [sep-turing]
+- id: mandela
+  name: Nelson Mandela
+  auch: [Rolihlahla Mandela, Madiba]
+  leben: 18.7.1918 – 5.12.2013
+  herkunft: Mvezo in Südafrika
+  rolle: Freiheitskämpfer und Präsident Südafrikas
+  regionen: [subsahara]
+  themen: [politik, gesellschaft]
+  kurz: Mandela saß 27 Jahre im Gefängnis und wurde 1994 der erste demokratisch gewählte Präsident Südafrikas.
+  biografie: Als Anwalt kämpfte er im ANC gegen die Apartheid. Nach dem Massaker von Sharpeville gründete er 1961 einen bewaffneten Arm mit. 1964 wurde er zu lebenslanger Haft verurteilt, 1990 freigelassen. 1993 erhielt er mit Frederik de Klerk den Friedensnobelpreis.
+  entscheidungen:
+    - Übergang zum bewaffneten Kampf nach dem Verbot friedlichen Protests
+    - Verhandlungen statt Vergeltung
+    - Verzicht auf eine zweite Amtszeit
+  bedeutung: Er steht weltweit für Versöhnung und den Kampf gegen Rassismus.
+  kontrovers: Kritiker im eigenen Land meinen, bei den Verhandlungen seien Fragen von Land und Wohlstand zu wenig geklärt worden.
+  quellen: [nobel-mandela, us-apartheid]
+- id: martin-luther-king
+  name: Martin Luther King Jr.
+  leben: 15.1.1929 – 4.4.1968
+  herkunft: Atlanta in Georgia
+  rolle: Pastor und Bürgerrechtler
+  regionen: [nordamerika]
+  themen: [gesellschaft, politik, religion]
+  kurz: King führte mit gewaltlosem Protest den Kampf gegen die Rassentrennung in den USA.
+  biografie: 1955 leitete er den Busboykott von Montgomery. 1963 sprach er beim Marsch auf Washington vor einer Viertelmillion Menschen, 1964 erhielt er den Friedensnobelpreis. In Memphis wurde er erschossen.
+  entscheidungen:
+    - Gezielter gewaltloser Bruch ungerechter Gesetze
+    - Öffentliche Kritik am Vietnamkrieg ab 1967
+    - Kampagne gegen Armut
+  bedeutung: Sein Geburtstag ist in den USA ein Feiertag.
+  kontrovers: Zu Lebzeiten war er bei vielen unbeliebt und wurde vom FBI überwacht. Heute wird seine Kritik an wirtschaftlicher Ungleichheit oft übergangen.
+  quellen: [nobel-king, na-buergerrechte]
+- id: gorbatschow
+  name: Michail Gorbatschow
+  leben: 2.3.1931 – 30.8.2022
+  herkunft: Priwolnoje im Nordkaukasus
+  rolle: Letzter Staatschef der Sowjetunion
+  regionen: [europa]
+  themen: [politik]
+  kurz: Gorbatschow wollte die Sowjetunion durch Offenheit und Umbau retten. Seine Politik ermöglichte das friedliche Ende des Kalten Krieges.
+  biografie: Der Sohn einer Bauernfamilie wurde 1985 Generalsekretär. Mit den USA vereinbarte er den Abbau von Mittelstreckenraketen. 1990 erhielt er den Friedensnobelpreis, im Dezember 1991 trat er zurück.
+  entscheidungen:
+    - Glasnost und Perestroika
+    - Rückzug aus Afghanistan
+    - Verzicht auf militärisches Eingreifen in Osteuropa 1989
+  bedeutung: Die deutsche Einheit wäre ohne seine Zustimmung kaum möglich gewesen.
+  kontrovers: Im Westen wird er geehrt, in Russland machen ihn viele für Zerfall und Not verantwortlich. In Tiflis, Baku und Vilnius töteten sowjetische Truppen in seiner Amtszeit Demonstrierende.
+  quellen: [nobel-gorbatschow, us-1989, us-sowjetunion]
+- id: maathai
+  name: Wangari Maathai
+  leben: 1.4.1940 – 25.9.2011
+  herkunft: Nyeri in Kenia
+  rolle: Biologin und Umweltaktivistin
+  regionen: [subsahara]
+  themen: [umwelt, gesellschaft, politik]
+  kurz: Maathai gründete eine Bewegung, in der Frauen in Kenia Millionen Bäume pflanzten.
+  biografie: Sie war eine der ersten Frauen in Ostafrika mit Doktortitel. 1977 begann sie mit der Grünen-Gürtel-Bewegung. Wegen ihres Einsatzes gegen Diktatur und Landraub wurde sie geschlagen und verhaftet. 2004 erhielt sie als erste Afrikanerin den Friedensnobelpreis.
+  entscheidungen:
+    - Verbindung von Umweltschutz, Einkommen für Frauen und Demokratie
+    - Widerstand gegen ein Hochhaus im Uhuru-Park in Nairobi 1989
+  bedeutung: Ihr Ansatz wurde in vielen Ländern Afrikas übernommen.
+  kontrovers: Eine ihr zugeschriebene Äußerung, HIV sei künstlich hergestellt worden, löste 2004 Kritik aus. Sie widersprach der Darstellung.
+  quellen: [nobel-maathai]

@@ -1,0 +1,578 @@
+- id: olympische-spiele
+  titel: Erste überlieferte Olympische Spiele
+  zeit: 776 v. Chr.
+  datierung: Das Jahr stammt aus Siegerlisten, die erst Jahrhunderte später zusammengestellt wurden. Der Kult in Olympia ist archäologisch älter.
+  typ: kultur
+  themen: [kultur, religion]
+  regionen: [europa]
+  orte: [olympia]
+  gewicht: 3
+  kurz: In Olympia messen sich griechische Männer zu Ehren des Zeus. Die Spiele finden alle vier Jahre statt und werden zur gemeinsamen Zeitrechnung der Griechen.
+  ursachen:
+    - Ein gemeinsames Heiligtum für viele voneinander unabhängige Stadtstaaten
+    - Wettkampf als Form der Götterverehrung
+  folgen:
+    - Die Spiele stärken das Bewusstsein, trotz vieler Einzelstaaten zusammenzugehören
+    - Griechische Gelehrte zählen Jahre später nach Olympiaden
+  langfristig: Die Wettkämpfe bestehen über tausend Jahre. 1896 finden in Athen die ersten Spiele der Neuzeit statt, die sich auf das antike Vorbild berufen.
+  einordnung:
+    - { art: umstritten, text: 'Ob 776 v. Chr. tatsächlich Spiele stattfanden, ist offen. Manche Forscher halten einen späteren Beginn für wahrscheinlicher.' }
+  quellen: [os1-6-2]
+- id: gruendung-roms
+  titel: Sagenhafte Gründung Roms
+  zeit: 753 v. Chr.
+  datierung: Von dem römischen Gelehrten Varro im 1. Jahrhundert v. Chr. errechnet. Es gibt keinen zeitgenössischen Beleg.
+  typ: gruendung
+  themen: [politik, kultur]
+  regionen: [europa]
+  orte: [rom]
+  gewicht: 2
+  kurz: Der Sage nach gründet Romulus die Stadt am Tiber. Tatsächlich wächst Rom aus mehreren Dörfern auf den Hügeln allmählich zusammen.
+  ursachen:
+    - Günstige Lage an einer Furt des Tiber und an Handelswegen
+    - Kontakte zu Etruskern und Griechen
+  folgen:
+    - Aus den Siedlungen wird eine Stadt unter Königen
+    - Um 509 v. Chr. beginnt nach römischer Überlieferung die Republik
+  langfristig: Die Römer rechnen später Jahre „seit Gründung der Stadt“. Die Sage wird Teil ihrer politischen Selbstdarstellung.
+  einordnung:
+    - { art: gesichert, text: 'Auf dem Palatin sind Siedlungsspuren aus dem 9. und 8. Jahrhundert v. Chr. ausgegraben.' }
+    - { art: umstritten, text: 'Wie viel historischer Kern in der Überlieferung zu den Königen steckt, wird unterschiedlich beurteilt.' }
+  reiche: [rom-republik]
+  quellen: [os1-6-4, beard-spqr]
+- id: fall-ninives
+  titel: Fall von Ninive
+  zeit: 612 v. Chr.
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [vorderasien]
+  orte: [ninive]
+  gewicht: 2
+  kurz: Babylonier und Meder erobern die assyrische Hauptstadt. Das Neuassyrische Reich, die Großmacht Vorderasiens, bricht zusammen.
+  ursachen:
+    - Innere Machtkämpfe nach dem Tod des Königs Assurbanipal
+    - Aufstände der unterworfenen Völker gegen Tribute und Deportationen
+    - Bündnis zwischen Babylon und den Medern
+  folgen:
+    - Babylon wird für einige Jahrzehnte die führende Macht der Region
+    - Ninive verfällt
+  langfristig: Assyrische Verwaltung mit Provinzen, Straßen und Boten bleibt Vorbild für die Reiche der Babylonier und Perser.
+  einordnung:
+    - { art: gesichert, text: 'Die Eroberung ist durch eine babylonische Chronik auf einer Tontafel zeitnah belegt.' }
+  quellen: [os1-4-1]
+- id: zerstoerung-jerusalems-586
+  titel: Zerstörung Jerusalems und Babylonisches Exil
+  zeit: 586 v. Chr.
+  datierung: Je nach Auswertung der Quellen 587 oder 586 v. Chr.
+  typ: krieg
+  themen: [krieg, religion]
+  regionen: [vorderasien]
+  orte: [jerusalem, babylon]
+  gewicht: 2
+  kurz: Nebukadnezar II. von Babylon erobert Jerusalem, zerstört den Tempel und verschleppt einen Teil der Bevölkerung nach Babylonien.
+  ursachen:
+    - Juda versucht, sich der babylonischen Oberherrschaft zu entziehen
+    - Lage des Landes zwischen den Großmächten Ägypten und Babylon
+  folgen:
+    - Ende des Königreichs Juda
+    - Entstehung jüdischer Gemeinden in Babylonien
+  langfristig: Im Exil und danach gewinnen Schrift, Gebet und Gesetz an Bedeutung. Jüdisches Leben ist nicht mehr an Staat und Tempel gebunden.
+  einordnung:
+    - { art: deutung, text: 'Viele Fachleute sehen in dieser Zeit eine wichtige Phase für die Zusammenstellung der hebräischen Bibel.' }
+  quellen: [os1-4-4]
+- id: kyros-erobert-babylon
+  titel: Kyros II. erobert Babylon
+  zeit: 539 v. Chr.
+  typ: krieg
+  themen: [politik, krieg, religion]
+  regionen: [vorderasien]
+  orte: [babylon]
+  gewicht: 1
+  kurz: Der Perserkönig Kyros zieht in Babylon ein. Mit dem Achämenidenreich entsteht das bis dahin größte Reich der Geschichte.
+  vorgeschichte: Kyros beherrscht zunächst die Landschaft Persis im Süden Irans. Um 550 v. Chr. besiegt er die Meder, danach das reiche Lydien in Kleinasien.
+  ursachen:
+    - Militärische Stärke der vereinten Perser und Meder
+    - Unzufriedenheit in Babylon mit König Nabonid und seiner Religionspolitik
+  verlauf: Nach einer Schlacht bei Opis fällt Babylon im Oktober 539 v. Chr. offenbar ohne große Gegenwehr. Kyros stellt sich in einer Inschrift, dem Kyros-Zylinder, als vom Gott Marduk erwählter rechtmäßiger König dar.
+  folgen:
+    - Juden in Babylonien dürfen nach Jerusalem zurückkehren und den Tempel wieder aufbauen
+    - Die Perser übernehmen Verwaltung und Götterkulte der Babylonier weitgehend
+  langfristig: Die Perser regieren über Satrapien, lassen vielen Gebieten ihre Bräuche und verlangen Tribut und Gefolgschaft. Dieses Modell prägt spätere Großreiche.
+  global: Zur selben Zeit leben in China zahlreiche konkurrierende Fürstenstaaten nebeneinander, am Ganges wachsen Städte und neue religiöse Bewegungen.
+  einordnung:
+    - { art: deutung, text: 'Der Kyros-Zylinder wird manchmal „erste Erklärung der Menschenrechte“ genannt. Die Forschung sieht darin eine übliche Königsinschrift mesopotamischer Tradition.' }
+  personen: [kyros]
+  reiche: [achaemeniden]
+  quellen: [livius-kyros, livius-kyroszylinder, os1-4-3, briant-persien]
+- id: buddha
+  titel: Wirken des Buddha
+  zeit: um 5. Jh. v. Chr.
+  datierung: Die Lebensdaten Siddhartha Gautamas sind umstritten. Ältere Rechnungen setzen den Tod um 483 v. Chr. an, viele heutige Fachleute eher um 400 v. Chr.
+  typ: kultur
+  themen: [religion, kultur]
+  regionen: [suedasien]
+  orte: [bodhgaya]
+  gewicht: 1
+  kurz: Siddhartha Gautama lehrt am Ganges einen Weg zur Überwindung des Leidens. Aus seiner Gemeinschaft wird eine Weltreligion.
+  vorgeschichte: In der Gangesebene wachsen Städte, Handel und Königreiche. Wandernde Lehrer stellen Opferkult und Vorrang der Brahmanen infrage, darunter auch Mahavira, auf den sich der Jainismus beruft.
+  ursachen:
+    - Gesellschaftlicher Wandel durch Städte und Handel
+    - Kritik an Opferritualen und erblichem Vorrang
+  verlauf: Nach der Überlieferung verlässt der Sohn einer vornehmen Familie sein Zuhause, lebt als Asket und erlangt in Bodh Gaya die Erleuchtung. Jahrzehntelang zieht er lehrend durch Nordindien. Seine Reden werden zunächst nur mündlich weitergegeben.
+  folgen:
+    - Gründung von Mönchs- und bald auch Nonnengemeinschaften
+    - Unterstützung durch Kaufleute und Könige
+  langfristig: Über Händler und Mönche verbreitet sich der Buddhismus nach Sri Lanka, Zentralasien, China, Korea, Japan und Südostasien. In Indien selbst verliert er ab dem Mittelalter an Boden.
+  global: Etwa in denselben Jahrhunderten wirken Konfuzius in China, die Propheten Israels und die frühen griechischen Philosophen.
+  einordnung:
+    - { art: umstritten, text: 'Der Philosoph Karl Jaspers fasste diese Zeit als „Achsenzeit“ zusammen. Ob der Begriff mehr erklärt als er vereinfacht, wird diskutiert.' }
+  quellen: [os1-5-4, thapar-indien]
+- id: kleisthenes
+  titel: Reformen des Kleisthenes in Athen
+  zeit: 508 v. Chr.
+  datierung: Genauer 508/507 v. Chr., weil das athenische Amtsjahr im Sommer begann.
+  typ: wandel
+  themen: [politik, gesellschaft]
+  regionen: [europa]
+  orte: [athen]
+  gewicht: 1
+  kurz: Kleisthenes ordnet die Bürgerschaft Athens neu und schwächt die Macht der Adelsfamilien. Die Reform gilt als Beginn der athenischen Demokratie.
+  vorgeschichte: Athen hat eine Zeit der Tyrannis hinter sich. Nach dem Sturz des Tyrannen Hippias kämpfen Adelsgruppen um die Macht.
+  ursachen:
+    - Machtkampf adliger Familien, bei dem Kleisthenes die Unterstützung des Volkes sucht
+    - Wunsch, neue Tyrannen zu verhindern
+  verlauf: Kleisthenes teilt die Bürger in zehn neue Einheiten, die Menschen aus Stadt, Küste und Binnenland mischen. Jede Einheit entsendet 50 Männer in den Rat der 500.
+  folgen:
+    - Bürger entscheiden in der Volksversammlung über Gesetze und Krieg
+    - Ämter werden später überwiegend ausgelost und bezahlt
+  langfristig: Seit dem 18. Jahrhundert berufen sich demokratische Bewegungen auf Athen, auch wenn moderne Demokratien mit gewählten Parlamenten anders funktionieren.
+  global: Auch in Indien bestehen zu dieser Zeit Gemeinwesen, in denen Versammlungen von Adligen gemeinsam regieren.
+  einordnung:
+    - { art: gesichert, text: 'Frauen, Sklaven und zugezogene Freie hatten kein Stimmrecht. Beteiligt war nur eine Minderheit der Bewohner.' }
+  quellen: [os1-6-2, livius-kleisthenes]
+- id: schlacht-marathon
+  titel: Schlacht bei Marathon
+  zeit: 490 v. Chr.
+  typ: krieg
+  themen: [krieg]
+  regionen: [europa, vorderasien]
+  orte: [marathon, athen]
+  gewicht: 2
+  kurz: Ein Heer aus Athen und Plataiai schlägt eine persische Landungstruppe zurück.
+  ursachen:
+    - Athen hatte den Aufstand griechischer Städte in Kleinasien gegen Persien unterstützt
+    - Dareios I. will seine Herrschaft in der Ägäis sichern
+  folgen:
+    - Die Perser ziehen ab und kehren zehn Jahre später unter Xerxes zurück
+    - Nach den Siegen von Salamis und Plataiai wächst Athens Macht zur See
+  langfristig: In Griechenland wird der Sieg zum Symbol der Freiheit. Für das Perserreich war er eine Niederlage am Rand, es blieb noch 150 Jahre Großmacht.
+  einordnung:
+    - { art: umstritten, text: 'Die Geschichte vom Läufer, der nach der Siegesmeldung tot zusammenbricht, steht erst bei Autoren, die Jahrhunderte später schrieben.' }
+    - { art: deutung, text: 'Lange wurde die Schlacht als „Rettung Europas“ erzählt. Heute gilt diese Deutung als überholt, weil sie nur die griechische Sicht übernimmt.' }
+  personen: [dareios]
+  reiche: [achaemeniden]
+  quellen: [livius-marathon, os1-6-2]
+- id: peloponnesischer-krieg
+  titel: Peloponnesischer Krieg
+  zeit: 431–404 v. Chr.
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [europa]
+  orte: [athen, sparta]
+  gewicht: 2
+  kurz: Athen und Sparta kämpfen mit ihren Bündnissen 27 Jahre um die Vormacht in Griechenland. Athen verliert.
+  ursachen:
+    - Furcht Spartas vor der wachsenden Macht Athens
+    - Streitfälle zwischen Verbündeten beider Seiten
+    - Unmut über Athens harte Herrschaft im Attischen Seebund
+  folgen:
+    - Eine Seuche tötet in Athen viele Menschen, darunter Perikles
+    - Athen verliert Flotte und Seebund
+    - Griechenland bleibt zersplittert und geschwächt
+  langfristig: Der Historiker Thukydides unterscheidet in seiner Darstellung Anlass und tiefere Ursache. Damit prägt er das Nachdenken über Kriege bis heute.
+  quellen: [os1-6-2]
+- id: alexanderzug
+  titel: Eroberungszug Alexanders des Großen
+  zeit: 334–323 v. Chr.
+  typ: krieg
+  themen: [krieg, politik, kultur]
+  regionen: [vorderasien, europa, nordafrika, zentralasien, suedasien]
+  orte: [pella, gaugamela, babylon, persepolis, alexandria]
+  gewicht: 1
+  kurz: Der makedonische König Alexander stürzt das Perserreich und gelangt bis zum Indus. Nach seinem Tod teilen seine Feldherren das Reich.
+  vorgeschichte: Sein Vater Philipp II. hat Makedonien mit einem Berufsheer zur stärksten Macht Griechenlands gemacht und einen Krieg gegen Persien vorbereitet.
+  ursachen:
+    - Beutehoffnung und Machtstreben der makedonischen Könige
+    - Der Krieg wird als Vergeltung für die Perserkriege ausgegeben
+    - Überlegene Taktik des makedonischen Heeres
+  verlauf: Alexander siegt 333 v. Chr. bei Issos und 331 v. Chr. bei Gaugamela. In Ägypten gründet er Alexandria. Städte, die Widerstand leisten, wie Tyros, lässt er grausam bestrafen. In Indien zwingt ihn das erschöpfte Heer zur Umkehr. 323 v. Chr. stirbt er in Babylon.
+  folgen:
+    - Ende des Achämenidenreiches
+    - Diadochenkriege um die Nachfolge
+    - Entstehung der Reiche der Ptolemäer, Seleukiden und Antigoniden
+  langfristig: Griechische Sprache und Lebensformen verbreiten sich bis Baktrien und mischen sich mit einheimischen. Diese Epoche heißt Hellenismus.
+  global: Kurz nach Alexanders Rückzug aus dem Industal begründet Chandragupta in Indien das Maurya-Reich.
+  einordnung:
+    - { art: deutung, text: 'Ältere Darstellungen sahen Alexander als Kulturbringer. Neuere betonen Gewalt, Zerstörung und wie viel er vom persischen Reich übernahm.' }
+  personen: [alexander]
+  reiche: [achaemeniden, ptolemaeer]
+  quellen: [livius-alexander, os1-6-3]
+- id: gruendung-maurya
+  titel: Chandragupta begründet das Maurya-Reich
+  zeit: um 321 v. Chr.
+  typ: gruendung
+  themen: [politik]
+  regionen: [suedasien]
+  orte: [pataliputra]
+  gewicht: 2
+  kurz: Chandragupta Maurya übernimmt die Macht in Magadha und vereint große Teile Nordindiens.
+  ursachen:
+    - Machtvakuum im Nordwesten nach Alexanders Abzug
+    - Reichtum und Heer des Königreichs Magadha
+  folgen:
+    - Erstes Großreich auf dem indischen Subkontinent
+    - Vertrag mit dem Seleukidenreich nach einem Krieg um den Nordwesten
+  einordnung:
+    - { art: umstritten, text: 'Das Staatslehrbuch Arthashastra wird traditionell seinem Minister Kautilya zugeschrieben. Die Forschung hält den Text überwiegend für später entstanden.' }
+  reiche: [maurya]
+  quellen: [os1-5-4, thapar-indien, livius-maurya]
+- id: kalinga-krieg
+  titel: Kalinga-Krieg und Ashokas Wandel
+  zeit: um 261 v. Chr.
+  typ: krieg
+  themen: [krieg, religion, politik]
+  regionen: [suedasien]
+  orte: [dhauli, pataliputra]
+  gewicht: 1
+  kurz: Kaiser Ashoka erobert Kalinga unter schweren Verlusten. In Inschriften bekennt er Reue und wirbt für eine Ethik der Rücksicht, den Dhamma.
+  vorgeschichte: Unter Ashokas Großvater und Vater ist das Maurya-Reich fast über den ganzen Subkontinent gewachsen. Kalinga an der Ostküste blieb unabhängig.
+  ursachen:
+    - Kontrolle über Küste und Handelswege im Osten
+    - Ausdehnungspolitik der Maurya-Könige
+  verlauf: Ashoka selbst nennt in seinem 13. Felsedikt 100.000 Getötete und 150.000 Verschleppte. Die Zahlen lassen sich nicht überprüfen.
+  folgen:
+    - Ashoka fördert den Buddhismus und sendet Boten in Nachbarländer
+    - Edikte auf Felsen und Säulen rufen zu Toleranz, Fürsorge und Schonung von Tieren auf
+  langfristig: Der Buddhismus erreicht Sri Lanka und Zentralasien. Das Löwenkapitell einer Ashoka-Säule ist heute das Staatswappen Indiens.
+  global: Zur selben Zeit kämpfen Rom und Karthago im Ersten Punischen Krieg.
+  einordnung:
+    - { art: gesichert, text: 'Die Edikte sind zeitgenössische Inschriften und zählen zu den ältesten datierbaren Texten Indiens.' }
+    - { art: umstritten, text: 'Ob aus Reue oder auch aus politischer Klugheit, bleibt offen. Kalinga gab Ashoka nicht zurück.' }
+  personen: [ashoka]
+  reiche: [maurya]
+  quellen: [ashoka-edikte, os1-5-4, thapar-indien]
+- id: einigung-chinas
+  titel: Einigung Chinas unter dem Ersten Kaiser
+  zeit: 221 v. Chr.
+  typ: gruendung
+  themen: [politik, krieg, wirtschaft]
+  regionen: [ostasien]
+  orte: [xianyang]
+  gewicht: 1
+  kurz: Der König von Qin besiegt die letzten Rivalen und nennt sich Qin Shihuangdi, Erster Kaiser. Schrift, Maße und Münzen werden vereinheitlicht.
+  vorgeschichte: In der Zeit der Streitenden Reiche bekämpfen sich sieben große Staaten. Qin im Westen hat Verwaltung und Heer streng auf Leistung und Strafe ausgerichtet.
+  ursachen:
+    - Reformen in Qin nach den Lehren der Legalisten
+    - Ein großes Heer aus Bauernsoldaten
+    - Uneinigkeit der Gegner
+  verlauf: Innerhalb von knapp zehn Jahren erobert Qin die übrigen Staaten. Der Kaiser teilt das Land in Bezirke mit eingesetzten Beamten, lässt Straßen bauen und ältere Grenzwälle verbinden.
+  folgen:
+    - Hunderttausende werden zu Bauarbeiten und Kriegsdienst gezwungen
+    - Aufstände stürzen die Dynastie wenige Jahre nach dem Tod des Kaisers 210 v. Chr.
+    - Die Han-Dynastie übernimmt viele Einrichtungen von Qin
+  langfristig: Die Idee eines geeinten Reiches unter einem Kaiser prägt China bis 1912.
+  global: In denselben Jahren überquert Hannibal die Alpen, und Rom steigt zur Großmacht im westlichen Mittelmeer auf.
+  einordnung:
+    - { art: umstritten, text: 'Berichte über Bücherverbrennung und lebendig begrabene Gelehrte stammen aus der Han-Zeit, die Qin feindlich gegenüberstand. Ihr Ausmaß wird angezweifelt.' }
+  personen: [qin-shihuangdi]
+  reiche: [qin-han]
+  quellen: [os1-5-1, afe-china]
+- id: zerstoerung-karthagos
+  titel: Zerstörung Karthagos
+  zeit: 146 v. Chr.
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [nordafrika, europa]
+  orte: [karthago, rom]
+  gewicht: 1
+  kurz: Rom erobert und zerstört Karthago nach dreijähriger Belagerung. Im selben Jahr fällt auch Korinth. Rom beherrscht nun das Mittelmeer.
+  vorgeschichte: In zwei großen Kriegen hat Rom die Handelsmacht Karthago besiegt. Karthago zahlt Entschädigungen und erholt sich wirtschaftlich.
+  ursachen:
+    - Misstrauen und Beutestreben in Rom
+    - Streit zwischen Karthago und dem mit Rom verbündeten Numidien
+  verlauf: Karthago liefert zunächst seine Waffen ab. Als Rom die Räumung der Stadt verlangt, leisten die Bewohner Widerstand. Nach der Eroberung werden die Überlebenden versklavt.
+  folgen:
+    - Nordafrika wird römische Provinz und wichtiger Getreidelieferant
+    - Reichtum und Sklaven strömen nach Italien und verschärfen soziale Gegensätze
+  langfristig: Unter Caesar und Augustus wird Karthago neu gegründet und wächst zu einer der größten Städte des Römischen Reiches.
+  einordnung:
+    - { art: gesichert, text: 'Dass die Römer die Felder mit Salz unbrauchbar machten, steht in keiner antiken Quelle. Die Geschichte ist eine moderne Erfindung.' }
+  reiche: [rom-republik, karthago]
+  quellen: [os1-6-4, beard-spqr]
+- id: zhang-qian
+  titel: Reise des Zhang Qian nach Westen
+  zeit: 138–126 v. Chr.
+  typ: entdeckung
+  themen: [wirtschaft, politik]
+  regionen: [ostasien, zentralasien]
+  orte: [changan, samarkand, dunhuang]
+  gewicht: 2
+  kurz: Der Gesandte des Han-Kaisers Wudi sucht Verbündete gegen die Xiongnu und bringt Kenntnisse über Zentralasien nach China.
+  ursachen:
+    - Dauernde Kämpfe der Han mit dem Steppenreich der Xiongnu
+    - Suche nach Verbündeten und starken Pferden
+  folgen:
+    - China dehnt seine Kontrolle nach Westen bis ins Tarimbecken aus
+    - Seide, Pferde, Glas und Ideen wandern über Zwischenhändler zwischen China und dem Westen
+  langfristig: Die Verbindungen heißen heute Seidenstraße. Der Name entstand erst im 19. Jahrhundert, tatsächlich war es ein Netz vieler Wege.
+  einordnung:
+    - { art: gesichert, text: 'Die Hauptquelle ist der Bericht des Historikers Sima Qian, der wenig später schrieb.' }
+  reiche: [qin-han]
+  quellen: [ebsco-seidenstrasse, os1-5-1, os1-5-2]
+- id: ermordung-caesars
+  titel: Ermordung Caesars
+  zeit: 15.3.44 v. Chr.
+  typ: wandel
+  themen: [politik]
+  regionen: [europa]
+  orte: [rom]
+  gewicht: 1
+  kurz: Eine Gruppe von Senatoren ersticht den Diktator Gaius Julius Caesar. Statt die Republik zu retten, lösen sie neue Bürgerkriege aus.
+  vorgeschichte: Caesar hat Gallien erobert, den Bürgerkrieg gegen Pompeius gewonnen und sich zum Diktator auf Lebenszeit ernennen lassen.
+  ursachen:
+    - Furcht vieler Senatoren vor einer Königsherrschaft
+    - Enttäuschung und persönlicher Groll einzelner Verschwörer
+    - Lange Krise der Republik
+  verlauf: An den Iden des März greifen die Verschwörer um Brutus und Cassius Caesar in einer Senatssitzung an.
+  folgen:
+    - Machtkampf zwischen Marcus Antonius und Caesars Adoptivsohn Octavian
+    - Sieg Octavians bei Actium 31 v. Chr.
+  langfristig: Aus dem Namen Caesar entstehen die Herrschertitel Kaiser und Zar.
+  einordnung:
+    - { art: umstritten, text: 'Ob Caesar König werden wollte, ist ungeklärt. Schon in der Antike galten die Mörder den einen als Befreier, den anderen als Verräter.' }
+  personen: [caesar, augustus, kleopatra]
+  reiche: [rom-republik]
+  quellen: [livius-caesar, os1-6-4]
+- id: augustus-prinzipat
+  titel: Octavian wird Augustus
+  zeit: 1.27 v. Chr.
+  typ: wandel
+  themen: [politik]
+  regionen: [europa, nordafrika, vorderasien]
+  orte: [rom]
+  gewicht: 1
+  kurz: Der Senat verleiht Octavian den Ehrennamen Augustus. Nach außen besteht die Republik weiter, tatsächlich beginnt die Kaiserzeit.
+  vorgeschichte: Nach dem Sieg über Marcus Antonius und Kleopatra ist Octavian Alleinherrscher. Ägypten ist seit 30 v. Chr. römisch.
+  ursachen:
+    - Erschöpfung nach Jahrzehnten der Bürgerkriege
+    - Octavians Kontrolle über Heer, Geld und Provinzen
+  verlauf: Octavian gibt seine Sondervollmachten feierlich zurück und erhält dafür die wichtigsten Provinzen mit den meisten Legionen. Er nennt sich Princeps, erster Bürger.
+  folgen:
+    - Lange Zeit weitgehenden inneren Friedens
+    - Dauerndes Berufsheer und geordnete Provinzverwaltung
+  langfristig: Das Kaisertum bleibt im Westen bis 476, im Osten bis 1453 bestehen.
+  global: Zur gleichen Zeit regiert in China die Han-Dynastie ein Reich mit vergleichbar vielen Einwohnern.
+  einordnung:
+    - { art: deutung, text: 'Augustus selbst behauptet in seinem Tatenbericht, er habe die Republik wiederhergestellt. Historiker sehen darin geschickte Verschleierung der Alleinherrschaft.' }
+  personen: [augustus]
+  reiche: [rom-kaiserzeit]
+  quellen: [livius-augustus, livius-resgestae, os1-6-5]
+- id: varusschlacht
+  titel: Varusschlacht
+  zeit: '9'
+  typ: krieg
+  themen: [krieg]
+  regionen: [europa]
+  orte: [kalkriese]
+  gewicht: 2
+  kurz: Germanische Krieger unter dem Cherusker Arminius vernichten drei römische Legionen.
+  ursachen:
+    - Rom beginnt, das Gebiet östlich des Rheins wie eine Provinz zu behandeln
+    - Arminius, der als römischer Offizier gedient hat, kennt Taktik und Schwächen der Legionen
+  folgen:
+    - Rom zieht sich nach weiteren Feldzügen auf die Rheingrenze zurück
+    - Später sichert der Limes die Grenze
+  einordnung:
+    - { art: umstritten, text: 'Die Funde von Kalkriese passen gut zur Schlacht, der Ort ist aber nicht endgültig bewiesen.' }
+    - { art: deutung, text: 'Im 19. Jahrhundert wurde Arminius als „Hermann“ zum deutschen Nationalhelden gemacht. Ein deutsches Volk gab es in der Antike nicht.' }
+  personen: [augustus]
+  reiche: [rom-kaiserzeit]
+  quellen: [livius-varus]
+- id: kreuzigung-jesu
+  titel: Kreuzigung Jesu und Anfänge des Christentums
+  zeit: um 30
+  typ: kultur
+  themen: [religion]
+  regionen: [vorderasien]
+  orte: [jerusalem]
+  gewicht: 1
+  kurz: Der jüdische Wanderprediger Jesus von Nazaret wird unter dem Statthalter Pontius Pilatus hingerichtet. Seine Anhänger verkünden ihn als auferstandenen Messias.
+  vorgeschichte: Judäa steht unter römischer Herrschaft. Viele Juden hoffen auf Befreiung oder auf das Kommen des Gottesreiches.
+  ursachen:
+    - Rom fürchtet Unruhen und mögliche Anführer
+    - Konflikt Jesu mit Teilen der Tempelelite
+  verlauf: Jesus wird zur Zeit des Pessachfestes in Jerusalem verhaftet und am Kreuz hingerichtet, einer römischen Strafe für Aufrührer. Apostel wie Paulus tragen die Botschaft bald über das Judentum hinaus.
+  folgen:
+    - Christliche Gemeinden in Städten des ganzen Reiches
+    - Zeitweise Verfolgungen durch römische Behörden
+  langfristig: Das Christentum wird im 4. Jahrhundert zur vorherrschenden Religion des Römischen Reiches und später zur größten Weltreligion.
+  einordnung:
+    - { art: gesichert, text: 'Dass Jesus lebte und unter Pilatus gekreuzigt wurde, gilt in der Geschichtswissenschaft weithin als gesichert. Auch der Römer Tacitus erwähnt die Hinrichtung.' }
+    - { art: umstritten, text: 'Das genaue Jahr ist unbekannt, genannt werden meist 30 oder 33. Die Auferstehung ist Gegenstand des Glaubens, nicht der historischen Prüfung.' }
+  reiche: [rom-kaiserzeit]
+  quellen: [os1-7-4, livius-pilatus]
+- id: zerstoerung-tempel-70
+  titel: Zerstörung des Zweiten Tempels
+  zeit: '70'
+  typ: krieg
+  themen: [krieg, religion]
+  regionen: [vorderasien]
+  orte: [jerusalem]
+  gewicht: 2
+  kurz: Römische Truppen unter Titus erobern Jerusalem im Jüdischen Krieg und zerstören den Tempel.
+  ursachen:
+    - Steuerdruck und Übergriffe römischer Statthalter
+    - Religiöse und soziale Spannungen in Judäa
+  folgen:
+    - Ende des Tempelkults
+    - Gelehrte und Synagogen werden zum Mittelpunkt jüdischen Lebens
+  langfristig: Nach einem weiteren Aufstand 132 bis 135 dürfen Juden Jerusalem nicht mehr betreten. Der größere Teil des jüdischen Volkes lebt fortan in der Diaspora, die es schon vorher gab.
+  einordnung:
+    - { art: gesichert, text: 'Der Titusbogen in Rom zeigt, wie Beute aus dem Tempel im Triumphzug getragen wird.' }
+  reiche: [rom-kaiserzeit]
+  quellen: [os1-7-5, os1-7-4]
+- id: teotihuacan
+  titel: Teotihuacán wird Metropole Mesoamerikas
+  zeit: um 100 – um 550
+  typ: gruendung
+  themen: [kultur, wirtschaft, religion]
+  regionen: [mittelamerika]
+  orte: [teotihuacan, tikal]
+  gewicht: 1
+  kurz: Im Hochland von Mexiko wächst eine der größten Städte der damaligen Welt, mit Pyramiden, geraden Straßen und Wohnanlagen für über 100.000 Menschen.
+  vorgeschichte: In Mesoamerika gibt es seit Jahrhunderten Tempelstädte, etwa der Olmeken an der Golfküste und in Cuicuilco, das ein Vulkanausbruch zerstört.
+  ursachen:
+    - Zuzug aus dem Umland
+    - Kontrolle über Obsidian, das für Werkzeuge gebraucht wird
+    - Anziehungskraft als religiöses Zentrum
+  verlauf: Sonnen- und Mondpyramide entstehen in den ersten Jahrhunderten n. Chr. In der Stadt leben auch Menschen aus Oaxaca und dem Maya-Gebiet in eigenen Vierteln.
+  folgen:
+    - Einfluss auf Kunst und Politik bis in die Maya-Städte
+    - Um 550 brennen zentrale Gebäude und die Stadt verliert ihre Macht
+  langfristig: Die Azteken finden die Ruinen Jahrhunderte später vor und geben ihnen den Namen, der oft als „Ort, an dem Menschen zu Göttern werden“ gedeutet wird.
+  global: Rom, Chang’an und Teotihuacán gehören zur selben Zeit zu den größten Städten der Erde, ohne voneinander zu wissen.
+  einordnung:
+    - { art: umstritten, text: 'Wann die Stadtmitte brannte, ist umstritten. Neuere Datierungen nennen die Zeit um 550, andere Darstellungen erst das frühe 8. Jahrhundert.' }
+    - { art: umstritten, text: 'Welche Sprache die Bewohner sprachen und wer regierte, ist unbekannt. Namen von Herrschern sind nicht überliefert.' }
+  quellen: [froese-teotihuacan, ebsco-teotihuacan, os1-8-2]
+- id: konstantin-wende
+  titel: Mailänder Vereinbarung
+  zeit: '313'
+  typ: vertrag
+  themen: [religion, politik]
+  regionen: [europa, vorderasien, nordafrika]
+  orte: [mailand, konstantinopel]
+  gewicht: 1
+  kurz: Die Kaiser Konstantin und Licinius erlauben allen Bewohnern des Reiches freie Religionsausübung. Die Christenverfolgung endet.
+  vorgeschichte: Unter Diokletian werden Christen ab 303 schwer verfolgt. Konstantin schreibt seinen Sieg an der Milvischen Brücke 312 dem christlichen Gott zu.
+  ursachen:
+    - Die Verfolgung hat das Christentum nicht geschwächt
+    - Konstantin sucht göttlichen Beistand und Rückhalt für seine Herrschaft
+  verlauf: Beide Kaiser einigen sich in Mailand. Beschlagnahmter Besitz der Kirchen soll zurückgegeben werden.
+  folgen:
+    - Förderung der Kirche durch den Kaiser
+    - 325 Konzil von Nicäa zur Klärung der Glaubenslehre
+    - 330 Einweihung Konstantinopels
+  langfristig: Unter Theodosius wird das Christentum Ende des 4. Jahrhunderts zur alleinigen Staatsreligion. Heidnische Kulte werden nun ihrerseits verboten.
+  einordnung:
+    - { art: umstritten, text: 'Wie überzeugt Konstantin vom Christentum war und wann er sich ihm zuwandte, wird seit Langem diskutiert.' }
+  personen: [konstantin]
+  reiche: [rom-kaiserzeit, byzanz]
+  quellen: [livius-konstantin, os1-10-1]
+- id: aksum-christentum
+  titel: Aksum nimmt das Christentum an
+  zeit: um 330
+  datierung: Das Jahr ist nicht sicher überliefert. Manche setzen die Bekehrung erst in die 340er Jahre.
+  typ: kultur
+  themen: [religion, politik]
+  regionen: [subsahara]
+  orte: [aksum]
+  gewicht: 2
+  kurz: König Ezana macht das Christentum zur Religion des Reiches von Aksum im heutigen Äthiopien und Eritrea.
+  ursachen:
+    - Enge Handelsverbindungen über das Rote Meer zum Römischen Reich
+    - Einfluss des Frumentius, der später Bischof von Aksum wird
+  folgen:
+    - Aksumitische Münzen zeigen nun das Kreuz
+    - Enge Verbindung zur Kirche von Alexandria
+  langfristig: Die äthiopisch-orthodoxe Kirche gehört zu den ältesten durchgehend bestehenden Kirchen der Welt.
+  global: Aksum wird damit fast gleichzeitig mit dem Römischen Reich christlich, lange vor den meisten Gebieten Europas.
+  einordnung:
+    - { art: gesichert, text: 'Inschriften und Münzen Ezanas belegen den Wechsel vom alten Kult zum Christentum.' }
+  reiche: [aksum]
+  quellen: [ebsco-axum, ebsco-ezana, os1-10-3]
+- id: gupta-reich
+  titel: Beginn der Gupta-Herrschaft in Nordindien
+  zeit: um 320
+  typ: gruendung
+  themen: [politik, wissenschaft, kultur]
+  regionen: [suedasien]
+  orte: [pataliputra]
+  gewicht: 2
+  kurz: Unter Chandragupta I. und seinen Nachfolgern entsteht ein mächtiges Reich, in dem Dichtung, Kunst und Mathematik blühen.
+  ursachen:
+    - Heiratsbündnisse und Feldzüge der Gupta-Könige
+    - Fruchtbare Gangesebene und Fernhandel
+  folgen:
+    - Förderung hinduistischer Tempel bei Duldung von Buddhismus und Jainismus
+    - Gelehrte wie Aryabhata berechnen um 500 Kreiszahl und Bewegungen der Himmelskörper
+  langfristig: Das indische Stellenwertsystem mit der Null gelangt über die islamische Welt nach Europa.
+  einordnung:
+    - { art: deutung, text: 'Die Gupta-Zeit wird oft „Goldenes Zeitalter“ genannt. Kritiker weisen darauf hin, dass dies vor allem für die Oberschicht galt und sich Kastengrenzen verfestigten.' }
+  reiche: [gupta]
+  quellen: [os1-12-1, thapar-indien, afe-suedasien]
+- id: schlacht-adrianopel
+  titel: Schlacht bei Adrianopel
+  zeit: 9.8.378
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [europa]
+  orte: [adrianopel]
+  gewicht: 2
+  kurz: Gotische Krieger schlagen das oströmische Heer, Kaiser Valens fällt.
+  ursachen:
+    - Goten waren vor den Hunnen über die Donau ins Reich geflohen
+    - Römische Beamte lassen die Flüchtlinge hungern und bereichern sich an ihnen
+  folgen:
+    - Goten werden als Verbündete mit eigenen Anführern im Reich angesiedelt
+    - Das Heer stützt sich immer mehr auf nichtrömische Verbände
+  einordnung:
+    - { art: deutung, text: 'Der Begriff „Völkerwanderung“ führt in die Irre. Unterwegs waren keine geschlossenen Völker, sondern wechselnde Verbände aus Kriegern, Familien und Gefolge.' }
+  reiche: [rom-kaiserzeit]
+  quellen: [os1-10-4, os1-10-1]
+- id: ende-westroms
+  titel: Absetzung des Romulus Augustulus
+  zeit: '476'
+  typ: wandel
+  themen: [politik]
+  regionen: [europa]
+  orte: [ravenna, rom]
+  gewicht: 1
+  kurz: Der Heerführer Odoaker setzt den letzten Kaiser im Westen ab. Das Jahr gilt traditionell als Ende des Weströmischen Reiches.
+  vorgeschichte: Provinzen wie Britannien, Gallien, Spanien und Nordafrika sind dem Kaiser bereits entglitten. 410 haben Westgoten, 455 Vandalen Rom geplündert.
+  ursachen:
+    - Bürgerkriege und schnelle Kaiserwechsel
+    - Verlust von Steuereinnahmen aus den Provinzen
+    - Druck und Ansiedlung fremder Verbände
+    - Wachsende Selbstständigkeit der Heerführer
+  verlauf: Odoakers Truppen fordern Land in Italien. Er setzt den jugendlichen Kaiser ab, schickt ihn in den Ruhestand und regiert als König, formal im Namen des Kaisers in Konstantinopel.
+  folgen:
+    - Königreiche von Goten, Franken und Vandalen auf ehemals römischem Boden
+    - Die römische Kirche und das Latein verbinden die Gebiete weiter
+  langfristig: Im Osten besteht das Römische Reich fast tausend Jahre weiter. Im Westen bleibt Rom als Vorbild lebendig, etwa bei der Kaiserkrönung Karls des Großen.
+  global: Auch China ist nach dem Ende der Han-Dynastie geteilt. Anders als im Westen Europas gelingt dort 589 die Wiedervereinigung.
+  einordnung:
+    - { art: umstritten, text: 'Für den Untergang wurden über 200 Erklärungen vorgeschlagen. Manche Forscher betonen gewaltsamen Zusammenbruch, andere einen langsamen Umbau.' }
+    - { art: gesichert, text: 'Zeitgenossen empfanden 476 kaum als Einschnitt. Erst spätere Geschichtsschreiber machten das Jahr zur Epochengrenze.' }
+  reiche: [rom-kaiserzeit]
+  quellen: [os1-13-1, os1-10-1, beard-spqr]

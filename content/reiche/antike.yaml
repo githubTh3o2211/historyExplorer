@@ -1,0 +1,262 @@
+- id: achaemeniden
+  name: Perserreich der Achämeniden
+  auch: [Altpersisches Reich]
+  zeit: um 550 v. Chr. – 330 v. Chr.
+  regionen: [vorderasien, zentralasien, nordafrika]
+  hauptstadt: Susa, Persepolis, Ekbatana und Babylon als wechselnde Residenzen
+  karte: ['Achämenidenreich (Persien)']
+  karteJahr: -500
+  kurz: Das erste Großreich, das von der Ägäis bis an den Indus reichte. Es ließ den unterworfenen Völkern viele eigene Bräuche.
+  entwicklung: Kyros II. besiegte Meder, Lyder und Babylonier. Kambyses eroberte Ägypten, Dareios I. ordnete das Reich.
+  herrschaft: Der Großkönig herrschte über Provinzen, die Satrapien. Königliche Beamte überwachten die Statthalter.
+  ausdehnung: Um 500 v. Chr. umfasste es Teile Europas, Ägypten, Vorderasien und Gebiete bis zum Indus.
+  wirtschaft: Feste Abgaben, Goldmünzen und die Königsstraße von Sardes nach Susa verbanden die Regionen.
+  gesellschaft: Persische Adlige standen an der Spitze. Verwaltungstafeln aus Persepolis nennen auch gut bezahlte Arbeiterinnen.
+  religion: Die Könige verehrten Ahura Mazda und förderten zugleich fremde Kulte.
+  militaer: Elitetruppen, von Herodot „Unsterbliche“ genannt, wurden durch Kontingente aller Völker ergänzt.
+  kultur: Die Reliefs von Persepolis zeigen Gesandte aus dem ganzen Reich. Aramäisch diente als Verkehrssprache.
+  niedergang: Aufstände und Thronkämpfe schwächten den Staat, bevor Alexander ihn zwischen 334 und 330 v. Chr. eroberte.
+  nachwirkung: Alexander und spätere iranische Dynastien übernahmen Verwaltung und Herrscherbild.
+  herrscher:
+    - { name: Kyros II., zeit: 559–530 v. Chr., person: kyros }
+    - { name: Kambyses II., zeit: 530–522 v. Chr. }
+    - { name: Dareios I., zeit: 522–486 v. Chr., person: dareios }
+    - { name: Xerxes I., zeit: 486–465 v. Chr. }
+    - { name: Artaxerxes I., zeit: 465–424 v. Chr. }
+    - { name: Dareios III., zeit: 336–330 v. Chr. }
+  quellen: [briant-persien, os1-4-3, livius-dareios, livius-alexander]
+- id: karthago
+  name: Karthago
+  zeit: um 814 v. Chr. – 146 v. Chr.
+  datierung: Das Gründungsjahr stammt aus antiker Überlieferung. Funde beginnen im 8. Jahrhundert v. Chr.
+  regionen: [nordafrika, europa]
+  hauptstadt: Karthago bei Tunis
+  karte: [Karthago]
+  karteJahr: -300
+  kurz: Die phönizische Gründung wurde zur führenden Handelsmacht im westlichen Mittelmeer und zum großen Rivalen Roms.
+  entwicklung: Siedler aus Tyros gründeten die Stadt. Ab dem 6. Jahrhundert v. Chr. übernahm sie die Führung der phönizischen Orte im Westen.
+  herrschaft: Zwei jährlich gewählte Sufeten, ein Rat und eine Volksversammlung teilten sich die Macht. Aristoteles lobte die Verfassung.
+  ausdehnung: Küsten Nordafrikas, Sardinien, der Westen Siziliens, die Balearen und Teile Spaniens.
+  wirtschaft: Handel mit Metallen, Purpur und Keramik sowie ertragreiche Landwirtschaft mit Fachliteratur, die Rom später übersetzen ließ.
+  gesellschaft: Reiche Kaufmannsfamilien bestimmten die Politik. Einheimische Libyer mussten Abgaben leisten.
+  religion: Verehrt wurden vor allem Baal Hammon und Tanit. Ob es Kinderopfer gab, wird anhand von Friedhöfen diskutiert.
+  militaer: Starke Flotte und Heere aus Verbündeten und Söldnern.
+  kultur: Punische Sprache und Schrift verbreiteten sich in Nordafrika, eigene Literatur ging fast völlig verloren.
+  niedergang: Drei Kriege gegen Rom führten zum Verlust aller Besitzungen und 146 v. Chr. zur Zerstörung.
+  nachwirkung: Rom gründete die Stadt neu. Als Hauptstadt der Provinz Africa wurde sie zu einer der größten des Reiches.
+  quellen: [os1-6-4, livius-hannibal, livius-karthago]
+- id: ptolemaeer
+  name: Reich der Ptolemäer in Ägypten
+  zeit: 305 v. Chr. – 30 v. Chr.
+  regionen: [nordafrika]
+  hauptstadt: Alexandria
+  karte: [Ptolemäerreich]
+  karteJahr: -300
+  kurz: Eine makedonische Dynastie regierte Ägypten fast 300 Jahre und machte Alexandria zum Zentrum der Gelehrsamkeit.
+  entwicklung: Ptolemaios, ein General Alexanders, sicherte sich Ägypten und nahm den Königstitel an.
+  herrschaft: Die Könige traten griechisch und zugleich als Pharaonen auf. Königinnen hatten großen Einfluss.
+  ausdehnung: Ägypten, zeitweise Zypern, die Kyrenaika und Teile Syriens.
+  wirtschaft: Getreide, Papyrus und eine straffe Steuerverwaltung füllten die Kassen.
+  gesellschaft: Griechen und Makedonen besetzten die höchsten Ämter, viele Ägypter blieben benachteiligt.
+  religion: Der Kult des Serapis verband griechische und ägyptische Vorstellungen.
+  militaer: Söldner und angesiedelte Soldaten, dazu eine starke Flotte.
+  kultur: Mouseion und Bibliothek zogen Gelehrte wie Eratosthenes an, der den Erdumfang bestimmte.
+  niedergang: Familienfehden und wachsende Abhängigkeit von Rom endeten mit der Niederlage Kleopatras.
+  nachwirkung: Dank des Steins von Rosette aus dieser Zeit wurden 1822 die Hieroglyphen entziffert.
+  herrscher:
+    - { name: Ptolemaios I., zeit: 305–282 v. Chr. }
+    - { name: Ptolemaios II., zeit: 282–246 v. Chr. }
+    - { name: Kleopatra VII., zeit: 51–30 v. Chr., person: kleopatra }
+  quellen: [ebsco-ptolemaeer, livius-ptolemaeer, os1-6-3, livius-kleopatra]
+- id: rom-republik
+  name: Römische Republik
+  zeit: 509 v. Chr. – 27 v. Chr.
+  datierung: Das Jahr 509 v. Chr. beruht auf römischer Überlieferung.
+  regionen: [europa, nordafrika, vorderasien]
+  hauptstadt: Rom
+  karte: [Römische Republik, Rom]
+  karteJahr: -100
+  kurz: Aus einem Stadtstaat wurde die Vormacht am Mittelmeer. Die Ordnung der Republik hielt dieser Größe nicht stand.
+  entwicklung: Nach dem Sturz der Könige unterwarf Rom Italien, besiegte Karthago und griff in den griechischen Osten aus.
+  herrschaft: Zwei Konsuln für je ein Jahr, der Senat und Volksversammlungen kontrollierten einander.
+  ausdehnung: Um 50 v. Chr. reichte die Herrschaft von Gallien bis Syrien.
+  wirtschaft: Landwirtschaft, zunehmend auf großen Gütern mit Sklavenarbeit, und Einnahmen aus Provinzen.
+  gesellschaft: Patrizier und Plebejer rangen um politische Rechte. Später wuchs der Gegensatz zwischen Reichen und Besitzlosen.
+  religion: Staatliche Kulte und Vorzeichen begleiteten politische Entscheidungen. Fremde Götter wurden aufgenommen.
+  militaer: Ein Heer aus Bürgern wurde zu Berufssoldaten, die ihrem Feldherrn oft mehr vertrauten als dem Staat.
+  kultur: Starker griechischer Einfluss auf Kunst, Theater und Philosophie, eigenständige Leistungen in Recht und Rhetorik.
+  niedergang: Reformversuche der Gracchen, Bürgerkriege und die Macht einzelner Feldherren zerstörten das Gleichgewicht.
+  nachwirkung: Begriffe wie Senat und Republik sowie die Idee der Gewaltenteilung prägten moderne Verfassungen.
+  herrscher:
+    - { name: 'Gaius Julius Caesar (Diktator)', zeit: 49–44 v. Chr., person: caesar }
+  quellen: [os1-6-4, beard-spqr, os1-6-5]
+- id: rom-kaiserzeit
+  name: Römisches Kaiserreich
+  zeit: 27 v. Chr. – 476
+  datierung: 476 endet das Kaisertum im Westen. Im Osten besteht das Reich weiter.
+  regionen: [europa, nordafrika, vorderasien]
+  hauptstadt: Rom, später auch Konstantinopel, Mailand und Ravenna
+  karte: [Römisches Reich, Weströmisches Reich, Oströmisches Reich, Römisches Reich (Diokletian), Römisches Reich (Maximian), Römisches Reich (Galerius), Römisches Reich (Constantius)]
+  karteJahr: 100
+  kurz: Das Reich umschloss das ganze Mittelmeer und verband etwa 50 bis 70 Millionen Menschen durch Straßen, Recht und Handel.
+  entwicklung: Augustus schuf die neue Ordnung. Unter Trajan erreichte das Reich 117 seine größte Ausdehnung. Diokletian teilte die Herrschaft auf mehrere Kaiser auf.
+  herrschaft: Der Kaiser kontrollierte Heer und wichtige Provinzen. Städte verwalteten sich weitgehend selbst.
+  ausdehnung: Von Britannien bis an den Euphrat, vom Rhein und der Donau bis zur Sahara.
+  wirtschaft: Ein gemeinsamer Markt mit Getreide aus Ägypten, Öl aus Spanien und Fernhandel bis Indien.
+  gesellschaft: Seit 212 waren fast alle freien Bewohner Bürger. Millionen lebten als Sklaven.
+  religion: Viele Kulte bestanden nebeneinander. 380 wurde das Christentum zur vorgeschriebenen Religion.
+  militaer: Etwa 300.000 bis 400.000 Berufssoldaten sicherten lange Grenzen.
+  kultur: Aquädukte, Thermen und Theater entstanden in allen Provinzen. Latein und Griechisch waren Verkehrssprachen.
+  niedergang: Bürgerkriege, Seuchen, Steuerausfälle und Druck an den Grenzen schwächten den Westen über zwei Jahrhunderte.
+  nachwirkung: Romanische Sprachen, römisches Recht, Kirche und Stadtgrundrisse zeugen bis heute davon.
+  herrscher:
+    - { name: Augustus, zeit: 27 v. Chr. – 14, person: augustus }
+    - { name: Tiberius, zeit: 14–37 }
+    - { name: Nero, zeit: 54–68 }
+    - { name: Vespasian, zeit: 69–79 }
+    - { name: Trajan, zeit: 98–117 }
+    - { name: Hadrian, zeit: 117–138 }
+    - { name: Mark Aurel, zeit: 161–180 }
+    - { name: Diokletian, zeit: 284–305 }
+    - { name: Konstantin I., zeit: 306–337, person: konstantin }
+    - { name: Theodosius I., zeit: 379–395 }
+    - { name: Romulus Augustulus, zeit: 475–476 }
+  quellen: [os1-6-5, os1-7-3, os1-10-1, beard-spqr, livius-romulus, os1-13-1]
+- id: maurya
+  name: Maurya-Reich
+  zeit: um 321 v. Chr. – um 185 v. Chr.
+  regionen: [suedasien]
+  hauptstadt: Pataliputra
+  karte: [Maurya-Reich]
+  karteJahr: -300
+  kurz: Das erste Großreich Indiens umfasste unter Ashoka fast den ganzen Subkontinent.
+  entwicklung: Chandragupta stürzte die Nanda-Könige und drängte die Seleukiden zurück. Sein Enkel Ashoka eroberte Kalinga.
+  herrschaft: Königliche Beamte, Provinzen unter Prinzen und ein Netz von Kundschaftern. Wie tief der Staat in die Dörfer reichte, ist unsicher.
+  ausdehnung: Von Afghanistan bis Bengalen und weit in den Süden, die Südspitze ausgenommen.
+  wirtschaft: Landwirtschaft, staatliche Werkstätten und eine Straße vom Nordwesten bis an den Ganges.
+  gesellschaft: Städte mit Handwerkergilden. Der griechische Gesandte Megasthenes beschrieb sieben Gruppen der Gesellschaft.
+  religion: Hinduistische Traditionen, Buddhismus und Jainismus bestanden nebeneinander.
+  militaer: Antike Autoren nennen riesige Heere mit Tausenden Elefanten, die Zahlen gelten als übertrieben.
+  kultur: Polierte Steinsäulen mit Tierkapitellen und die ältesten großen Inschriften Indiens.
+  niedergang: Nach Ashokas Tod zerfiel das Reich. Der letzte König wurde von einem General ermordet.
+  nachwirkung: Das Löwenkapitell und das Rad Ashokas sind Zeichen des heutigen Indien.
+  herrscher:
+    - { name: Chandragupta Maurya, zeit: um 321 v. Chr. – um 297 v. Chr. }
+    - { name: Bindusara, zeit: um 297 v. Chr. – um 273 v. Chr. }
+    - { name: Ashoka, zeit: um 268 v. Chr. – um 232 v. Chr., person: ashoka }
+  quellen: [os1-5-4, thapar-indien, ashoka-edikte, livius-maurya]
+- id: qin-han
+  name: China unter Qin und Han
+  zeit: 221 v. Chr. – 220
+  regionen: [ostasien]
+  hauptstadt: Xianyang, Chang’an und Luoyang
+  karte: [Han-China]
+  karteJahr: 100
+  kurz: Die Qin einten China, die Han machten daraus einen dauerhaften Beamtenstaat. Die größte Volksgruppe Chinas nennt sich bis heute Han.
+  entwicklung: Nach dem schnellen Ende der Qin gründete Liu Bang 202 v. Chr. die Han-Dynastie. Wang Mang unterbrach sie von 9 bis 23.
+  herrschaft: Kaiser, Zentralregierung und Beamte in den Bezirken, zunehmend nach konfuzianischen Lehren ausgebildet.
+  ausdehnung: Von Korea bis Nordvietnam und in das Tarimbecken.
+  wirtschaft: Eiserne Pflüge, staatliche Monopole auf Salz und Eisen, Seidenhandel nach Westen.
+  gesellschaft: Bauern leisteten Steuern und Arbeitsdienste. Große Familien gewannen Land und Einfluss.
+  religion: Ahnenkult, daoistische Strömungen und ab dem 1. Jahrhundert erste buddhistische Gemeinden.
+  militaer: Lange Kriege und wechselnde Verträge mit den Xiongnu der Steppe.
+  kultur: Sima Qian schrieb die erste umfassende Geschichte Chinas. Papier wurde entwickelt.
+  niedergang: Hofintrigen, Aufstände wie der der Gelben Turbane und Generäle mit eigener Macht führten zur Teilung in drei Staaten.
+  nachwirkung: Einheit unter einem Kaiser galt fortan als Normalzustand.
+  herrscher:
+    - { name: Qin Shihuangdi, zeit: 221–210 v. Chr., person: qin-shihuangdi }
+    - { name: 'Gaozu (Liu Bang)', zeit: 202–195 v. Chr. }
+    - { name: Wudi, zeit: 141–87 v. Chr. }
+    - { name: Guangwu, zeit: 25–57 }
+  quellen: [os1-5-1, scheidel-rom-china]
+- id: gupta
+  name: Gupta-Reich
+  zeit: um 320 – um 550
+  regionen: [suedasien]
+  hauptstadt: Pataliputra
+  karte: [Gupta-Reich]
+  karteJahr: 400
+  kurz: Eine Zeit bedeutender Kunst, Dichtung und Mathematik in Nordindien.
+  entwicklung: Chandragupta I. und Samudragupta dehnten ihre Macht in der Gangesebene aus.
+  herrschaft: Direkte Verwaltung im Kernland, abhängige Fürsten am Rand.
+  ausdehnung: Der größte Teil Nordindiens.
+  wirtschaft: Ertragreiche Landwirtschaft, Goldmünzen und Handel mit Südostasien.
+  gesellschaft: Das Kastensystem verfestigte sich. Der chinesische Pilger Faxian lobte Wohlstand und Sicherheit, beschrieb aber auch die Ausgrenzung der „Unberührbaren“.
+  religion: Hinduistische Tempelkunst blühte, buddhistische Klöster wurden ebenfalls gefördert.
+  militaer: Bogenschützen und Reiterei, die sich im 5. Jahrhundert gegen Hunnen aus Zentralasien wehren mussten.
+  kultur: Der Dichter Kalidasa und der Mathematiker Aryabhata wirkten in dieser Zeit.
+  niedergang: Angriffe der Hunnen und selbstständige Regionalherrscher lösten das Reich auf.
+  nachwirkung: Das indische Zehnersystem mit Null gelangte über die islamische Welt nach Europa.
+  herrscher:
+    - { name: Chandragupta I., zeit: um 320 – um 335 }
+    - { name: Samudragupta, zeit: um 335 – um 375 }
+    - { name: Chandragupta II., zeit: um 375 – um 415 }
+  quellen: [gale-gupta, thapar-indien, os1-12-1, afe-suedasien]
+- id: aksum
+  name: Reich von Aksum
+  zeit: um 100 – 10. Jh.
+  datierung: Ab dem 7. Jahrhundert verlor Aksum an Bedeutung. Um 970 bedrängte eine nichtchristliche Königin die Dynastie. Das Ende ist schlecht belegt.
+  regionen: [subsahara]
+  hauptstadt: Aksum
+  karte: [Aksum]
+  karteJahr: 400
+  kurz: Eine Handelsmacht am Roten Meer, die eigene Münzen prägte und früh christlich wurde.
+  entwicklung: Aus dem Hochland heraus kontrollierte Aksum den Hafen Adulis und damit den Handel zwischen Mittelmeer und Indien.
+  herrschaft: Ein König der Könige über abhängige Fürsten.
+  ausdehnung: Nordäthiopien und Eritrea, zeitweise Teile Südarabiens.
+  wirtschaft: Ausfuhr von Elfenbein, Gold und Versklavten, Münzen in Gold, Silber und Bronze.
+  gesellschaft: Terrassenfeldbau ernährte Städte und Hofhaltung.
+  religion: Um 330 nahm König Ezana das Christentum an.
+  militaer: Feldzüge gegen Meroë und über das Rote Meer nach Himyar.
+  kultur: Bis zu 33 Meter lange Steinstelen und die eigene Schrift Geʽez.
+  niedergang: Verlagerung der Handelswege, der Verlust der Küste und erschöpfte Böden werden als Gründe genannt.
+  nachwirkung: Die äthiopisch-orthodoxe Kirche und die Schrift bestehen bis heute.
+  herrscher:
+    - { name: Ezana, zeit: um 320 – um 360 }
+    - { name: Kaleb, zeit: um 514 – um 542 }
+  quellen: [ebsco-axum, dacb-gudit, os1-10-3]
+- id: sassaniden
+  name: Perserreich der Sassaniden
+  zeit: 224 – 651
+  regionen: [vorderasien, zentralasien]
+  hauptstadt: Ktesiphon
+  karte: ['Sassanidenreich (Persien)']
+  karteJahr: 600
+  kurz: Das letzte persische Großreich vor dem Islam war über 400 Jahre der gleichrangige Gegner Roms.
+  entwicklung: Ardaschir I. stürzte 224 die Parther. Schapur I. nahm 260 den römischen Kaiser Valerian gefangen.
+  herrschaft: Der „König der Könige“ stützte sich auf große Adelsfamilien und Priester.
+  ausdehnung: Iran, Mesopotamien, der Kaukasus und Teile Zentralasiens.
+  wirtschaft: Bewässerung in Mesopotamien und Einnahmen aus dem Seidenhandel.
+  gesellschaft: Strenge Einteilung in Stände, im 5. Jahrhundert stellte die Bewegung Mazdaks sie infrage.
+  religion: Der Zoroastrismus wurde vom Staat gestützt. Juden und Christen lebten im Reich, zeitweise verfolgt.
+  militaer: Schwer gepanzerte Reiter galten als Vorbild für Rom.
+  kultur: Silbergeschirr, Felsreliefs und die Akademie von Gundischapur.
+  niedergang: Ein zerstörerischer Krieg gegen Byzanz bis 628 erschöpfte das Reich, danach eroberten es muslimische Heere.
+  nachwirkung: Hofsitten und Verwaltung wirkten im Kalifat von Bagdad fort.
+  herrscher:
+    - { name: Ardaschir I., zeit: 224–242 }
+    - { name: Schapur I., zeit: 240–270 }
+    - { name: Chosrau I., zeit: 531–579 }
+    - { name: Chosrau II., zeit: 590–628 }
+    - { name: Yazdegerd III., zeit: 632–651 }
+  quellen: [os1-10-2, os1-11-2]
+- id: maya
+  name: Stadtstaaten der Maya
+  zeit: um 250 – 1697
+  datierung: Die Kultur ist viel älter. Um 250 beginnt die klassische Zeit, 1697 fiel mit Nojpetén der letzte unabhängige Staat.
+  regionen: [mittelamerika]
+  hauptstadt: keine gemeinsame Hauptstadt, wichtige Städte waren Tikal, Calakmul und Chichén Itzá
+  karte: [Maya-Staaten, Maya-Stadtstaaten, Maya]
+  karteJahr: 700
+  kurz: Kein Reich, sondern viele konkurrierende Königreiche mit gemeinsamer Schrift, Religion und Kalendern.
+  entwicklung: Ab dem 3. Jahrhundert wuchsen große Städte im Tiefland. Tikal und Calakmul führten lange Kriege gegeneinander.
+  herrschaft: Gottkönige und auch einige Königinnen, gestützt auf Adel und Rituale.
+  ausdehnung: Süden Mexikos, Guatemala, Belize und Teile von Honduras und El Salvador.
+  wirtschaft: Mais, Kakao, Jade und Obsidian. Dämme und Terrassen sicherten die Versorgung.
+  gesellschaft: Adel, Schreiber, Handwerker und Bauern, dazu Kriegsgefangene als Sklaven.
+  religion: Blutopfer der Herrscher und das Ballspiel verbanden Menschen und Götter.
+  militaer: Kriege um Tribut und vornehme Gefangene.
+  kultur: Einzige vollständig entwickelte Schrift des alten Amerika, Zahl Null und genaue Himmelsbeobachtung.
+  niedergang: Im 9. Jahrhundert wurden viele Städte im Süden verlassen, im Norden ging das Leben weiter.
+  nachwirkung: Mehrere Millionen Menschen sprechen heute Maya-Sprachen.
+  quellen: [gale-maya, os1-8-2, coe-maya]

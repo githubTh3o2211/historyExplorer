@@ -1,0 +1,182 @@
+# lon, lat gerundet. „stadt“ ist der Zeitraum, in dem der Ort auf der Karte als wichtige Stadt erscheint.
+- { id: rom, name: Rom, lon: 12.5, lat: 41.9, region: europa, stadt: seit 500 v. Chr. }
+- { id: athen, name: Athen, lon: 23.7, lat: 38.0, region: europa, stadt: 700 v. Chr. – 400 }
+- { id: sparta, name: Sparta, lon: 22.4, lat: 37.1, region: europa, stadt: 700–300 v. Chr. }
+- { id: olympia, name: Olympia, lon: 21.6, lat: 37.6, region: europa }
+- { id: marathon, name: Marathon, lon: 23.98, lat: 38.15, region: europa }
+- { id: pella, name: Pella, lon: 22.5, lat: 40.8, region: europa }
+- { id: kalkriese, name: Kalkriese, lon: 8.1, lat: 52.4, region: europa, kurz: 'Fundort eines römisch-germanischen Kampfplatzes, wahrscheinlich der Varusschlacht.' }
+- { id: konstantinopel, name: Konstantinopel, lon: 28.97, lat: 41.01, region: europa, stadt: seit 330 }
+- { id: mailand, name: Mailand, lon: 9.19, lat: 45.46, region: europa }
+- { id: adrianopel, name: Adrianopel (Edirne), lon: 26.56, lat: 41.67, region: europa }
+- { id: ravenna, name: Ravenna, lon: 12.2, lat: 44.4, region: europa, stadt: 400 – 750 }
+- { id: aachen, name: Aachen, lon: 6.08, lat: 50.78, region: europa, stadt: 780 – 1000 }
+- { id: verdun, name: Verdun, lon: 5.38, lat: 49.16, region: europa }
+- { id: lindisfarne, name: Lindisfarne, lon: -1.8, lat: 55.68, region: europa }
+- { id: cordoba, name: Córdoba, lon: -4.78, lat: 37.88, region: europa, stadt: 750 – 1236 }
+- { id: granada, name: Granada, lon: -3.6, lat: 37.18, region: europa, stadt: 1238 – 1492 }
+- { id: kiew, name: Kiew, lon: 30.52, lat: 50.45, region: europa, stadt: 900 – 1240 }
+- { id: hastings, name: Hastings, lon: 0.57, lat: 50.86, region: europa }
+- { id: canossa, name: Canossa, lon: 10.45, lat: 44.58, region: europa }
+- { id: clermont, name: Clermont, lon: 3.08, lat: 45.78, region: europa }
+- { id: venedig, name: Venedig, lon: 12.33, lat: 45.44, region: europa, stadt: 900 – 1797 }
+- { id: genua, name: Genua, lon: 8.93, lat: 44.41, region: europa, stadt: 1100 – 1600 }
+- { id: florenz, name: Florenz, lon: 11.25, lat: 43.77, region: europa, stadt: 1250 – 1600 }
+- { id: luebeck, name: Lübeck, lon: 10.69, lat: 53.87, region: europa, stadt: 1200 – 1600 }
+- { id: runnymede, name: Runnymede, lon: -0.56, lat: 51.44, region: europa }
+- { id: paris, name: Paris, lon: 2.35, lat: 48.86, region: europa, stadt: seit 1150 }
+- { id: london, name: London, lon: -0.13, lat: 51.51, region: europa, stadt: seit 1100 }
+- { id: wittenberg, name: Wittenberg, lon: 12.65, lat: 51.87, region: europa }
+- { id: mainz, name: Mainz, lon: 8.27, lat: 50.0, region: europa }
+- { id: augsburg, name: Augsburg, lon: 10.9, lat: 48.37, region: europa }
+- { id: trient, name: Trient, lon: 11.12, lat: 46.07, region: europa }
+- { id: prag, name: Prag, lon: 14.42, lat: 50.08, region: europa, stadt: 1350 – 1650 }
+- { id: muenster, name: Münster, lon: 7.63, lat: 51.96, region: europa }
+- { id: wien, name: Wien, lon: 16.37, lat: 48.21, region: europa, stadt: seit 1500 }
+- { id: waterloo, name: Waterloo, lon: 4.4, lat: 50.68, region: europa }
+- { id: frankfurt, name: Frankfurt am Main, lon: 8.68, lat: 50.11, region: europa }
+- { id: versailles, name: Versailles, lon: 2.12, lat: 48.8, region: europa }
+- { id: berlin, name: Berlin, lon: 13.4, lat: 52.52, region: europa, stadt: seit 1800 }
+- { id: sarajewo, name: Sarajevo, lon: 18.41, lat: 43.86, region: europa }
+- { id: petersburg, name: Sankt Petersburg (Petrograd), lon: 30.32, lat: 59.94, region: europa, stadt: 1712 – 1918 }
+- { id: moskau, name: Moskau, lon: 37.62, lat: 55.75, region: europa, stadt: seit 1400 }
+- { id: weimar, name: Weimar, lon: 11.33, lat: 50.98, region: europa }
+- { id: nuernberg, name: Nürnberg, lon: 11.08, lat: 49.45, region: europa }
+- { id: warschau, name: Warschau, lon: 21.01, lat: 52.23, region: europa }
+- { id: auschwitz, name: Auschwitz (Oświęcim), lon: 19.18, lat: 50.03, region: europa }
+- { id: stalingrad, name: Stalingrad (Wolgograd), lon: 44.52, lat: 48.71, region: europa }
+- { id: normandie, name: Normandie, lon: -0.9, lat: 49.35, region: europa }
+- { id: bonn, name: Bonn, lon: 7.1, lat: 50.73, region: europa }
+- { id: budapest, name: Budapest, lon: 19.04, lat: 47.5, region: europa }
+- { id: tschernobyl, name: Tschornobyl, lon: 30.1, lat: 51.39, region: europa }
+- { id: srebrenica, name: Srebrenica, lon: 19.3, lat: 44.1, region: europa }
+- { id: bruessel, name: Brüssel, lon: 4.35, lat: 50.85, region: europa }
+- { id: genf, name: Genf, lon: 6.14, lat: 46.2, region: europa }
+- { id: lissabon, name: Lissabon, lon: -9.14, lat: 38.72, region: europa, stadt: 1450 – 1800 }
+- { id: sevilla, name: Sevilla, lon: -5.98, lat: 37.39, region: europa, stadt: 1500 – 1700 }
+- { id: manchester, name: Manchester, lon: -2.24, lat: 53.48, region: europa, stadt: 1800 – 1914 }
+- { id: karthago, name: Karthago, lon: 10.32, lat: 36.85, region: nordafrika, stadt: 700 v. Chr. – 650 }
+- { id: alexandria, name: Alexandria, lon: 29.9, lat: 31.2, region: nordafrika, stadt: 331 v. Chr. – 700 }
+- { id: kairo, name: Kairo, lon: 31.24, lat: 30.04, region: nordafrika, stadt: seit 969 }
+- { id: suez, name: Suez, lon: 32.55, lat: 29.97, region: nordafrika }
+- { id: tunis, name: Tunis, lon: 10.18, lat: 36.8, region: nordafrika }
+- { id: algier, name: Algier, lon: 3.06, lat: 36.75, region: nordafrika }
+- { id: meroe, name: Meroë, lon: 33.75, lat: 16.94, region: subsahara, stadt: 590 v. Chr. – 350 }
+- { id: aksum, name: Aksum, lon: 38.72, lat: 14.13, region: subsahara, stadt: 100 – 900 }
+- { id: adua, name: Adua, lon: 38.9, lat: 14.16, region: subsahara }
+- { id: koumbi-saleh, name: Koumbi Saleh, lon: -7.97, lat: 15.77, region: subsahara, stadt: 800 – 1240, kurz: 'Ausgrabungsstätte, vermutlich die Hauptstadt des Reiches von Ghana.' }
+- { id: timbuktu, name: Timbuktu, lon: -3.0, lat: 16.77, region: subsahara, stadt: 1300 – 1700 }
+- { id: gao, name: Gao, lon: -0.05, lat: 16.27, region: subsahara, stadt: 1000 – 1591 }
+- { id: tondibi, name: Tondibi, lon: -0.2, lat: 16.55, region: subsahara }
+- { id: kilwa, name: Kilwa, lon: 39.52, lat: -8.96, region: subsahara, stadt: 1100 – 1505 }
+- { id: gross-simbabwe, name: Groß-Simbabwe, lon: 30.93, lat: -20.27, region: subsahara, stadt: 1200 – 1450 }
+- { id: elmina, name: Elmina, lon: -1.35, lat: 5.08, region: subsahara, stadt: 1482 – 1800 }
+- { id: goree, name: Gorée, lon: -17.4, lat: 14.67, region: subsahara }
+- { id: accra, name: Accra, lon: -0.19, lat: 5.6, region: subsahara }
+- { id: waterberg, name: Waterberg, lon: 17.25, lat: -20.45, region: subsahara }
+- { id: leopoldville, name: Léopoldville (Kinshasa), lon: 15.3, lat: -4.32, region: subsahara }
+- { id: sharpeville, name: Sharpeville, lon: 27.87, lat: -26.69, region: subsahara }
+- { id: pretoria, name: Pretoria, lon: 28.19, lat: -25.75, region: subsahara }
+- { id: kigali, name: Kigali, lon: 30.06, lat: -1.94, region: subsahara }
+- { id: juba, name: Juba, lon: 31.6, lat: 4.85, region: subsahara }
+- { id: nairobi, name: Nairobi, lon: 36.82, lat: -1.29, region: subsahara }
+- { id: jerusalem, name: Jerusalem, lon: 35.22, lat: 31.78, region: vorderasien, stadt: seit 1000 v. Chr. }
+- { id: ninive, name: Ninive, lon: 43.15, lat: 36.36, region: vorderasien, stadt: 1000–612 v. Chr. }
+- { id: babylon, name: Babylon, lon: 44.42, lat: 32.54, region: vorderasien, stadt: 1000–100 v. Chr. }
+- { id: persepolis, name: Persepolis, lon: 52.89, lat: 29.93, region: vorderasien, stadt: 515–330 v. Chr. }
+- { id: gaugamela, name: Gaugamela, lon: 43.25, lat: 36.56, region: vorderasien }
+- { id: ktesiphon, name: Ktesiphon, lon: 44.58, lat: 33.09, region: vorderasien, stadt: 100 v. Chr. – 650 }
+- { id: antiochia, name: Antiochia, lon: 36.16, lat: 36.2, region: vorderasien, stadt: 300 v. Chr. – 638 }
+- { id: mekka, name: Mekka, lon: 39.83, lat: 21.42, region: vorderasien, stadt: seit 600 }
+- { id: medina, name: Medina, lon: 39.61, lat: 24.47, region: vorderasien }
+- { id: damaskus, name: Damaskus, lon: 36.29, lat: 33.51, region: vorderasien, stadt: seit 661 }
+- { id: bagdad, name: Bagdad, lon: 44.37, lat: 33.31, region: vorderasien, stadt: seit 762 }
+- { id: isfahan, name: Isfahan, lon: 51.67, lat: 32.65, region: vorderasien, stadt: 1050 – 1722 }
+- { id: hattin, name: Hattin, lon: 35.45, lat: 32.8, region: vorderasien }
+- { id: ain-dschalut, name: ʿAin Dschālūt, lon: 35.36, lat: 32.55, region: vorderasien }
+- { id: teheran, name: Teheran, lon: 51.39, lat: 35.69, region: vorderasien }
+- { id: aleppo, name: Aleppo, lon: 37.16, lat: 36.2, region: vorderasien, stadt: 1000 – 1900 }
+- { id: hormus, name: Hormus, lon: 56.45, lat: 27.06, region: vorderasien, stadt: 1300 – 1622 }
+- { id: gaza, name: Gaza, lon: 34.47, lat: 31.5, region: vorderasien }
+- { id: samarkand, name: Samarkand, lon: 66.96, lat: 39.65, region: zentralasien, stadt: 300 v. Chr. – 1600 }
+- { id: buchara, name: Buchara, lon: 64.42, lat: 39.77, region: zentralasien, stadt: 700 – 1900 }
+- { id: kaschgar, name: Kaschgar, lon: 75.99, lat: 39.47, region: zentralasien, stadt: 100 v. Chr. – 1500 }
+- { id: merw, name: Merw, lon: 62.18, lat: 37.66, region: zentralasien, stadt: 500 v. Chr. – 1221 }
+- { id: khartum, name: Khartum, lon: 32.53, lat: 15.5, region: nordafrika }
+- { id: kabul, name: Kabul, lon: 69.18, lat: 34.53, region: zentralasien }
+- { id: pataliputra, name: Pataliputra (Patna), lon: 85.14, lat: 25.61, region: suedasien, stadt: 450 v. Chr. – 600 }
+- { id: bodhgaya, name: Bodh Gaya, lon: 84.99, lat: 24.7, region: suedasien }
+- { id: dhauli, name: Dhauli (Kalinga), lon: 85.84, lat: 20.19, region: suedasien }
+- { id: taxila, name: Taxila, lon: 72.8, lat: 33.75, region: suedasien, stadt: 500 v. Chr. – 500 }
+- { id: delhi, name: Delhi, lon: 77.21, lat: 28.61, region: suedasien, stadt: seit 1206 }
+- { id: panipat, name: Panipat, lon: 76.97, lat: 29.39, region: suedasien }
+- { id: agra, name: Agra, lon: 78.02, lat: 27.18, region: suedasien, stadt: 1526 – 1700 }
+- { id: kalikut, name: Kalikut (Kozhikode), lon: 75.78, lat: 11.25, region: suedasien, stadt: 1300 – 1700 }
+- { id: plassey, name: Plassey, lon: 88.25, lat: 23.8, region: suedasien }
+- { id: kalkutta, name: Kalkutta, lon: 88.36, lat: 22.57, region: suedasien, stadt: 1772 – 1947 }
+- { id: meerut, name: Meerut, lon: 77.7, lat: 28.98, region: suedasien }
+- { id: dandi, name: Dandi, lon: 72.8, lat: 20.88, region: suedasien }
+- { id: changan, name: Chang’an (Xi’an), lon: 108.94, lat: 34.34, region: ostasien, stadt: 200 v. Chr. – 907 }
+- { id: xianyang, name: Xianyang, lon: 108.7, lat: 34.33, region: ostasien }
+- { id: luoyang, name: Luoyang, lon: 112.45, lat: 34.62, region: ostasien, stadt: 770 v. Chr. – 900 }
+- { id: dunhuang, name: Dunhuang, lon: 94.66, lat: 40.14, region: ostasien, stadt: 100 v. Chr. – 1100 }
+- { id: kaifeng, name: Kaifeng, lon: 114.31, lat: 34.8, region: ostasien, stadt: 960 – 1127 }
+- { id: hangzhou, name: Hangzhou, lon: 120.16, lat: 30.25, region: ostasien, stadt: 1130 – 1300 }
+- { id: karakorum, name: Karakorum, lon: 102.83, lat: 47.2, region: ostasien, stadt: 1235 – 1300 }
+- { id: peking, name: Peking, lon: 116.4, lat: 39.9, region: ostasien, stadt: seit 1271 }
+- { id: nanjing, name: Nanjing, lon: 118.78, lat: 32.06, region: ostasien, stadt: 1368 – 1937 }
+- { id: kanton, name: Kanton (Guangzhou), lon: 113.26, lat: 23.13, region: ostasien, stadt: 700 – 1900 }
+- { id: quanzhou, name: Quanzhou, lon: 118.68, lat: 24.87, region: ostasien, stadt: 1000 – 1400 }
+- { id: wuhan, name: Wuhan, lon: 114.3, lat: 30.59, region: ostasien }
+- { id: nara, name: Nara, lon: 135.8, lat: 34.69, region: ostasien, stadt: 710 – 794 }
+- { id: kyoto, name: Kyoto (Heian), lon: 135.77, lat: 35.01, region: ostasien, stadt: 794 – 1868 }
+- { id: kamakura, name: Kamakura, lon: 139.55, lat: 35.32, region: ostasien, stadt: 1185 – 1333 }
+- { id: edo, name: Edo (Tokio), lon: 139.69, lat: 35.69, region: ostasien, stadt: seit 1603 }
+- { id: hiroshima, name: Hiroshima, lon: 132.46, lat: 34.39, region: ostasien }
+- { id: seoul, name: Seoul, lon: 126.98, lat: 37.57, region: ostasien, stadt: seit 1394 }
+- { id: port-arthur, name: Port Arthur (Lüshun), lon: 121.25, lat: 38.81, region: ostasien }
+- { id: hongkong, name: Hongkong, lon: 114.17, lat: 22.3, region: ostasien, stadt: seit 1900 }
+- { id: borobudur, name: Borobudur, lon: 110.2, lat: -7.61, region: suedostasien }
+- { id: angkor, name: Angkor, lon: 103.87, lat: 13.41, region: suedostasien, stadt: 900 – 1431 }
+- { id: malakka, name: Malakka, lon: 102.25, lat: 2.19, region: suedostasien, stadt: 1400 – 1641 }
+- { id: batavia, name: Batavia (Jakarta), lon: 106.85, lat: -6.2, region: suedostasien, stadt: seit 1619 }
+- { id: bandung, name: Bandung, lon: 107.61, lat: -6.91, region: suedostasien }
+- { id: hanoi, name: Hanoi, lon: 105.85, lat: 21.03, region: suedostasien, stadt: seit 1010 }
+- { id: saigon, name: Saigon, lon: 106.66, lat: 10.76, region: suedostasien }
+- { id: phnom-penh, name: Phnom Penh, lon: 104.92, lat: 11.56, region: suedostasien }
+- { id: manila, name: Manila, lon: 120.98, lat: 14.6, region: suedostasien, stadt: seit 1571 }
+- { id: cahokia, name: Cahokia, lon: -90.06, lat: 38.66, region: nordamerika, stadt: 1050 – 1350 }
+- { id: vinland, name: "L’Anse aux Meadows", lon: -55.53, lat: 51.6, region: nordamerika }
+- { id: jamestown, name: Jamestown, lon: -76.78, lat: 37.21, region: nordamerika }
+- { id: philadelphia, name: Philadelphia, lon: -75.16, lat: 39.95, region: nordamerika }
+- { id: boston, name: Boston, lon: -71.06, lat: 42.36, region: nordamerika }
+- { id: washington, name: Washington, lon: -77.04, lat: 38.9, region: nordamerika, stadt: seit 1800 }
+- { id: new-york, name: New York, lon: -74.01, lat: 40.71, region: nordamerika, stadt: seit 1800 }
+- { id: san-francisco, name: San Francisco, lon: -122.42, lat: 37.77, region: nordamerika }
+- { id: cape-canaveral, name: Cape Canaveral, lon: -80.6, lat: 28.4, region: nordamerika }
+- { id: teotihuacan, name: Teotihuacán, lon: -98.84, lat: 19.69, region: mittelamerika, stadt: 100 – 550 }
+- { id: tikal, name: Tikal, lon: -89.62, lat: 17.22, region: mittelamerika, stadt: 200 – 870 }
+- { id: palenque, name: Palenque, lon: -92.05, lat: 17.48, region: mittelamerika, stadt: 400 – 800 }
+- { id: chichen-itza, name: Chichén Itzá, lon: -88.57, lat: 20.68, region: mittelamerika, stadt: 850 – 1100 }
+- { id: tenochtitlan, name: Tenochtitlan (Mexiko-Stadt), lon: -99.13, lat: 19.43, region: mittelamerika, stadt: seit 1325 }
+- { id: veracruz, name: Veracruz, lon: -96.13, lat: 19.2, region: mittelamerika }
+- { id: guanahani, name: Guanahani (Bahamas), lon: -74.5, lat: 24.05, region: mittelamerika }
+- { id: cap-francais, name: Cap-Français (Haiti), lon: -72.2, lat: 19.76, region: mittelamerika }
+- { id: havanna, name: Havanna, lon: -82.37, lat: 23.11, region: mittelamerika, stadt: seit 1550 }
+- { id: tiwanaku, name: Tiwanaku, lon: -68.67, lat: -16.55, region: suedamerika, stadt: 500 – 1000 }
+- { id: cusco, name: Cusco, lon: -71.98, lat: -13.52, region: suedamerika, stadt: 1438 – 1800 }
+- { id: quito, name: Quito, lon: -78.5, lat: -0.2, region: suedamerika }
+- { id: cajamarca, name: Cajamarca, lon: -78.5, lat: -7.16, region: suedamerika }
+- { id: lima, name: Lima, lon: -77.04, lat: -12.05, region: suedamerika, stadt: seit 1535 }
+- { id: potosi, name: Potosí, lon: -65.75, lat: -19.58, region: suedamerika, stadt: 1545 – 1800 }
+- { id: caracas, name: Caracas, lon: -66.9, lat: 10.48, region: suedamerika }
+- { id: ayacucho, name: Ayacucho, lon: -74.22, lat: -13.16, region: suedamerika }
+- { id: rio, name: Rio de Janeiro, lon: -43.2, lat: -22.91, region: suedamerika, stadt: seit 1763 }
+- { id: salvador, name: Salvador da Bahia, lon: -38.5, lat: -12.97, region: suedamerika, stadt: 1549 – 1850 }
+- { id: tonga, name: Tonga, lon: -175.2, lat: -21.2, region: ozeanien }
+- { id: aotearoa, name: Aotearoa (Neuseeland), lon: 175.3, lat: -38.2, region: ozeanien }
+- { id: rapa-nui, name: Rapa Nui (Osterinsel), lon: -109.35, lat: -27.12, region: ozeanien }
+- { id: hawaii, name: Hawaiʻi, lon: -157.86, lat: 21.31, region: ozeanien }
+- { id: pearl-harbor, name: Pearl Harbor, lon: -157.95, lat: 21.35, region: ozeanien }
+- { id: botany-bay, name: Botany Bay (Sydney), lon: 151.2, lat: -33.95, region: ozeanien }
+- { id: waitangi, name: Waitangi, lon: 174.08, lat: -35.27, region: ozeanien }

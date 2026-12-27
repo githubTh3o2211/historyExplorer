@@ -1,0 +1,6 @@
+Grenzen: https://github.com/aourednik/historical-basemaps, Stand 2bc211ee968eef5706857a171e68c199ae47c80f
+Lizenz: GNU General Public License Version 3 (GPL-3.0), Text in LIZENZ-GPL-3.0.txt.
+Geändert für den History Explorer am 27.12.2026: deutsche Namen ergänzt, Umlaufsinn angepasst, Linien vereinfacht, als TopoJSON gespeichert.
+Der Umbau steht in scripts/baue-karten.mjs.
+
+land.json: Natural Earth (gemeinfrei) über world-atlas.

@@ -1,0 +1,607 @@
+- id: wohnen
+  titel: 'Wohnen'
+  kurz: 'Vom Lehmhaus in Çatalhöyük bis zur Mietskaserne in Berlin'
+  einleitung: 'Wie Menschen wohnten, hing von Klima, Baustoffen und Vermögen ab. Paläste sind besser erhalten als Hütten, deshalb kennen wir das Wohnen der Reichen genauer.'
+  bilder:
+    - zeit: 'um 100'
+      region: europa
+      ort: 'Rom'
+      titel: 'Mietshaus und Stadtvilla'
+      text: 'Die meisten Einwohner lebten in mehrstöckigen Mietshäusern mit engen, brandgefährdeten Zimmern. Nur wenige besaßen ein Haus mit Innenhof, Wandbildern und Wasseranschluss.'
+      quellen: [os1-7-1]
+    - zeit: 'um 1100'
+      region: ostasien
+      ort: 'Kaifeng'
+      titel: 'Leben in der Großstadt der Song'
+      text: 'In der Hauptstadt wohnten Hunderttausende dicht beieinander. Garküchen, Läden und Werkstätten öffneten bis tief in die Nacht. Die Feuerwehr hatte eigene Wachtürme.'
+      quellen: [kuhn-song, afe-song]
+    - zeit: 'um 1450'
+      region: suedamerika
+      ort: 'Anden'
+      titel: 'Häuser der Inka'
+      text: 'Familien lebten in rechteckigen Häusern mit einem Raum aus Stein oder Lehmziegeln und Strohdach, oft um einen gemeinsamen Hof.'
+      quellen: [altroy-inka]
+    - zeit: 'um 1880'
+      region: europa
+      ort: 'Berlin'
+      titel: 'Mietskaserne'
+      text: 'Arbeiterfamilien teilten sich Küche und ein Zimmer, manche vermieteten Betten stundenweise an Schlafgänger. Die Toilette lag im Hof oder auf der Treppe.'
+      quellen: [lemo-mietskaserne]
+    - zeit: '1950er'
+      region: nordamerika
+      ort: 'Vorstädte der USA'
+      titel: 'Eigenheim im Grünen'
+      text: 'Billige Kredite machten Häuser für viele Familien erschwinglich. Schwarze Familien wurden durch Verträge und Banken oft ausgeschlossen.'
+      quellen: [os2-14-1, os2-15-1]
+  grenzen: 'Grundrisse und Funde zeigen Räume, aber nicht, wie Menschen sie empfanden. Holz- und Lehmbauten sind selten erhalten.'
+- id: ernaehrung
+  titel: 'Ernährung'
+  kurz: 'Was auf den Tisch kam und wer hungerte'
+  einleitung: 'Über Jahrtausende aßen die meisten Menschen vor allem Getreide, Reis, Hirse, Mais oder Kartoffeln. Fleisch war für viele selten. Missernten bedeuteten schnell Hunger.'
+  bilder:
+    - zeit: 'um 100'
+      region: europa
+      ort: 'Römisches Reich'
+      titel: 'Brot, Öl und Wein'
+      text: 'Grundlage war Getreide als Brei oder Brot. In Rom erhielten rund 200.000 Bürger kostenloses Getreide. Reiche servierten bei Gastmählern Austern und Pfau.'
+      quellen: [os1-7-1, beard-spqr]
+    - zeit: 'um 1000'
+      region: ostasien
+      ort: 'Südchina'
+      titel: 'Reis mit mehreren Ernten'
+      text: 'Schnell reifender Reis aus Champa in Vietnam erlaubte zwei Ernten im Jahr. Tee wurde zum Alltagsgetränk.'
+      quellen: [kuhn-song, os1-14-1]
+    - zeit: 'um 1500'
+      region: mittelamerika
+      ort: 'Tenochtitlan'
+      titel: 'Mais, Bohnen und Chili'
+      text: 'Aus Mais entstanden Fladen und Brei. Auf künstlichen Feldern im See wuchs Gemüse, Kakao tranken vor allem Vornehme.'
+      quellen: [berdan-azteken, os1-8-3]
+    - zeit: '1845–1850'
+      region: europa
+      ort: 'Irland'
+      titel: 'Große Hungersnot'
+      text: 'Eine Kartoffelkrankheit vernichtete die Nahrung der Armen. Etwa eine Million Menschen starb, mindestens eine Million wanderte aus, während weiter Getreide ausgeführt wurde.'
+      quellen: [os2-10-4]
+    - zeit: '1916–1917'
+      region: europa
+      ort: 'Deutschland'
+      titel: 'Kohlrübenwinter'
+      text: 'Seeblockade, Missernte und Fehlplanung ließen die Rationen unter die Hälfte des Bedarfs sinken. Hunderttausende starben im Krieg an den Folgen von Unterernährung.'
+      quellen: [lemo-steckrueben]
+  grenzen: 'Kochbücher und Festmahle zeigen die Ausnahme. Für die Mehrheit helfen Knochenanalysen, Abfallgruben und Preislisten.'
+- id: kleidung
+  titel: 'Kleidung'
+  kurz: 'Stoffe, Regeln und Signale'
+  einleitung: 'Kleidung schützte, schmückte und zeigte den Rang. Viele Gesellschaften schrieben vor, wer welche Farben und Stoffe tragen durfte.'
+  bilder:
+    - zeit: 'um 1'
+      region: europa
+      ort: 'Rom'
+      titel: 'Die Toga als Zeichen'
+      text: 'Nur Bürger durften die unbequeme Toga tragen. Im Alltag trugen fast alle eine einfache Tunika aus Wolle.'
+      quellen: [os1-7-1]
+    - zeit: 'um 750'
+      region: ostasien
+      ort: 'Chang’an'
+      titel: 'Mode aus der Fremde'
+      text: 'Am Tang-Hof waren Kleidung und Musik aus Zentralasien beliebt. Vornehme Frauen ritten zeitweise in Männerkleidung aus.'
+      quellen: [lewis-tang]
+    - zeit: 'um 1350'
+      region: europa
+      ort: 'Städte in Italien und Deutschland'
+      titel: 'Kleiderordnungen'
+      text: 'Räte verboten Handwerkerfrauen Pelz und Seide. Die Verbote zeigen, dass sich viele nicht daran hielten.'
+      quellen: [os1-16-4]
+    - zeit: 'um 1500'
+      region: suedamerika
+      ort: 'Inkareich'
+      titel: 'Stoff wertvoller als Gold'
+      text: 'Fein gewebte Tücher waren Geschenk des Herrschers und Zeichen von Rang. Muster zeigten die Herkunft.'
+      quellen: [altroy-inka]
+    - zeit: 'um 1900'
+      region: europa
+      ort: 'Manchester'
+      titel: 'Kleidung aus der Fabrik'
+      text: 'Maschinen und Konfektionsgrößen machten Kleidung billiger. Genäht wurde oft in Heimarbeit zu Hungerlöhnen.'
+      quellen: [os2-10-1, os2-10-2]
+  grenzen: 'Stoffe vergehen schnell. Bilder zeigen Festkleidung und Ideale, nicht unbedingt den Alltag.'
+- id: familie
+  titel: 'Familie'
+  kurz: 'Wer zusammenlebte und wer bestimmte'
+  einleitung: 'Familie bedeutete oft Haushalt, zu dem auch Verwandte, Gesinde oder Sklaven gehörten. Ehen wurden häufig von den Eltern vereinbart.'
+  bilder:
+    - zeit: 'um 50'
+      region: europa
+      ort: 'Rom'
+      titel: 'Die Gewalt des Vaters'
+      text: 'Der älteste Mann entschied rechtlich über Besitz und Ehen seiner Kinder. Frauen konnten jedoch eigenes Vermögen haben und sich scheiden lassen.'
+      quellen: [os1-7-1]
+    - zeit: 'um 100'
+      region: ostasien
+      ort: 'Han-China'
+      titel: 'Gehorsam und Ahnen'
+      text: 'Kinder schuldeten den Eltern Achtung über den Tod hinaus. Die Gelehrte Ban Zhao riet Frauen zur Unterordnung und forderte zugleich ihre Bildung.'
+      quellen: [os1-5-1, sep-konfuzius]
+    - zeit: 'um 1300'
+      region: europa
+      ort: 'Dorf in England'
+      titel: 'Haushalt als Arbeitsgemeinschaft'
+      text: 'Eltern, Kinder und Gesinde bewirtschafteten gemeinsam den Hof. Viele Jugendliche arbeiteten einige Jahre in fremden Haushalten.'
+      quellen: [os1-16-4]
+    - zeit: 'um 1650'
+      region: nordamerika
+      ort: 'Haudenosaunee'
+      titel: 'Langhäuser der Frauenlinie'
+      text: 'Mehrere Familien derselben mütterlichen Linie lebten zusammen. Ältere Frauen wählten die Anführer aus.'
+      quellen: [os2-6-1]
+    - zeit: 'seit 1960'
+      region: europa
+      ort: 'Westeuropa'
+      titel: 'Neue Formen'
+      text: 'Verhütungsmittel, Berufstätigkeit und Rechtsreformen veränderten Ehe und Elternschaft. In der Bundesrepublik durften Frauen erst seit 1977 ohne gesetzliche Pflicht zur Hausarbeit erwerbstätig sein.'
+      quellen: [winkler-westen, grundgesetz]
+  grenzen: 'Gesetze und Ratgeber beschreiben Ideale. Briefe, Gerichtsakten und Kirchenbücher zeigen, wie verschieden Familien wirklich lebten.'
+- id: kindheit
+  titel: 'Kindheit'
+  kurz: 'Spielen, lernen, arbeiten'
+  einleitung: 'Bis ins 19. Jahrhundert starb ein großer Teil der Kinder vor dem fünften Geburtstag. Die meisten halfen früh bei der Arbeit.'
+  bilder:
+    - zeit: 'um 100'
+      region: europa
+      ort: 'Rom'
+      titel: 'Murmeln und Puppen'
+      text: 'Grabinschriften zeigen, wie sehr Eltern um Kinder trauerten. Neugeborene konnten rechtlich aber ausgesetzt werden.'
+      quellen: [os1-7-1]
+    - zeit: 'um 1500'
+      region: mittelamerika
+      ort: 'Tenochtitlan'
+      titel: 'Schule für alle Stände'
+      text: 'Söhne und Töchter von Freien lernten in Häusern ihres Stadtviertels, der Adel in Tempelschulen.'
+      quellen: [berdan-azteken]
+    - zeit: 'um 1840'
+      region: europa
+      ort: 'Manchester'
+      titel: 'Kinder in der Fabrik'
+      text: 'Schon Fünf- bis Zehnjährige arbeiteten bis zu zwölf Stunden. Gesetze ab 1833 begrenzten die Arbeit und verlangten etwas Unterricht.'
+      quellen: [os2-10-1, os2-10-2]
+    - zeit: 'um 1942'
+      region: europa
+      ort: 'Besetztes Europa'
+      titel: 'Kindheit unter Verfolgung'
+      text: 'Etwa 1,5 Millionen jüdische Kinder wurden ermordet. Manche überlebten versteckt oder durch Kindertransporte.'
+      quellen: [ushmm-holocaust]
+    - zeit: 'seit 1989'
+      ort: 'Weltweit'
+      titel: 'Rechte der Kinder'
+      text: 'Fast alle Staaten haben die UN-Kinderrechtskonvention angenommen. Kinderarbeit gibt es weiterhin millionenfach.'
+      quellen: [un-geschichte, os2-15-4]
+  grenzen: 'Kinder hinterließen selbst kaum Texte. Wir sehen Kindheit meist durch die Augen Erwachsener.'
+- id: bildung
+  titel: 'Bildung'
+  kurz: 'Wer lernen durfte'
+  einleitung: 'Lesen und Schreiben waren lange ein Vorrecht weniger. Tempel, Klöster, Höfe und Kaufleute hatten jeweils eigene Gründe, Schulen zu gründen.'
+  bilder:
+    - zeit: 'um 400 v. Chr.'
+      region: europa
+      ort: 'Athen'
+      titel: 'Philosophenschulen'
+      text: 'Söhne wohlhabender Bürger lernten Lesen, Musik und Sport. Platon gründete um 387 v. Chr. die Akademie.'
+      quellen: [os1-6-2]
+    - zeit: 'um 1000'
+      region: ostasien
+      ort: 'China'
+      titel: 'Prüfungen für den Staatsdienst'
+      text: 'Jahrelanges Lernen klassischer Texte konnte in ein Amt führen. Theoretisch stand der Weg vielen Männern offen, praktisch brauchte man Geld.'
+      quellen: [kuhn-song, afe-song]
+    - zeit: 'um 1500'
+      region: subsahara
+      ort: 'Timbuktu'
+      titel: 'Lernen bei Gelehrten'
+      text: 'Schüler folgten angesehenen Lehrern und erhielten von ihnen Lehrerlaubnisse. Recht, Grammatik und Astronomie gehörten zum Stoff.'
+      quellen: [os2-3-2, gomez-westafrika]
+    - zeit: 'um 1200'
+      region: europa
+      ort: 'Bologna und Paris'
+      titel: 'Entstehung der Universitäten'
+      text: 'Gemeinschaften von Lehrenden und Studierenden erhielten eigene Rechte. Frauen waren in der Regel ausgeschlossen.'
+      quellen: [os1-14-4]
+    - zeit: '19. Jh.'
+      region: europa
+      ort: 'Preußen'
+      titel: 'Schulpflicht'
+      text: 'Preußen schrieb den Schulbesuch schon 1763 vor, durchgesetzt wurde er erst im 19. Jahrhundert. Um 1900 konnten fast alle Kinder lesen. Frauen durften in Preußen ab 1908 regulär studieren.'
+      quellen: [osterhammel-verwandlung]
+  grenzen: 'Lesefähigkeit wird oft daran gemessen, wer seinen Namen schreiben konnte. Mündliches Wissen bleibt so unsichtbar.'
+- id: arbeit
+  titel: 'Berufe und Arbeit'
+  kurz: 'Vom Feld in die Fabrik und ins Büro'
+  einleitung: 'Um 1800 lebten weltweit etwa neun von zehn Menschen auf dem Land. Erwerbsarbeit gegen festen Lohn wurde erst mit der Industrialisierung zum Normalfall.'
+  bilder:
+    - zeit: 'um 1300'
+      region: europa
+      ort: 'Köln und Paris'
+      titel: 'Zünfte'
+      text: 'Handwerker eines Berufs regelten Ausbildung, Preise und Qualität. Es gab auch einzelne Zünfte von Frauen, etwa für Seide und Garn.'
+      quellen: [os1-14-4]
+    - zeit: 'um 1700'
+      region: suedasien
+      ort: 'Bengalen'
+      titel: 'Weber für den Weltmarkt'
+      text: 'Millionen Menschen spannen und webten Baumwolle zu Hause. Feine Stoffe aus Dhaka trugen Reiche in Europa und Asien.'
+      quellen: [os2-2-1, richards-mogul]
+    - zeit: 'um 1830'
+      region: europa
+      ort: 'Lancashire'
+      titel: 'Der Takt der Maschine'
+      text: 'Sirenen und Geldstrafen erzwangen Pünktlichkeit. Frauen verdienten für gleiche Arbeit deutlich weniger.'
+      quellen: [os2-10-1]
+    - zeit: '1913'
+      region: nordamerika
+      ort: 'Detroit'
+      titel: 'Fließband'
+      text: 'Henry Ford verkürzte die Montage eines Autos von über zwölf auf etwa eineinhalb Stunden. Ab 1914 zahlte er fünf Dollar am Tag, um Arbeiter zu halten.'
+      quellen: [os2-9-1]
+    - zeit: '2020er'
+      region: suedasien
+      ort: 'Bangladesch'
+      titel: 'Kleidung für die Welt'
+      text: 'Rund vier Millionen Menschen, meist Frauen, nähen für den Export. Beim Einsturz der Fabrik Rana Plaza 2013 starben über 1100.'
+      quellen: [os2-15-1, os2-15-4]
+  grenzen: 'Arbeit von Frauen, Kindern und Unfreien taucht in Zunftbüchern und Statistiken oft nicht auf.'
+- id: handel
+  titel: 'Handel'
+  kurz: 'Märkte, Münzen und Kredit'
+  einleitung: 'Menschen tauschten schon früh über weite Entfernungen. Händler brachten nicht nur Waren, sondern auch Schriften, Religionen und Krankheiten mit.'
+  bilder:
+    - zeit: 'um 600 v. Chr.'
+      region: vorderasien
+      ort: 'Lydien'
+      titel: 'Die ersten Münzen'
+      text: 'In Kleinasien wurden Metallstücke mit einem Stempel versehen. Das machte Bezahlen einfacher und den Staat sichtbar.'
+      quellen: [os1-4-3]
+    - zeit: 'um 1024'
+      region: ostasien
+      ort: 'Sichuan'
+      titel: 'Papiergeld'
+      text: 'Zuerst gaben Kaufleute Scheine aus, dann übernahm der Staat das Drucken. Zu viele Scheine führten später zu Geldentwertung.'
+      quellen: [kuhn-song, afe-song]
+    - zeit: 'um 1370'
+      region: europa
+      ort: 'Lübeck'
+      titel: 'Die Hanse'
+      text: 'Ein Bund von Städten kontrollierte den Handel mit Getreide, Fisch, Pelzen und Tuch an Nord- und Ostsee.'
+      quellen: [os1-16-1]
+    - zeit: '1602'
+      region: europa
+      ort: 'Amsterdam'
+      titel: 'Aktien und Kolonialhandel'
+      text: 'Die Niederländische Ostindien-Kompanie verkaufte Anteile an viele Anleger. Ihr Gewürzmonopol setzte sie auf den Banda-Inseln mit Massenmord durch.'
+      quellen: [os2-5-3, os2-6-2]
+    - zeit: 'seit 1956'
+      region: nordamerika
+      ort: 'Newark und Houston'
+      titel: 'Der Container'
+      text: 'Einheitliche Kisten senkten die Kosten des Verladens so stark, dass Produktion um die ganze Welt wandern konnte.'
+      quellen: [os2-15-1]
+  grenzen: 'Handelsbücher wurden vor allem von erfolgreichen Kaufleuten bewahrt. Kleine Märkte hinterließen kaum Akten.'
+- id: landwirtschaft
+  titel: 'Landwirtschaft'
+  kurz: 'Die Arbeit der meisten Menschen'
+  einleitung: 'Bauern ernährten Städte, Heere und Höfe. Neue Pflanzen und Geräte veränderten ganze Landschaften.'
+  bilder:
+    - zeit: 'um 1000 v. Chr.'
+      region: subsahara
+      ort: 'Westafrika'
+      titel: 'Yams, Ölpalme und Hirse'
+      text: 'Bäuerliche Gruppen entwickelten eigene Anbauformen und nahmen sie bei ihrer Ausbreitung nach Süden mit.'
+      quellen: [os1-9-2]
+    - zeit: 'um 1100'
+      region: europa
+      ort: 'Nordfrankreich'
+      titel: 'Schwerer Pflug und Dreifelderwirtschaft'
+      text: 'Räderpflug, Pferdekummet und Fruchtwechsel steigerten die Ernten. Viele Bauern schuldeten einem Herrn Abgaben und Arbeit.'
+      quellen: [os1-14-4]
+    - zeit: 'um 1450'
+      region: suedamerika
+      ort: 'Anden'
+      titel: 'Terrassen am Steilhang'
+      text: 'Mauern, Kanäle und verschiedene Höhenlagen sicherten Mais und Hunderte Kartoffelsorten.'
+      quellen: [altroy-inka, os1-8-3]
+    - zeit: '1500–1800'
+      ort: 'Weltweit'
+      titel: 'Pflanzen aus Amerika'
+      text: 'Kartoffel, Mais, Maniok und Tomate veränderten Ernährung und Bevölkerung in Europa, Afrika und Asien.'
+      quellen: [crosby-austausch, os2-5-2]
+    - zeit: 'seit 1960'
+      region: suedasien
+      ort: 'Indien und Mexiko'
+      titel: 'Grüne Revolution'
+      text: 'Neue Sorten, Dünger und Bewässerung vervielfachten Ernten und verhinderten Hungersnöte. Böden, Grundwasser und Kleinbauern zahlten einen Preis.'
+      quellen: [os2-15-1, os2-15-2]
+  grenzen: 'Bauern schrieben selten über sich. Quellen stammen meist von denen, die Abgaben eintrieben.'
+- id: medizin
+  titel: 'Medizin'
+  kurz: 'Heilen vor und nach der Entdeckung der Keime'
+  einleitung: 'Heilkunst verband Erfahrung, Religion und Lehre. Erst im 19. Jahrhundert setzte sich durch, dass Mikroorganismen viele Krankheiten verursachen.'
+  bilder:
+    - zeit: 'um 400 v. Chr.'
+      region: europa
+      ort: 'Kos'
+      titel: 'Hippokratische Schriften'
+      text: 'Ärzte suchten natürliche Ursachen statt göttlicher Strafen. Die Lehre von vier Körpersäften blieb über 2000 Jahre einflussreich.'
+      quellen: [os1-6-2]
+    - zeit: 'um 1025'
+      region: vorderasien
+      ort: 'Hamadan und Isfahan'
+      titel: 'Kanon der Medizin'
+      text: 'Ibn Sina ordnete das Wissen seiner Zeit. In Bagdad und Kairo gab es Krankenhäuser mit eigenen Abteilungen.'
+      quellen: [sep-ibnsina, os1-11-3]
+    - zeit: '1796'
+      region: europa
+      ort: 'Berkeley in England'
+      titel: 'Impfung gegen Pocken'
+      text: 'Edward Jenner impfte mit Kuhpocken. In Asien und Afrika kannte man schon länger ein riskanteres Verfahren mit echten Pocken.'
+      quellen: [os2-9-1]
+    - zeit: '1847'
+      region: europa
+      ort: 'Wien'
+      titel: 'Hände waschen'
+      text: 'Ignaz Semmelweis senkte die Sterblichkeit von Müttern durch Desinfektion. Viele Kollegen lehnten seine Erklärung ab.'
+      quellen: [osterhammel-verwandlung]
+    - zeit: '1928'
+      region: europa
+      ort: 'London'
+      titel: 'Penicillin'
+      text: 'Alexander Fleming beobachtete, dass Schimmel Bakterien tötet. Howard Florey und Ernst Chain machten daraus im Krieg ein Medikament.'
+      quellen: [nobel-penicillin]
+  grenzen: 'Erfolge sind besser überliefert als Irrtümer. Wissen von Hebammen und Heilkundigen wurde selten aufgeschrieben.'
+- id: religion-alltag
+  titel: 'Religion im Alltag'
+  kurz: 'Feste, Gebete und Regeln'
+  einleitung: 'Religion bestimmte Kalender, Speisen und Lebenswege. Oft lebten verschiedene Glaubensformen Tür an Tür.'
+  bilder:
+    - zeit: 'um 50'
+      region: europa
+      ort: 'Rom'
+      titel: 'Götter am Herd'
+      text: 'Familien opferten kleinen Hausgöttern Wein und Speisen. Religion hieß vor allem, Rituale richtig auszuführen.'
+      quellen: [os1-7-4]
+    - zeit: 'um 1000'
+      region: europa
+      ort: 'Córdoba'
+      titel: 'Drei Religionen in einer Stadt'
+      text: 'Muslime, Christen und Juden arbeiteten zusammen, aber nicht gleichberechtigt. Zeiten der Offenheit wechselten mit Verfolgung.'
+      quellen: [os1-11-3]
+    - zeit: 'um 1300'
+      region: europa
+      ort: 'Dorf in Mitteleuropa'
+      titel: 'Kirche als Mittelpunkt'
+      text: 'Glocken gliederten den Tag, etwa jeder dritte Tag im Jahr war Sonn- oder Feiertag oder Fastentag mit besonderen Regeln.'
+      quellen: [os1-14-4]
+    - zeit: 'um 1600'
+      region: suedasien
+      ort: 'Agra'
+      titel: 'Gespräche der Religionen'
+      text: 'Akbar ließ Gelehrte verschiedener Bekenntnisse diskutieren. In Dörfern mischten sich Feste von Hindus und Muslimen.'
+      quellen: [richards-mogul, os2-4-1]
+    - zeit: 'um 1800'
+      region: mittelamerika
+      ort: 'Saint-Domingue'
+      titel: 'Vodou'
+      text: 'Versklavte verbanden westafrikanische Religionen mit katholischen Formen. Ihre Zeremonien stärkten auch den Widerstand.'
+      quellen: [dubois-haiti]
+  grenzen: 'Vorschriften sagen, was sein sollte. Klagen über Verstöße zeigen, wie Menschen tatsächlich lebten.'
+- id: recht
+  titel: 'Recht und Strafe'
+  kurz: 'Regeln, Gerichte und Gerechtigkeit'
+  einleitung: 'Geschriebene Gesetze konnten vor Willkür schützen und zugleich Ungleichheit festschreiben.'
+  bilder:
+    - zeit: 'um 450 v. Chr.'
+      region: europa
+      ort: 'Rom'
+      titel: 'Zwölf Tafeln'
+      text: 'Nach Streit zwischen Adel und Volk wurden Regeln öffentlich aufgestellt. So konnten Beamte sie nicht mehr beliebig auslegen.'
+      quellen: [os1-6-4]
+    - zeit: 'um 530'
+      region: europa
+      ort: 'Konstantinopel'
+      titel: 'Gesetzbuch Justinians'
+      text: 'Gelehrte sammelten das römische Recht. Ab dem 11. Jahrhundert wurde es an Universitäten Europas wiederentdeckt.'
+      quellen: [os1-10-2]
+    - zeit: 'um 750'
+      region: vorderasien
+      ort: 'Bagdad'
+      titel: 'Islamische Rechtsschulen'
+      text: 'Gelehrte leiteten Regeln aus Koran, Überlieferung und Vernunft ab. Richter entschieden über Erbe, Ehe und Handel.'
+      quellen: [os1-11-3]
+    - zeit: 'um 1630'
+      region: europa
+      ort: 'Würzburg und Bamberg'
+      titel: 'Hexenprozesse'
+      text: 'In Europa wurden etwa 40.000 bis 60.000 Menschen hingerichtet, überwiegend Frauen. Geständnisse kamen durch Folter zustande.'
+      quellen: [os2-5-1]
+    - zeit: 'seit 2002'
+      region: europa
+      ort: 'Den Haag'
+      titel: 'Internationaler Strafgerichtshof'
+      text: 'Er kann Völkermord und Kriegsverbrechen verfolgen. Mehrere große Staaten, darunter die USA, Russland und China, sind nicht beigetreten.'
+      quellen: [un-geschichte, os2-15-4]
+  grenzen: 'Gerichtsakten zeigen Konflikte, nicht den Normalfall. Arme und Unfreie kamen seltener zu ihrem Recht.'
+- id: schichten
+  titel: 'Soziale Schichten'
+  kurz: 'Oben, unten und dazwischen'
+  einleitung: 'Fast alle größeren Gesellschaften kannten Rangordnungen nach Geburt, Besitz, Amt oder Herkunft. Aufstieg war möglich, aber selten.'
+  bilder:
+    - zeit: 'um 100'
+      region: suedasien
+      ort: 'Nordindien'
+      titel: 'Varna und Jati'
+      text: 'Lehrtexte teilten die Gesellschaft in vier Stände. Im Alltag waren Tausende Berufs- und Heiratsgruppen wichtiger. Menschen außerhalb der Ordnung wurden stark ausgegrenzt.'
+      quellen: [thapar-indien, os1-5-4]
+    - zeit: 'um 1200'
+      region: europa
+      ort: 'Mitteleuropa'
+      titel: 'Drei Stände'
+      text: 'Die Lehre von Betenden, Kämpfenden und Arbeitenden rechtfertigte Vorrechte. Städte passten kaum in dieses Bild.'
+      quellen: [os1-14-4]
+    - zeit: 'um 1700'
+      region: suedamerika
+      ort: 'Peru und Mexiko'
+      titel: 'Einteilung nach Herkunft'
+      text: 'Behörden ordneten Menschen nach angeblicher Abstammung. Wer Geld hatte, konnte seine Einstufung manchmal ändern.'
+      quellen: [os2-6-1, os2-8-1]
+    - zeit: 'um 1900'
+      region: europa
+      ort: 'London'
+      titel: 'Reichtum und Armut'
+      text: 'Erhebungen zeigten, dass fast ein Drittel der Bevölkerung in Armut lebte. Arbeiterparteien und Gewerkschaften gewannen Einfluss.'
+      quellen: [os2-10-2, os2-10-5]
+    - zeit: '1950–1991'
+      region: subsahara
+      ort: 'Südafrika'
+      titel: 'Einstufung durch den Staat'
+      text: 'Eine Behörde legte die „Rasse“ jedes Menschen fest. Davon hingen Wohnort, Schule und Beruf ab.'
+      quellen: [us-apartheid, sah-sharpeville]
+  grenzen: 'Begriffe wie Stand, Kaste und Klasse stammen aus bestimmten Zeiten und passen nicht überall.'
+- id: frauen
+  titel: 'Frauen und Geschlechterrollen'
+  kurz: 'Macht, Arbeit und der Kampf um gleiche Rechte'
+  einleitung: 'Geschlechterrollen waren nie überall gleich. Gesetze schränkten Frauen oft ein, trotzdem arbeiteten, herrschten, handelten und schrieben sie.'
+  bilder:
+    - zeit: 'um 400 v. Chr.'
+      region: europa
+      ort: 'Athen und Sparta'
+      titel: 'Zwei Städte, zwei Rollen'
+      text: 'In Athen sollten Bürgerfrauen vor allem im Haus wirken und hatten keine politischen Rechte. In Sparta trieben sie Sport und besaßen Land.'
+      quellen: [os1-6-2]
+    - zeit: 'um 1010'
+      region: ostasien
+      ort: 'Heian'
+      titel: 'Schriftstellerinnen am Hof'
+      text: 'Hofdamen wie Murasaki Shikibu und Sei Shōnagon schrieben Hauptwerke der japanischen Literatur.'
+      quellen: [os1-12-3]
+    - zeit: '1792'
+      region: europa
+      ort: 'London'
+      titel: 'Forderung nach Bildung'
+      text: 'Mary Wollstonecraft begründete, dass Frauen aus denselben Gründen Rechte haben wie Männer.'
+      quellen: [sep-wollstonecraft]
+    - zeit: '1893–1971'
+      ort: 'Weltweit'
+      titel: 'Wahlrecht'
+      text: 'Neuseeland führte 1893 das Frauenwahlrecht ein, Deutschland 1918, Frankreich 1944, die Schweiz auf Bundesebene 1971.'
+      quellen: [lemo-frauenwahlrecht, os2-12-1]
+    - zeit: 'seit 1977'
+      region: subsahara
+      ort: 'Kenia'
+      titel: 'Bäume und Mitsprache'
+      text: 'Frauen der Grünen-Gürtel-Bewegung verdienten mit Baumschulen eigenes Geld und stritten für Demokratie.'
+      quellen: [nobel-maathai]
+  grenzen: 'Lange schrieben fast nur Männer Geschichte. Auch Menschen, die nicht in das Schema von Frau und Mann passten, sind in den Quellen oft nur durch Verfolgung sichtbar.'
+- id: sklaverei
+  titel: 'Sklaverei und unfreie Arbeit'
+  kurz: 'Menschen als Eigentum'
+  einleitung: 'Sklaverei gab es in vielen Gesellschaften und in verschiedenen Formen. Versklavte leisteten überall Widerstand.'
+  bilder:
+    - zeit: 'um 100'
+      region: europa
+      ort: 'Römisches Reich'
+      titel: 'Sklaven in Haus und Bergwerk'
+      text: 'In Italien waren vermutlich 10 bis 20 Prozent der Menschen versklavt. Einige wurden freigelassen und ihre Kinder Bürger, in Bergwerken starben viele früh.'
+      quellen: [os1-7-2]
+    - zeit: 'um 870'
+      region: vorderasien
+      ort: 'Südirak'
+      titel: 'Aufstand der Zandsch'
+      text: 'Versklavte aus Ostafrika, die Salzböden abtragen mussten, erhoben sich 869 und hielten sich 14 Jahre.'
+      quellen: [os1-11-3, os1-15-1]
+    - zeit: 'um 1750'
+      region: mittelamerika
+      ort: 'Jamaika'
+      titel: 'Zuckerplantage'
+      text: 'Arbeit bis zu 18 Stunden während der Ernte und harte Strafen führten dazu, dass mehr Menschen starben als geboren wurden. Geflohene gründeten eigene Gemeinschaften in den Bergen.'
+      quellen: [os2-5-4, patterson-sklaverei]
+    - zeit: '1885–1908'
+      region: subsahara
+      ort: 'Kongo-Freistaat'
+      titel: 'Kautschuk unter Zwang'
+      text: 'Im Privatstaat König Leopolds II. wurden Geiseln genommen und Menschen verstümmelt, um Lieferungen zu erzwingen.'
+      quellen: [hochschild-kongo, vanreybrouck-kongo]
+    - zeit: '2021'
+      ort: 'Weltweit'
+      titel: 'Moderne Sklaverei'
+      text: 'Die Internationale Arbeitsorganisation schätzte für 2021 etwa 50 Millionen Menschen in Zwangsarbeit oder Zwangsehe.'
+      quellen: [os2-15-4]
+  grenzen: 'Berichte von Versklavten sind selten. Umso wichtiger sind Zeugnisse wie die von Olaudah Equiano oder Harriet Jacobs.'
+- id: kunst
+  titel: 'Kunst und Architektur'
+  kurz: 'Bauen und Bilden'
+  einleitung: 'Bauwerke dienten Göttern, Herrschern und Gemeinschaften. Kunstwerke erzählen von Vorstellungen, für die es oft keine Texte gibt.'
+  bilder:
+    - zeit: '447–432 v. Chr.'
+      region: europa
+      ort: 'Athen'
+      titel: 'Parthenon'
+      text: 'Der Tempel war ursprünglich bunt bemalt. Bezahlt wurde er auch mit Geldern der Verbündeten.'
+      quellen: [os1-6-2]
+    - zeit: 'um 1150'
+      region: suedostasien
+      ort: 'Angkor'
+      titel: 'Angkor Wat'
+      text: 'Die Tempelstadt des Khmer-Reichs war dem Gott Vishnu geweiht und wurde später buddhistisch genutzt.'
+      quellen: [os1-12-1]
+    - zeit: 'um 1350'
+      region: subsahara
+      ort: 'Groß-Simbabwe'
+      titel: 'Mauern ohne Mörtel'
+      text: 'Bis zu elf Meter hohe Mauern umgaben das Zentrum eines Handelsreichs. Kolonialherren bestritten aus Rassismus lange, dass Afrikaner sie gebaut hatten.'
+      quellen: [os1-15-2]
+    - zeit: 'um 1510'
+      region: europa
+      ort: 'Florenz und Rom'
+      titel: 'Kunst der Renaissance'
+      text: 'Leonardo, Michelangelo und Raffael arbeiteten für Päpste und reiche Familien.'
+      quellen: [roeck-renaissance]
+    - zeit: '1919–1933'
+      region: europa
+      ort: 'Weimar und Dessau'
+      titel: 'Bauhaus'
+      text: 'Die Schule verband Kunst, Handwerk und Industrie. Die Nationalsozialisten erzwangen ihr Ende.'
+      quellen: [lemo-weimar]
+  grenzen: 'Aus Stein Gebautes überdauert. Zelte, Holzfiguren und Lieder sind meist verloren.'
+- id: musik
+  titel: 'Musik und Unterhaltung'
+  kurz: 'Klänge, Feste und Spiele'
+  einleitung: 'Musik begleitete Arbeit, Tanz und Gottesdienst. Vor der Tonaufnahme verklang fast alles, was nicht aufgeschrieben wurde.'
+  bilder:
+    - zeit: 'um 80'
+      region: europa
+      ort: 'Rom'
+      titel: 'Spiele im Kolosseum'
+      text: 'Rund 50.000 Menschen sahen Kämpfe von Gladiatoren, von denen viele Sklaven oder Gefangene waren.'
+      quellen: [os1-7-1, beard-spqr]
+    - zeit: 'um 1000'
+      region: europa
+      ort: 'Klöster in Italien'
+      titel: 'Noten auf Linien'
+      text: 'Guido von Arezzo entwickelte ein System, mit dem Sänger unbekannte Melodien lernen konnten.'
+      quellen: [os1-14-4]
+    - zeit: 'um 1300'
+      region: subsahara
+      ort: 'Mali'
+      titel: 'Griots'
+      text: 'Erbliche Sänger bewahrten zur Kora Geschichte und Stammbäume der Herrscher.'
+      quellen: [os1-15-3]
+    - zeit: '1920er'
+      region: nordamerika
+      ort: 'New Orleans, Chicago und New York'
+      titel: 'Jazz'
+      text: 'Schwarze Musiker schufen aus Blues, Ragtime und Marschmusik einen Stil, der um die Welt ging.'
+      quellen: [os2-12-5]
+    - zeit: 'seit 1950'
+      ort: 'Weltweit'
+      titel: 'Popkultur'
+      text: 'Radio, Fernsehen und Schallplatte machten Musik zum gemeinsamen Erlebnis von Millionen.'
+      quellen: [os2-14-5, os2-15-1]
+  grenzen: 'Notierte Musik stammt meist aus Kirche und Hof. Volksmusik wurde oft erst im 19. Jahrhundert gesammelt.'

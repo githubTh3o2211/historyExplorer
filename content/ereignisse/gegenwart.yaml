@@ -1,0 +1,469 @@
+- id: golfkrieg-1991
+  titel: Golfkrieg um Kuwait
+  zeit: 2.8.1990 – 28.2.1991
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [vorderasien]
+  orte: [bagdad]
+  gewicht: 2
+  kurz: Der Irak unter Saddam Hussein besetzt Kuwait. Eine Koalition unter Führung der USA und mit Mandat der Vereinten Nationen vertreibt ihn.
+  ursachen:
+    - Schulden des Irak nach dem Krieg gegen Iran
+    - Streit um Öl und Grenzen
+  folgen:
+    - Harte Sanktionen gegen den Irak
+    - Niederschlagung von Aufständen der Schiiten und Kurden
+  quellen: [us-golfkrieg, os2-14-5]
+- id: jugoslawienkriege
+  titel: Zerfall Jugoslawiens und Völkermord von Srebrenica
+  zeit: 1991–1999
+  typ: krieg
+  themen: [krieg, politik, religion]
+  regionen: [europa]
+  orte: [sarajewo, srebrenica]
+  gewicht: 1
+  kurz: Der Vielvölkerstaat Jugoslawien zerbricht in Kriegen. In Srebrenica ermorden bosnisch-serbische Truppen im Juli 1995 rund 8000 muslimische Männer und Jungen.
+  vorgeschichte: Nach dem Tod Titos 1980 und einer Wirtschaftskrise gewinnen Nationalisten an Einfluss.
+  ursachen:
+    - Nationalistische Politik, besonders unter Slobodan Milošević
+    - Unabhängigkeitserklärungen von Slowenien und Kroatien
+    - Zögern der internationalen Gemeinschaft
+  verlauf: Sarajevo wird fast vier Jahre belagert. „Ethnische Säuberungen“, Lager und Vergewaltigungen treffen vor allem bosnische Muslime. 1995 beendet das Abkommen von Dayton den Bosnienkrieg. 1999 greift die NATO im Kosovo-Krieg ohne UN-Mandat ein.
+  folgen:
+    - Mehr als 100.000 Tote allein in Bosnien und Herzegowina
+    - Millionen Vertriebene
+    - Ein UN-Gericht verurteilt viele Täter
+  langfristig: Sieben Staaten sind entstanden. Kosovos Unabhängigkeit von 2008 wird nicht überall anerkannt.
+  einordnung:
+    - { art: gesichert, text: 'Zwei internationale Gerichte haben das Massaker von Srebrenica als Völkermord eingestuft.' }
+  quellen: [un-jugoslawien, us-jugoslawien]
+- id: world-wide-web
+  titel: Das World Wide Web wird frei
+  zeit: 30.4.1993
+  datierung: Tim Berners-Lee schlug das System im März 1989 vor. Am 30. April 1993 gab das CERN die Technik für alle frei.
+  typ: erfindung
+  themen: [wissenschaft, gesellschaft, wirtschaft]
+  regionen: [europa]
+  orte: [genf]
+  gewicht: 1
+  kurz: Am Forschungszentrum CERN entsteht ein System verknüpfter Seiten. Weil es kostenlos nutzbar ist, verbreitet es sich weltweit.
+  vorgeschichte: Seit 1969 verbinden Forschungseinrichtungen ihre Rechner im ARPANET. Daraus wächst das Internet.
+  ursachen:
+    - Bedarf nach einfachem Austausch zwischen Forschenden
+    - Entscheidung, keine Gebühren zu verlangen
+  verlauf: 1991 ist die erste Website öffentlich erreichbar. Mit dem Browser Mosaic steigt die Nutzung ab 1993 sprunghaft.
+  folgen:
+    - Neue Unternehmen und Formen des Handels
+    - Schneller Zugang zu Wissen
+  langfristig: Smartphones und soziale Netzwerke verändern Öffentlichkeit, Politik und Alltag, auch durch Überwachung und Falschinformationen.
+  quellen: [w3c-vorschlag, chm-1969, os2-15-3]
+- id: oslo-abkommen
+  titel: Oslo-Abkommen
+  zeit: 13.9.1993
+  typ: vertrag
+  themen: [politik]
+  regionen: [vorderasien]
+  orte: [washington, jerusalem, gaza]
+  gewicht: 2
+  kurz: Israel und die Palästinensische Befreiungsorganisation erkennen einander an und vereinbaren eine begrenzte palästinensische Selbstverwaltung.
+  ursachen:
+    - Erste Intifada ab 1987
+    - Geheime Verhandlungen in Norwegen
+  folgen:
+    - Ermordung des israelischen Ministerpräsidenten Rabin durch einen jüdischen Extremisten 1995
+    - Fortgesetzter Siedlungsbau und Terroranschläge zerstören Vertrauen
+  langfristig: Zentrale Fragen wie Grenzen, Jerusalem und Flüchtlinge bleiben offen.
+  quellen: [us-oslo, cfr-nahost]
+- id: voelkermord-ruanda
+  titel: Völkermord in Ruanda
+  zeit: 7.4.1994 – 7.1994
+  typ: verbrechen
+  themen: [krieg, politik, gesellschaft]
+  regionen: [subsahara]
+  orte: [kigali]
+  gewicht: 1
+  kurz: In etwa hundert Tagen ermorden Hutu-Extremisten mindestens 500.000, nach Angaben der Vereinten Nationen bis zu eine Million Menschen, die meisten von ihnen Tutsi.
+  vorgeschichte: Die belgische Kolonialmacht hatte Hutu und Tutsi in Ausweisen festgeschrieben und gegeneinander ausgespielt. Seit 1990 herrscht Bürgerkrieg.
+  ursachen:
+    - Hasspropaganda und geplante Bewaffnung von Milizen
+    - Angst der Machthaber vor einer Machtteilung
+  verlauf: Nach dem Abschuss des Präsidentenflugzeugs am 6. April beginnen die Morde. Radiosender rufen dazu auf. Die Vereinten Nationen verkleinern ihre Truppe, statt einzugreifen. Die Ruandische Patriotische Front beendet das Morden militärisch.
+  folgen:
+    - Zwei Millionen Menschen fliehen, vor allem in den Kongo
+    - Dort folgen Kriege mit Millionen Toten
+  langfristig: Ein internationales Gericht und Dorfgerichte arbeiten die Verbrechen auf. Ruanda entwickelt sich wirtschaftlich, wird aber autoritär regiert.
+  quellen: [un-ruanda, ushmm-ruanda]
+- id: wahl-suedafrika
+  titel: Erste freie Wahl in Südafrika
+  zeit: 27.4.1994
+  typ: wandel
+  themen: [politik, gesellschaft]
+  regionen: [subsahara]
+  orte: [pretoria]
+  gewicht: 1
+  kurz: Erstmals dürfen alle Südafrikaner wählen. Nelson Mandela wird Präsident.
+  vorgeschichte: Mandela wurde 1990 nach 27 Jahren aus der Haft entlassen. Er und Präsident de Klerk verhandeln über das Ende der Apartheid.
+  ursachen:
+    - Widerstand im Land
+    - Internationale Sanktionen
+    - Ende des Kalten Krieges
+  verlauf: Trotz politischer Gewalt mit Tausenden Toten verlaufen die Wahltage weitgehend friedlich. Der ANC erhält über 62 Prozent.
+  folgen:
+    - Neue Verfassung mit umfassenden Grundrechten
+    - Wahrheits- und Versöhnungskommission
+  langfristig: Die politische Gleichheit ist erreicht. Die Unterschiede zwischen Arm und Reich gehören weiter zu den größten der Welt.
+  personen: [mandela]
+  quellen: [us-apartheid, nobel-mandela, os2-14-5]
+- id: elfter-september
+  titel: Anschläge vom 11. September 2001
+  zeit: 11.9.2001
+  typ: verbrechen
+  themen: [politik, religion]
+  regionen: [nordamerika]
+  orte: [new-york, washington]
+  gewicht: 1
+  kurz: Terroristen der Gruppe al-Qaida steuern entführte Flugzeuge in das World Trade Center und das Pentagon. Fast 3000 Menschen sterben.
+  vorgeschichte: Osama bin Laden hat im Krieg gegen die Sowjetunion in Afghanistan gekämpft. Schon 1998 verübt al-Qaida Anschläge auf US-Botschaften in Afrika.
+  ursachen:
+    - Islamistische Ideologie
+    - Ablehnung der US-Politik im Nahen Osten und der Truppen in Saudi-Arabien
+  verlauf: 19 Täter entführen vier Flugzeuge. In einem davon wehren sich Passagiere, es stürzt in Pennsylvania ab.
+  folgen:
+    - Die USA und Verbündete greifen Afghanistan an, wo die Taliban al-Qaida beherbergen
+    - Strengere Sicherheitsgesetze, Folter und Haft ohne Prozess in Guantánamo
+  langfristig: Der „Krieg gegen den Terror“ dauert Jahrzehnte. Muslime sind vielerorts verstärkt Anfeindungen ausgesetzt.
+  quellen: [os2-15-4, os2-14-5]
+- id: irakkrieg
+  titel: Irakkrieg
+  zeit: 20.3.2003 – 2011
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [vorderasien]
+  orte: [bagdad]
+  gewicht: 2
+  kurz: Die USA und Verbündete stürzen Saddam Hussein. Die behaupteten Massenvernichtungswaffen werden nicht gefunden.
+  ursachen:
+    - Politik der US-Regierung nach dem 11. September
+    - Falsche oder übertriebene Geheimdienstinformationen
+  folgen:
+    - Bürgerkrieg mit weit über hunderttausend getöteten Zivilisten
+    - Aufstieg der Terrormiliz „Islamischer Staat“
+  einordnung:
+    - { art: deutung, text: 'Nach überwiegender Auffassung von Völkerrechtlern war der Krieg ohne Mandat des Sicherheitsrats rechtswidrig.' }
+  reiche: [usa]
+  quellen: [os2-15-4]
+- id: eu-osterweiterung
+  titel: Osterweiterung der Europäischen Union
+  zeit: 1.5.2004
+  typ: vertrag
+  themen: [politik, wirtschaft]
+  regionen: [europa]
+  orte: [bruessel]
+  gewicht: 2
+  kurz: Zehn Staaten treten bei, darunter acht, die bis 1989 oder 1991 kommunistisch regiert wurden.
+  ursachen:
+    - Wunsch nach Demokratie, Wohlstand und Sicherheit
+    - Strategisches Interesse der bisherigen Mitglieder
+  folgen:
+    - Freierer Handel und Wanderung von Arbeitskräften
+    - 2007 folgen Bulgarien und Rumänien, 2013 Kroatien
+  langfristig: 2020 verlässt mit Großbritannien erstmals ein Mitglied die Union.
+  quellen: [eu-geschichte, eu-2000]
+- id: finanzkrise
+  titel: Weltweite Finanzkrise
+  zeit: 15.9.2008
+  datierung: An diesem Tag meldete die Bank Lehman Brothers Insolvenz an. Die Krise begann bereits 2007 auf dem US-Immobilienmarkt.
+  typ: katastrophe
+  themen: [wirtschaft, politik]
+  regionen: [nordamerika, europa]
+  orte: [new-york]
+  gewicht: 1
+  kurz: Faule Immobilienkredite bringen Banken weltweit ins Wanken. Staaten retten sie mit riesigen Summen.
+  vorgeschichte: Niedrige Zinsen und lockere Kreditvergabe lassen Hauspreise steigen. Banken verkaufen Kredite gebündelt weiter.
+  ursachen:
+    - Riskante Finanzprodukte und schwache Aufsicht
+    - Zu wenig Eigenkapital der Banken
+    - Weltweite Verflechtung
+  verlauf: Nach der Pleite von Lehman Brothers leihen sich Banken kaum noch Geld. Notenbanken senken die Zinsen, Regierungen beschließen Konjunkturprogramme.
+  folgen:
+    - Tiefste Rezession seit den 1930er-Jahren
+    - Staatsschuldenkrise in Griechenland und anderen Euroländern
+  langfristig: Vertrauen in Politik und Banken sinkt, was protestierende und populistische Parteien stärkt.
+  quellen: [fed-krise, tooze-crashed]
+- id: arabischer-fruehling
+  titel: Arabischer Frühling
+  zeit: 17.12.2010 – 2012
+  typ: revolution
+  themen: [politik, gesellschaft]
+  regionen: [nordafrika, vorderasien]
+  orte: [tunis, kairo, damaskus]
+  gewicht: 1
+  kurz: Nach der Selbstverbrennung des Händlers Mohamed Bouazizi in Tunesien fordern Millionen Menschen in arabischen Ländern Freiheit, Arbeit und Würde.
+  vorgeschichte: Viele Länder werden seit Jahrzehnten autoritär regiert. Junge Menschen finden trotz Ausbildung keine Arbeit.
+  ursachen:
+    - Korruption und Polizeigewalt
+    - Hohe Lebensmittelpreise und Arbeitslosigkeit
+    - Vernetzung durch Fernsehen und soziale Medien
+  verlauf: Die Machthaber in Tunesien, Ägypten, Libyen und im Jemen stürzen. In Syrien schlägt Baschar al-Assad Proteste mit Gewalt nieder.
+  folgen:
+    - Bürgerkriege in Syrien, Libyen und im Jemen
+    - In Ägypten übernimmt 2013 das Militär erneut die Macht
+    - Flucht von Millionen Menschen
+  langfristig: Tunesien galt lange als Erfolg, seit 2021 baut der Präsident die Demokratie ab.
+  quellen: [gale-arabischer-fruehling, os2-15-4, cfr-syrien]
+- id: suedsudan
+  titel: Unabhängigkeit des Südsudan
+  zeit: 9.7.2011
+  typ: gruendung
+  themen: [politik]
+  regionen: [subsahara]
+  orte: [juba]
+  gewicht: 3
+  kurz: Nach Jahrzehnten des Bürgerkriegs trennt sich der Süden vom Sudan. Er ist der jüngste Mitgliedstaat der Vereinten Nationen.
+  ursachen:
+    - Benachteiligung des Südens
+    - Friedensabkommen von 2005 und Volksabstimmung mit fast 99 Prozent Zustimmung
+  folgen:
+    - Ab 2013 neuer Bürgerkrieg im Südsudan
+  quellen: [un-geschichte, cfr-sudan]
+- id: annexion-krim
+  titel: Annexion der Krim durch Russland
+  zeit: 18.3.2014
+  typ: krieg
+  themen: [politik, krieg]
+  regionen: [europa]
+  orte: [kiew]
+  gewicht: 2
+  kurz: Nach dem Sturz des ukrainischen Präsidenten Janukowytsch besetzt Russland die Krim und unterstützt bewaffnete Separatisten im Osten der Ukraine.
+  ursachen:
+    - Proteste auf dem Maidan für eine Annäherung an die EU
+    - Russlands Anspruch auf Einfluss in der Ukraine
+  folgen:
+    - Krieg im Donbas mit rund 14.000 Toten bis 2022
+    - Sanktionen gegen Russland
+  einordnung:
+    - { art: gesichert, text: 'Die Annexion verstößt gegen das Völkerrecht. Die Vollversammlung der Vereinten Nationen erklärte die unter Besatzung abgehaltene Abstimmung für ungültig.' }
+  quellen: [cfr-ukraine, os2-15-4]
+- id: pariser-abkommen
+  titel: Pariser Klimaabkommen
+  zeit: 12.12.2015
+  typ: vertrag
+  themen: [umwelt, politik]
+  regionen: [europa]
+  orte: [paris]
+  gewicht: 1
+  kurz: Fast alle Staaten vereinbaren, die Erderwärmung deutlich unter zwei Grad zu halten und 1,5 Grad anzustreben.
+  vorgeschichte: Seit der Industrialisierung steigt der Gehalt von Kohlendioxid in der Luft. 1992 und 1997 gab es erste Abkommen.
+  ursachen:
+    - Wissenschaftliche Belege für die vom Menschen verursachte Erwärmung
+    - Druck besonders bedrohter Inselstaaten
+  verlauf: 196 Vertragsparteien nehmen den Text in Paris an. Jeder Staat legt eigene Ziele fest und soll sie regelmäßig verschärfen.
+  folgen:
+    - Ausbau erneuerbarer Energien
+    - Klagen und Proteste für mehr Klimaschutz
+  langfristig: 2024 lag die Temperatur erstmals ein ganzes Kalenderjahr mehr als 1,5 Grad über dem vorindustriellen Wert. Die USA traten zweimal aus.
+  quellen: [un-klima, os2-15-2]
+- id: brexit
+  titel: Austritt Großbritanniens aus der EU
+  zeit: 31.1.2020
+  datierung: Die Volksabstimmung fand am 23. Juni 2016 statt.
+  typ: wandel
+  themen: [politik, wirtschaft]
+  regionen: [europa]
+  orte: [london, bruessel]
+  gewicht: 2
+  kurz: Rund 52 Prozent stimmen für den Austritt. Nach langen Verhandlungen verlässt mit dem Vereinigten Königreich erstmals ein Staat die Europäische Union.
+  ursachen:
+    - Streit um Zuwanderung und nationale Selbstbestimmung
+    - Unzufriedenheit in wirtschaftlich schwachen Regionen
+  folgen:
+    - Neue Handelshürden
+    - Sonderregeln für Nordirland
+  quellen: [eu-geschichte]
+- id: covid-19
+  titel: COVID-19-Pandemie
+  zeit: 12.2019 – 5.2023
+  datierung: Die Weltgesundheitsorganisation erklärte die internationale Notlage am 30. Januar 2020 und hob sie am 5. Mai 2023 auf. Das Virus zirkuliert weiter.
+  typ: katastrophe
+  themen: [gesellschaft, wissenschaft, wirtschaft]
+  regionen: [ostasien, europa, nordamerika, suedamerika, suedasien, subsahara]
+  orte: [wuhan]
+  gewicht: 1
+  kurz: Ein neuartiges Coronavirus verbreitet sich von China aus über die Welt. Staaten schränken das öffentliche Leben ein, Impfstoffe entstehen in Rekordzeit.
+  vorgeschichte: Schon 2003 löste ein verwandtes Virus die Krankheit SARS aus. Fachleute warnten seit Langem vor Pandemien.
+  ursachen:
+    - Übertragung durch die Atemluft, auch durch Menschen ohne Symptome
+    - Dichter Reiseverkehr
+    - Schlechte Vorbereitung vieler Staaten
+  verlauf: Ende 2019 treten in Wuhan Lungenentzündungen auf. Im März 2020 spricht die Weltgesundheitsorganisation von einer Pandemie. Ende 2020 beginnen Impfungen.
+  langfristig: Die Pandemie hat gezeigt, wie verletzlich Lieferketten und Gesundheitssysteme sind. Viele Erkrankte leiden an Spätfolgen. Eine abschließende Bewertung der Schutzmaßnahmen steht aus.
+  folgen:
+    - Nach Schätzung der Weltgesundheitsorganisation etwa 14,9 Millionen zusätzliche Todesfälle in den Jahren 2020 und 2021
+    - Geschlossene Schulen und Einsamkeit
+    - Schub für digitale Arbeit
+  global: Impfstoffe sind ungleich verteilt. Viele arme Länder erhalten sie erst mit großer Verspätung.
+  einordnung:
+    - { art: umstritten, text: 'Ob das Virus direkt von Tieren auf Menschen überging oder bei Forschungen entwich, ist nicht abschließend geklärt.' }
+  quellen: [who-covid, os2-15-4, who-covid-europa]
+- id: taliban-2021
+  titel: Rückkehr der Taliban an die Macht
+  zeit: 15.8.2021
+  typ: wandel
+  themen: [politik, krieg, gesellschaft]
+  regionen: [zentralasien]
+  orte: [kabul]
+  gewicht: 2
+  kurz: Während die internationalen Truppen abziehen, nehmen die Taliban Kabul ein. Ein zwanzigjähriger Einsatz endet mit einer Niederlage.
+  ursachen:
+    - Abkommen der USA mit den Taliban von 2020
+    - Korruption und fehlender Rückhalt der afghanischen Regierung
+  folgen:
+    - Chaotische Evakuierung
+    - Mädchen dürfen keine weiterführenden Schulen und Universitäten mehr besuchen
+  quellen: [os2-15-4]
+- id: ukrainekrieg
+  titel: Russlands Angriff auf die gesamte Ukraine
+  zeit: seit 24.2.2022
+  datierung: Der Krieg dauert an. Stand der Angaben ist der 27. Dezember 2026.
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [europa]
+  orte: [kiew, moskau]
+  gewicht: 1
+  kurz: Russland greift die Ukraine mit Bodentruppen und Raketen an. Es ist der größte Angriffskrieg in Europa seit 1945.
+  vorgeschichte: Seit 2014 hält Russland die Krim besetzt und führt im Donbas einen verdeckten Krieg. Präsident Putin spricht der Ukraine die eigene Nation ab.
+  ursachen:
+    - Ziel der russischen Führung, die Ukraine zu kontrollieren
+    - Ablehnung ihrer Annäherung an NATO und EU
+    - Fehleinschätzung des ukrainischen Widerstands
+  verlauf: Der Vorstoß auf Kiew scheitert. Nach dem Rückzug werden in Butscha Hunderte getötete Zivilisten gefunden. Später erstarrt die Front weitgehend zu einem Abnutzungskrieg mit Drohnen und Artillerie. Russland greift Städte und Energieversorgung an.
+  folgen:
+    - Hunderttausende tote und verwundete Soldaten
+    - Millionen Flüchtlinge
+    - Sanktionen gegen Russland und Waffenhilfe für die Ukraine
+    - Beitritt Finnlands und Schwedens zur NATO
+  langfristig: Verhandlungen im Jahr 2026 brachten bis zum genannten Stand keinen Waffenstillstand. Folgen lassen sich noch nicht abschließend beurteilen.
+  global: Ausfälle bei Getreide und Energie erhöhen weltweit die Preise und treffen besonders arme Länder.
+  einordnung:
+    - { art: gesichert, text: 'Die Vollversammlung der Vereinten Nationen verurteilte den Angriff mit großer Mehrheit als Verstoß gegen die Charta.' }
+    - { art: umstritten, text: 'Über die Bedeutung der NATO-Erweiterung für die Entscheidung Russlands wird gestritten. Sie rechtfertigt den Angriff völkerrechtlich nicht.' }
+  quellen: [cfr-ukraine, os2-15-4]
+- id: ki-durchbruch
+  titel: Generative KI erreicht die Öffentlichkeit
+  zeit: 30.11.2022
+  typ: erfindung
+  themen: [wissenschaft, wirtschaft, gesellschaft]
+  regionen: [nordamerika]
+  orte: [san-francisco]
+  gewicht: 2
+  kurz: Das Unternehmen OpenAI stellt das Programm ChatGPT frei zugänglich ins Netz. Künstliche Intelligenz wird binnen Wochen zum Massenthema.
+  ursachen:
+    - Fortschritte bei neuronalen Netzen seit 2012
+    - Sehr große Datenmengen und spezielle Rechenchips
+  folgen:
+    - Milliardeninvestitionen und Debatten über Arbeit, Bildung, Urheberrecht und Sicherheit
+    - 2024 beschließt die EU ein Gesetz zu künstlicher Intelligenz
+  einordnung:
+    - { art: umstritten, text: 'Die langfristigen Folgen sind offen. Historische Urteile wären verfrüht.' }
+  quellen: [sep-ki, os2-15-3]
+- id: sudankrieg
+  titel: Krieg im Sudan
+  zeit: seit 15.4.2023
+  datierung: Der Krieg dauert an. Stand der Angaben ist der 27. Dezember 2026.
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [nordafrika, subsahara]
+  orte: [khartum]
+  gewicht: 2
+  kurz: Die Armee und die Miliz Rapid Support Forces kämpfen um die Macht. Hunger und Vertreibung treffen Millionen Menschen.
+  ursachen:
+    - Machtkampf der Generäle Burhan und Daglo nach einem gemeinsamen Putsch
+    - Einmischung ausländischer Unterstützer
+  folgen:
+    - Hungersnot in mehreren Gebieten
+    - Im Oktober 2025 nimmt die Miliz nach 18 Monaten Belagerung El Fascher ein, es gibt Berichte über Massentötungen
+  langfristig: Die Armee hat Khartum zurückerobert, ein Ende der Kämpfe war zum genannten Stand nicht in Sicht.
+  quellen: [cfr-sudan]
+- id: siebter-oktober
+  titel: Angriff der Hamas und Gazakrieg
+  zeit: 7.10.2023 – 10.10.2025
+  datierung: Am 10. Oktober 2025 trat ein Waffenstillstand in Kraft. Er wurde seither wiederholt verletzt. Stand der Angaben ist der 27. Dezember 2026.
+  typ: krieg
+  themen: [krieg, politik]
+  regionen: [vorderasien]
+  orte: [gaza, jerusalem]
+  gewicht: 1
+  kurz: Die islamistische Hamas und andere Gruppen töten in Israel etwa 1200 Menschen und verschleppen rund 250. Israels anschließender Krieg im Gazastreifen tötet nach Angaben der dortigen Gesundheitsbehörde Zehntausende Menschen, darunter viele Frauen und Kinder.
+  vorgeschichte: Die Hamas herrscht seit 2007 im Gazastreifen, den Israel und Ägypten weitgehend abriegeln. Friedensverhandlungen ruhen seit Jahren.
+  ursachen:
+    - Ziel der Hamas, Israel zu vernichten
+    - Ungelöster Konflikt um Land, Besatzung und Selbstbestimmung
+    - Versagen israelischer Sicherheitskräfte am 7. Oktober
+  verlauf: Israel erklärt die Zerschlagung der Hamas und die Befreiung der Geiseln zum Ziel. Fast die gesamte Bevölkerung des Gazastreifens wird vertrieben, die Versorgung bricht zusammen. Ende 2025 billigt der UN-Sicherheitsrat mit Resolution 2803 einen von den USA vorgelegten Plan.
+  folgen:
+    - Zerstörung großer Teile des Gazastreifens
+    - Ausweitung der Kämpfe auf den Libanon und den Iran
+    - Weltweit zunehmender Antisemitismus und auch antimuslimische Gewalt
+  langfristig: Die Umsetzung des Plans stockte 2026. Eine politische Lösung stand zum genannten Stand aus.
+  einordnung:
+    - { art: umstritten, text: 'Südafrika wirft Israel vor dem Internationalen Gerichtshof Völkermord vor, Israel weist das zurück. Ein Urteil in der Hauptsache lag zum genannten Stand nach unserer Kenntnis nicht vor.' }
+    - { art: gesichert, text: 'Der Internationale Strafgerichtshof erließ im November 2024 Haftbefehle gegen Benjamin Netanjahu, Joaw Gallant und einen Anführer der Hamas, dessen Verfahren nach seinem bestätigten Tod endete.' }
+  quellen: [cfr-nahost, un-2803]
+- id: sturz-assad
+  titel: Sturz Baschar al-Assads
+  zeit: 8.12.2024
+  typ: wandel
+  themen: [politik, krieg]
+  regionen: [vorderasien]
+  orte: [damaskus, aleppo]
+  gewicht: 2
+  kurz: Nach einem Vormarsch von weniger als zwei Wochen nehmen Aufständische Damaskus ein. Die Herrschaft der Familie Assad endet nach mehr als fünfzig Jahren.
+  ursachen:
+    - Erschöpfung der syrischen Armee
+    - Schwächung der Verbündeten Russland, Iran und Hisbollah
+  folgen:
+    - Ahmed al-Scharaa wird im Januar 2025 Übergangspräsident
+    - Öffnung von Foltergefängnissen
+    - Gewalt gegen Minderheiten in mehreren Regionen
+  langfristig: Im Bürgerkrieg seit 2011 starben mehrere Hunderttausend Menschen, Millionen flohen.
+  quellen: [cfr-syrien]
+- id: irankrieg-2026
+  titel: Krieg der USA und Israels gegen den Iran
+  zeit: seit 28.2.2026
+  datierung: Seit April 2026 gelten Waffenruhen, die mehrfach gebrochen wurden. Stand der Angaben ist der 27. Dezember 2026.
+  typ: krieg
+  themen: [krieg, politik, wirtschaft]
+  regionen: [vorderasien]
+  orte: [teheran, hormus]
+  gewicht: 1
+  kurz: Die USA und Israel greifen den Iran aus der Luft an. Das Staatsoberhaupt Ali Chamenei wird getötet. Iran antwortet mit Angriffen in der Region und sperrt weitgehend die Straße von Hormus.
+  vorgeschichte: Seit Jahren wird über das iranische Atomprogramm gestritten. Bereits im Juni 2025 bombardierten Israel und die USA iranische Anlagen.
+  ursachen:
+    - Streit um Atom- und Raketenprogramm
+    - Jahrzehntelange Feindschaft zwischen Iran, Israel und den USA
+  verlauf: Auf wochenlange Luftangriffe folgt im April eine von Pakistan vermittelte Waffenruhe, im Juni ein vorläufiges Abkommen. Beide Seiten werfen einander Verstöße vor, die USA blockieren iranische Häfen.
+  folgen:
+    - Weltweiter Anstieg der Energiepreise
+    - Modschtaba Chamenei folgt seinem Vater nach
+    - Vertreibung von Millionen Menschen im Iran
+  langfristig: Der Konflikt war zum genannten Stand nicht beigelegt. Seine geschichtliche Bedeutung lässt sich noch nicht beurteilen.
+  einordnung:
+    - { art: gesichert, text: 'Opferzahlen sind vorläufig. Eine Menschenrechtsorganisation dokumentierte bis April 2026 mehr als 1700 getötete Zivilisten im Iran.' }
+  quellen: [cfr-iran]
+- id: artemis-2
+  titel: Artemis II umrundet den Mond
+  zeit: 1.4.2026 – 10.4.2026
+  datierung: Angaben nach US-amerikanischer Ostküstenzeit.
+  typ: entdeckung
+  themen: [wissenschaft]
+  regionen: [nordamerika]
+  orte: [cape-canaveral]
+  gewicht: 2
+  kurz: Erstmals seit 1972 fliegen Menschen wieder zum Mond. Reid Wiseman, Victor Glover, Christina Koch und Jeremy Hansen umfliegen ihn und kehren sicher zurück.
+  ursachen:
+    - Programm der NASA und ihrer Partner für eine Rückkehr zum Mond
+  folgen:
+    - Mit gut 406.000 Kilometern erreicht die Besatzung die bis dahin größte Entfernung von Menschen zur Erde
+    - Vorbereitung einer späteren Landung
+  langfristig: Glover ist der erste Schwarze, Koch die erste Frau und Hansen der erste Nichtamerikaner auf einem Flug zum Mond.
+  quellen: [nasa-artemis]
