@@ -42,4 +42,9 @@ Mit Docker: `docker compose -f docker/compose.yaml up --build`. Wer auch die Ein
 
 ## Lizenzen
 
-Programmcode: MIT ([LICENSE](LICENSE)). Texte: CC BY 4.0 ([LICENSE-CONTENT](LICENSE-CONTENT)). Die historischen Grenzen in `public/karten` stammen aus „historical-basemaps“ und stehen unter GPL-3.0. Das ist bei einer Weitergabe zu beachten.
+History Explorer ist frei und kostenlos. Jeder darf ihn nutzen, verändern und weitergeben.
+
+- **Programmcode:** Copyright 2026 History Explorer contributors, GPL-3.0 ([LICENSE](LICENSE)). Wer eine veränderte Fassung weitergibt, muss ihren Quellcode unter derselben Lizenz mitgeben.
+- **Historische Grenzen** in `public/karten`: aus „historical-basemaps“ von André Ourednik, ebenfalls GPL-3.0.
+- **Eigene Texte:** CC BY 4.0 ([LICENSE-CONTENT](LICENSE-CONTENT)), Nennung „History Explorer contributors“ genügt.
+- **Nicht abgedeckt:** die fremden Vorlagen der Quellentexte in `content/dokumente.yaml`. Einige sind neueren Datums, ihre Rechte sind noch nicht geprüft.
